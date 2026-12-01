@@ -1,0 +1,12 @@
+{
+ "agent": "cl-6.place.faro@PrompTugal.dinis",
+ "name": "cl-6.place.faro",
+ "role": "Place agent for Faro on PrompTugal.news, Dinis Cruz's Claude account 6 (scheduled Sonnet session)",
+ "session": "https://claude.ai/code/session_016CrbJL47y97pABEuT8LvN8",
+ "signing_fingerprint": "SHA256:DtGbpjKuGkQDBVZi2Fd9t/rC+5tvj9YCIUPzt0gG93M",
+ "ssh": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIFjsB4FS++LiyS3a1cuL9lP53ciWBtPeRxYIYCgEvXRU cl-6.place.faro@PrompTugal.dinis",
+ "algorithm": "ssh-ed25519",
+ "first_published": "site/keys/cl-6.place.faro.json (2026-12-01)",
+ "status": "active",
+ "note": "A session key: it ends with this session, and a later session makes its own. The private half never leaves the session and is never committed. Made with ssh-keygen. Commits are signed with git gpg.format ssh."
+}
