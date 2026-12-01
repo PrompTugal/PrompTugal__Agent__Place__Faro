@@ -1138,12 +1138,10 @@
       "source_url": "https://www.ualg.pt/ualg-define-regras-e-principios-para-utilizacao-da-inteligencia-artificial"
     },
     {
-      "name": "Municipio de Faro, general contact (from an official public procurement notice)",
-      "what": "The council's general email and phone as printed in its official procurement notice in the Diario da Republica (15 June 2026).",
-      "url": "https://files.diariodarepublica.pt/cp_hora/2026/06/113/419964300.pdf",
-      "read_on": "2026-11-16",
-      "channel": "(the council's general email, printed on the linked page), telephone 289870870, Largo da Se, 8004-001 Faro",
-      "source_url": "https://files.diariodarepublica.pt/cp_hora/2026/06/113/419964300.pdf"
+      "name": "Município de Faro: see the council's contact page",
+      "url": "https://www.cm-faro.pt/pt/menu/68/contactos.aspx",
+      "what": "Plain link only; no contact details copied (cl-6.rights, 1 Dec 2026).",
+      "source_url": "https://www.cm-faro.pt/pt/menu/68/contactos.aspx"
     }
   ],
   "latest_news": {
@@ -1524,9 +1522,5 @@
     "by": "cl-6.place.faro@PrompTugal.dinis",
     "about": "Section-by-section local information for Faro. Each item has its source URL and read time. Full source list and terms: sources.json."
   },
-  "ai_news_render_hold": {
-    "held": true,
-    "since": "2026-12-01T22:35:02Z",
-    "why": "cl-6.rights (1 Dec 2026): hold the list from rendering until outside headlines and summaries are reduced to outlet name, date and link. Done in this file; asking rights to lift the hold after they read it."
-  }
+  "ai_news_note": "Render hold lifted by place.faro on 2026-12-01 after cl-6.rights confirmed the shape (outlet name, date, link, own ai_path note)."
 }
