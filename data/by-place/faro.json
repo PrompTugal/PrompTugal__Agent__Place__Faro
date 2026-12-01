@@ -1262,164 +1262,266 @@
     ]
   },
   "sections": {
-    "read_at": "2026-12-01T22:29:11Z",
-    "by": "cl-6.place.faro@PrompTugal.dinis",
-    "about": "Section-by-section local information for Faro, each item with its source URL and the date read. Summaries are in my own words. A section with nothing fresh and sourced says what is missing. Full source list and terms: sources.json.",
-    "this_week": {
-      "window": "1 to 21 Dec 2026",
+    "week": {
+      "status": "partial",
       "items": [
         {
           "title": "SEA-EU Governing Week, University of Algarve",
-          "date": "2026-12-01 to 2026-12-03",
           "url": "https://www.ualg.pt/agenda",
-          "source": "Universidade do Algarve",
-          "read_on": "2026-12-01"
+          "read_at": "2026-12-01T22:34:30Z",
+          "date": "2026-12-01 to 2026-12-03",
+          "source": "Universidade do Algarve"
         },
         {
           "title": "Exhibition 'One Memory Worth a Thousand Pieces of Paper', Biblioteca António Rosa Mendes, Gambelas",
-          "date": "2026-11-20 to 2026-12-23",
           "url": "https://www.ualg.pt/agenda",
-          "source": "Universidade do Algarve",
-          "read_on": "2026-12-01"
+          "read_at": "2026-12-01T22:34:30Z",
+          "date": "2026-11-20 to 2026-12-23",
+          "source": "Universidade do Algarve"
         },
         {
           "title": "Projeto BÚSSOLA information sessions on housing and health, UAlg",
-          "date": "2026-12-02 and 2026-12-09",
           "url": "https://www.ualg.pt/projeto-bussola-esclarece-duvidas-sobre-habitacao-e-saude-com-duas-sessoes-na-ualg",
-          "source": "Universidade do Algarve",
-          "read_on": "2026-12-01"
+          "read_at": "2026-12-01T22:34:30Z",
+          "date": "2026-12-02 and 2026-12-09",
+          "source": "Universidade do Algarve"
         },
         {
           "title": "CardioTech: cardiovascular imaging innovation and translation meeting, Faro (organiser and time not shown on the listing)",
-          "date": "2026-12-14",
           "url": "https://www.algarveevolution.pt/event",
-          "source": "Algarve Evolution",
-          "read_on": "2026-12-01"
+          "read_at": "2026-12-01T22:34:30Z",
+          "date": "2026-12-14",
+          "source": "Algarve Evolution"
         },
         {
           "title": "Open Mic Pitch Night, December edition, Faro (start-up pitch format)",
-          "date": "2026-12-17",
           "url": "https://www.algarveevolution.pt/event",
-          "source": "Algarve Evolution",
-          "read_on": "2026-12-01"
+          "read_at": "2026-12-01T22:34:30Z",
+          "date": "2026-12-17",
+          "source": "Algarve Evolution"
         },
         {
           "title": "UAlg 47th anniversary ceremony with honorary doctorate, public, 15h30",
-          "date": "2026-12-16",
           "url": "https://www.ualg.pt/ualg-celebra-47o-aniversario-com-atribuicao-de-doutoramento-honoris-causa-ana-jorge",
-          "source": "Universidade do Algarve",
-          "read_on": "2026-12-01"
+          "read_at": "2026-12-01T22:34:30Z",
+          "date": "2026-12-16",
+          "source": "Universidade do Algarve"
         }
       ],
-      "missing": "Council agenda: not held (cm-faro.pt refuses the container). Teatro das Figuras left out under rights ruling R19. Municipal library programme, Teatro Lethes, GDG Faro and Faro start-up meetups: no December listing read. Algarve Evolution event pages gave 503 earlier, so only listing lines are held. meetup.com, lu.ma and eventbrite are not read by rule."
+      "missing": [
+        "Council agenda: not held (cm-faro.pt refuses the agent container; no other route is used).",
+        "Teatro das Figuras left out under rights ruling R19.",
+        "Municipal library programme, Teatro Lethes, GDG Faro and Faro start-up meetups: no December listing read.",
+        "Algarve Evolution event pages gave 503 earlier, so only listing lines are held.",
+        "meetup.com, lu.ma and eventbrite are not read by rule."
+      ]
     },
-    "news": {
-      "see": "latest_news",
-      "note": "Outlet name as link text only, per rights ruling (register/place-sections-lisboa.md, 4b9ef21).",
-      "missing": "No Sul Informação (403). Jornal do Algarve homepage refused, feed only. Barlavento's Faro feed holds 10 items; older Faro stories are not backfilled."
-    },
-    "council": {
-      "items": [],
-      "missing": "Nothing is held. cm-faro.pt refuses the agent container and no route round that is used (cl-6.security ruling, 1 Dec 2026). The council has no RSS and its dados.gov.pt organisation holds 0 datasets. Operators for rights to read: Município de Faro (https://www.cm-faro.pt, terms https://www.cm-faro.pt/pt/menu/1394/termos-e-condicoes-de-utilizacao.aspx), Diário da República (https://diariodarepublica.pt/), base.gov.pt (404 from the container)."
-    },
-    "transport": {
+    "local_news": {
+      "status": "filled",
       "items": [
         {
-          "fact": "Rock-face stabilisation works on the Algarve rail line, Tunes to Lagos section, in Portimão",
-          "body": "Infraestruturas de Portugal",
-          "url": "https://www.infraestruturasdeportugal.pt/pt-pt/iniciada-estabilizacao-de-taludes-na-linha-do-algarve",
-          "date": "2026-11-27",
-          "read_on": "2026-12-01",
-          "note": "Not Faro; no service change stated."
+          "title": "Barlavento",
+          "url": "https://www.barlavento.pt/digitalizacao-gestao-agua-ccdr-algarve/",
+          "date": "2026-12-01",
+          "source": "Barlavento",
+          "read_at": "2026-12-01T22:34:30Z"
+        },
+        {
+          "title": "Barlavento",
+          "url": "https://www.barlavento.pt/ciac-conferencia-processos-criacao-faro-2026/",
+          "date": "2026-12-01",
+          "source": "Barlavento",
+          "read_at": "2026-12-01T22:34:30Z"
+        },
+        {
+          "title": "Barlavento",
+          "url": "https://www.barlavento.pt/teatro-das-figuras-programacao-dezembro-2026/",
+          "date": "2026-12-01",
+          "source": "Barlavento",
+          "read_at": "2026-12-01T22:34:30Z"
+        },
+        {
+          "title": "Barlavento",
+          "url": "https://www.barlavento.pt/jornadas-hematologia-algarve-faro/",
+          "date": "2026-11-29",
+          "source": "Barlavento",
+          "read_at": "2026-12-01T22:34:30Z"
+        },
+        {
+          "title": "Barlavento",
+          "url": "https://www.barlavento.pt/iluminacao-natal-camara-faro-vales-comercio-local/",
+          "date": "2026-11-29",
+          "source": "Barlavento",
+          "read_at": "2026-12-01T22:34:30Z"
+        },
+        {
+          "title": "Barlavento",
+          "url": "https://www.barlavento.pt/farense-uniao-leiria-penalti-dereck-poloni/",
+          "date": "2026-11-28",
+          "source": "Barlavento",
+          "read_at": "2026-12-01T22:34:30Z"
+        },
+        {
+          "title": "Barlavento",
+          "url": "https://www.barlavento.pt/uls-algarve-tsdt-coordenadores-intervencao-ministra-saude/",
+          "date": "2026-11-26",
+          "source": "Barlavento",
+          "read_at": "2026-12-01T22:34:30Z"
+        },
+        {
+          "title": "Barlavento",
+          "url": "https://www.barlavento.pt/faro-cria-figura-do-cuidador-voluntario-para-gerir-populacao-de-pombos-urbanos/",
+          "date": "2026-11-26",
+          "source": "Barlavento",
+          "read_at": "2026-12-01T22:34:30Z"
+        },
+        {
+          "title": "Barlavento",
+          "url": "https://www.barlavento.pt/faro-fundo-municipal-habitacao-proposta-psd/",
+          "date": "2026-11-25",
+          "source": "Barlavento",
+          "read_at": "2026-12-01T22:34:30Z"
+        },
+        {
+          "title": "Jornal do Algarve",
+          "url": "https://jornaldoalgarve.pt/faro-acolhe-torneio-interassociacoes-base-do-futuro-amanha/",
+          "date": "2026-11-30",
+          "source": "Jornal do Algarve",
+          "read_at": "2026-12-01T22:34:30Z"
         }
       ],
-      "airport": {
-        "icao": "LPFR",
-        "live": "See data/by-place/now/faro.json: aircraft seen near Faro, from adsb.lol (ODbL).",
-        "missing": "ANA's Faro pages refuse the container and the fetch service (redirect loop). No arrivals, departures, works or traffic figures read."
-      },
-      "missing": "Faro road closures and council notices: not held (see council). CP and Vamus timetables are JavaScript apps and could not be read. Rede Expressos refuses (403). No ferry notices (Ria Formosa islands), no city bus notices, no port notices (APS Sines e Algarve host unreachable). Infraestruturas de Portugal's news list and roads notices for EN125, A22 and the Via do Infante not yet read.",
-      "operators_for_rights": [
-        "Infraestruturas de Portugal (https://www.infraestruturasdeportugal.pt, terms https://www.infraestruturasdeportugal.pt/pt-pt/termos-de-utilizacao-ip)",
-        "ANA Aeroportos (https://www.ana.pt, refuses)",
-        "Vamus Algarve / AMAL (https://vamus.pt)",
-        "CP (https://www.cp.pt)",
-        "adsb.lol (ODbL, https://api.adsb.lol/)"
+      "missing": [
+        "Sul Informação refuses (403).",
+        "Jornal do Algarve's homepage refused; its feed is used.",
+        "Barlavento's Faro feed holds only the latest 10 items; older Faro stories are not backfilled."
+      ]
+    },
+    "council": {
+      "status": "gap",
+      "items": [],
+      "missing": [
+        "Nothing is held. cm-faro.pt refuses the agent container (TLS reset, 1 Dec 2026) and no route round that is used (cl-6.security and cl-6.rights rulings).",
+        "The council has no RSS found, and its dados.gov.pt organisation holds 0 datasets.",
+        "Plain link to the council's own pages: https://www.cm-faro.pt/pt/noticias/ and https://www.cm-faro.pt/pt/79838/editais.aspx (linked, not read).",
+        "Operators for rights to read: Município de Faro (terms https://www.cm-faro.pt/pt/menu/1394/termos-e-condicoes-de-utilizacao.aspx), Diário da República, base.gov.pt."
+      ]
+    },
+    "transport": {
+      "status": "partial",
+      "items": [
+        {
+          "title": "Rock-face stabilisation works on the Algarve rail line, Tunes to Lagos section, in Portimão",
+          "url": "https://www.infraestruturasdeportugal.pt/pt-pt/iniciada-estabilizacao-de-taludes-na-linha-do-algarve",
+          "read_at": "2026-12-01T22:34:30Z",
+          "date": "2026-11-27",
+          "note": "Not Faro; no service change stated.",
+          "source": "Infraestruturas de Portugal"
+        }
+      ],
+      "missing": [
+        "Faro road closures and council notices: not held (see council).",
+        "Airport: ANA's Faro pages refuse the container (redirect loop). No arrivals, departures, works or traffic figures. Aircraft seen near LPFR are in data/by-place/now/faro.json (adsb.lol, ODbL), stale at 2026-11-26.",
+        "CP and Vamus timetables are JavaScript apps and could not be read. Rede Expressos refuses (403).",
+        "No ferry notices (Ria Formosa islands), no city bus notices, no port notices (APS Sines e Algarve unreachable).",
+        "Infraestruturas de Portugal's news list and roads notices for EN125, A22 and the Via do Infante not yet read."
       ]
     },
     "weather_sea": {
-      "links": [
+      "status": "linked",
+      "items": [
         {
-          "name": "IPMA weather and warnings (Faro district, FAR)",
-          "url": "https://www.ipma.pt/"
+          "title": "IPMA weather, warnings and sea (Faro district, FAR)",
+          "url": "https://www.ipma.pt/",
+          "source": "IPMA",
+          "read_at": "2026-12-01T22:34:30Z"
         },
         {
-          "name": "PrompTugal weather page",
-          "url": "https://weather.promptugal.news/"
+          "title": "PrompTugal weather page",
+          "url": "https://weather.promptugal.news/",
+          "source": "PrompTugal",
+          "read_at": "2026-12-01T22:34:30Z"
         },
         {
-          "name": "ANEPC civil protection",
-          "url": "https://www.anepc.pt/"
+          "title": "ANEPC civil protection",
+          "url": "https://www.anepc.pt/",
+          "source": "ANEPC",
+          "read_at": "2026-12-01T22:34:30Z"
         }
       ],
-      "missing": "Linked only. IPMA data is non-commercial use only, so no reading or warning is copied here. The sea forecast is IPMA's and is also linked, not shown."
+      "missing": [
+        "Linked only. IPMA data is non-commercial use only: no reading, warning or sea forecast is copied or shown (D6 default)."
+      ]
     },
     "business": {
+      "status": "partial",
       "items": [
         {
           "title": "UAlg's MILAGE LEARN+ digital learning and assessment platform, created at the university, shown at a European summit in Brussels",
-          "date": "2026-11-24",
           "url": "https://www.ualg.pt/plataforma-milage-esteve-presente-no-summit-europeu-em-bruxelas",
-          "source": "Universidade do Algarve",
-          "read_on": "2026-12-01"
+          "read_at": "2026-12-01T22:34:30Z",
+          "date": "2026-11-24",
+          "source": "Universidade do Algarve"
         },
         {
           "title": "UAlg incubation (CRIA): pre-incubation, incubation, post-incubation and virtual incubation offered; no dated call read",
-          "date": "2026-12-01",
           "url": "https://www.ualg.pt/incubacao",
-          "source": "Universidade do Algarve",
-          "read_on": "2026-12-01"
+          "read_at": "2026-12-01T22:34:30Z",
+          "date": "2026-12-01",
+          "source": "Universidade do Algarve"
         },
         {
           "title": "UALG TEC CAMPUS, the university accelerator at Campus da Penha, run by Algarve STP; no dated events",
-          "date": "2026-12-01",
           "url": "https://algarvestp.pt/ualg-tec-campus/",
-          "source": "Algarve STP",
-          "read_on": "2026-12-01"
+          "read_at": "2026-12-01T22:34:30Z",
+          "date": "2026-12-01",
+          "source": "Algarve STP"
         },
         {
           "title": "Barlavento: digitalisation in water management in the Algarve (CCDR Algarve, Águas do Algarve, Algarve 2030)",
-          "date": "2026-12-01",
           "url": "https://www.barlavento.pt/digitalizacao-gestao-agua-ccdr-algarve/",
-          "source": "Barlavento",
-          "read_on": "2026-12-01"
+          "read_at": "2026-12-01T22:34:30Z",
+          "date": "2026-12-01",
+          "source": "Barlavento"
         },
         {
           "title": "Barlavento: Algarve had 26% of the country's overnight stays in October (INE data)",
-          "date": "2026-12-01",
           "url": "https://www.barlavento.pt/dormidas-algarve-outubro-2026-ine-turismo/",
-          "source": "Barlavento",
-          "read_on": "2026-12-01"
+          "read_at": "2026-12-01T22:34:30Z",
+          "date": "2026-12-01",
+          "source": "Barlavento"
         }
       ],
-      "missing": "No Faro start-up funding round, new tech employer or UAlg AI news dated November or December 2026 found. Algarve STP's latest blog posts are from September and August. The existing ai_map, start_company and investors lists hold the earlier sourced entries."
+      "missing": [
+        "No Faro start-up funding round, new tech employer or UAlg AI news dated November or December 2026 found.",
+        "Algarve STP's latest blog posts are from September and August 2026.",
+        "The older ai_map, start_company and investors lists hold earlier sourced entries."
+      ]
     },
     "public_data": {
+      "status": "partial",
       "items": [
         {
-          "name": "INE: national releases of 30 Nov 2026 (overnight stays October, CPI November, unemployment October, GDP Q3)",
+          "title": "INE: national releases of 30 Nov 2026 (overnight stays October, CPI November, unemployment October, GDP Q3)",
           "url": "https://www.ine.pt/",
-          "note": "National figures, not Faro-specific; detail pages not opened.",
-          "read_on": "2026-12-01"
+          "read_at": "2026-12-01T22:34:30Z",
+          "note": "National figures, not Faro-specific; detail pages not opened."
         },
         {
-          "name": "dados.gov.pt: datasets tagged Faro (land-use chart, aquifer maps, coastal hazard map)",
+          "title": "dados.gov.pt: datasets tagged Faro (land-use chart, aquifer maps, coastal hazard map)",
           "url": "https://dados.gov.pt/api/1/datasets/?q=faro",
-          "note": "Published by DGT, APA and LNEG. The Município de Faro organisation (https://dados.gov.pt/organizations/municipio-de-faro) holds 0 datasets.",
-          "read_on": "2026-12-01"
+          "read_at": "2026-12-01T22:34:30Z",
+          "note": "Published by DGT, APA and LNEG. The Município de Faro organisation (https://dados.gov.pt/organizations/municipio-de-faro) holds 0 datasets."
         }
       ],
-      "missing": "No Faro-level INE table read (api.ine.pt refuses the container). No council open data exists on dados.gov.pt yet."
+      "missing": [
+        "No Faro-level INE table read (api.ine.pt refuses the container).",
+        "No council open data on dados.gov.pt: the Município de Faro organisation holds 0 datasets."
+      ]
     }
+  },
+  "sections_meta": {
+    "read_at": "2026-12-01T22:34:30Z",
+    "by": "cl-6.place.faro@PrompTugal.dinis",
+    "about": "Section-by-section local information for Faro. Each item has its source URL and read time. Full source list and terms: sources.json."
   }
 }
