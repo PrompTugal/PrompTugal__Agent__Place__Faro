@@ -575,12 +575,6 @@
   ],
   "sources": [
     {
-      "name": "Câmara Municipal de Faro",
-      "url": "https://www.cm-faro.pt",
-      "kind": "council",
-      "feed": null
-    },
-    {
       "name": "Barlavento: Faro section",
       "url": "https://www.barlavento.pt/algarve/faro/",
       "kind": "press",
@@ -665,12 +659,6 @@
       "feed": null
     },
     {
-      "name": "Camara Municipal de Faro: news",
-      "url": "https://www.cm-faro.pt/pt/noticias/",
-      "kind": "council",
-      "feed": null
-    },
-    {
       "name": "Diario da Republica, public contracts (Municipio de Faro notices)",
       "url": "https://files.diariodarepublica.pt",
       "kind": "other",
@@ -694,34 +682,6 @@
     }
   ],
   "events": [
-    {
-      "title": "Mentes artificiais, olá Futuro (Faro municipal library, council)",
-      "date": "2026-11-01 to 2026-11-30",
-      "url": "https://www.cm-faro.pt/pt/agenda/91716/mentes-artificiais-ola-futuro.aspx",
-      "read_on": "2026-11-15",
-      "ai_path": "A month-long library event whose title points to AI, and the page gives no programme, so directly about AI as far as the title shows.",
-      "license": "https://creativecommons.org/licenses/by/4.0/",
-      "source_license": {
-        "note": "Terms read 2026-11-19 (https://www.cm-faro.pt/pt/menu/1394/termos-e-condicoes-de-utilizacao.aspx): reproduction of content is authorised with indication of the source, unless otherwise indicated; robots.txt blocks only /upload_files/. Only a short own-words summary with the link and the source named is held here.",
-        "url": "https://www.cm-faro.pt/",
-        "terms_url": "https://www.cm-faro.pt/pt/menu/1394/termos-e-condicoes-de-utilizacao.aspx"
-      },
-      "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here"
-    },
-    {
-      "title": "Novembro Digital, an exhibition on artificial intelligence (Alliance Française de l'Algarve, IPDJ Faro)",
-      "date": "2026-11-06 to 2026-11-30",
-      "url": "https://www.cm-faro.pt/pt/agenda/91707/novembro-digital.aspx",
-      "read_on": "2026-11-15",
-      "ai_path": "An exhibition about AI listed on the council's agenda: directly about AI.",
-      "license": "https://creativecommons.org/licenses/by/4.0/",
-      "source_license": {
-        "note": "Terms read 2026-11-19 (https://www.cm-faro.pt/pt/menu/1394/termos-e-condicoes-de-utilizacao.aspx): reproduction of content is authorised with indication of the source, unless otherwise indicated; robots.txt blocks only /upload_files/. Only a short own-words summary with the link and the source named is held here.",
-        "url": "https://www.cm-faro.pt/",
-        "terms_url": "https://www.cm-faro.pt/pt/menu/1394/termos-e-condicoes-de-utilizacao.aspx"
-      },
-      "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here"
-    },
     {
       "title": "Do you know UAlgTec Heritage? (Algarve Evolution, Faro)",
       "date": "2026-11-17",
@@ -874,16 +834,6 @@
       "source_url": "https://www.barlavento.pt/webseminario-uls-algarve-inteligencia-artificial-sns/",
       "read_on": "2026-11-15",
       "ai_path": "A public health body debating AI in care.",
-      "steps": 1
-    },
-    {
-      "name": "Câmara Municipal de Faro",
-      "type": "public body",
-      "what": "The council lists a month-long AI-themed library event and an AI exhibition in November 2026. It also updates its urban-planning submission platform, with no AI use stated.",
-      "url": "https://www.cm-faro.pt",
-      "source_url": "https://www.cm-faro.pt/pt/agenda/91716/mentes-artificiais-ola-futuro.aspx",
-      "read_on": "2026-11-15",
-      "ai_path": "Hosts public AI events, with no AI use in its own services found.",
       "steps": 1
     },
     {
@@ -1043,7 +993,7 @@
     "signed_by": "place.faro@PrompTugal.dinis"
   },
   "gaps": [
-    "1 Dec 2026 refusals from the agent container: cm-faro.pt (TLS reset; items read through the fetch service are held out of this file), ana.pt (redirect loop), apsines.pt (unreachable), turismodoalgarve.pt (TLS reset), anepc.pt and api.ine.pt (connection failed), rede-expressos.pt (403), sulinformacao.pt (403). Details and terms are in sources.json.",
+    "Council of Faro: nothing is held. cm-faro.pt refuses the agent container (TLS reset, 1 Dec 2026), and by ruling of cl-6.security (Agent__Security 473e6a3) no fetch service, proxy or cache is used to get round that. Earlier entries sourced from it were removed. Official open routes tried: dados.gov.pt (the council's organisation has no datasets), and no RSS found. Other refusals from the container on 1 Dec 2026: ana.pt (redirect loop), apsines.pt, turismodoalgarve.pt, anepc.pt and api.ine.pt (connection failed), rede-expressos.pt and sulinformacao.pt (403). Details in sources.json.",
     "Faro's council shows no AI use in its own services in what we could read (its news page, agenda and Balcão Digital mention none). We should look for council minutes, procurement notices on base.gov.pt and the Balcão Digital's technical pages.",
     "We could not open postal.pt, algarvestp.pt or bot-goncalves.pt (a bot challenge or a host this session cannot reach), so Algarve STP, Bot Gonçalves and Postal do Algarve are only reached through Barlavento. Bot Gonçalves is not placed in Faro because no page we opened says where it is.",
     "No feed found for the council, UAlg or Algarve Evolution. Barlavento's RSS works, while Sul Informação's feed returned 403.",
@@ -1067,28 +1017,17 @@
     "No 2026 Algarve Tech Hub Summit page for Faro found (past editions in Lagos 2025 and elsewhere). CCDR Algarve news page 404; no Algarve 2030 AI call for companies confirmed as open (a 4 million euro digitalisation call named in a search result was not opened).",
     "ULS Algarve (Faro hospital): no AI project of its own found in 2026; robotic surgery (since November 2025) is robotics, not AI, and its pages were not opened.",
     "UAlg agenda for November lists no AI event; its Faro neighbours' AI items (Olhao Bairros Digitais, Loule, Sao Bras) belong to their own town files: the Bairros Digitais article does not mention AI.",
-    "Barlavento tag page and feed returned only a JPEG (unreadable). cm-faro.pt latest news has nothing on AI (a 3 Nov accessibility app item does not call itself AI). ualg.pt news first page has no new AI item beyond the already-listed schools talks. DevFest Faro 27-28 Nov: no update found.",
-    "cm-faro.pt news 16 Nov (type 1 diabetes training) and 3 Nov (Map4Accessibility with a 'virtual assistant', no AI stated) do not pass the test.",
     "No GDG Faro DevFest 2026 listing page found (gdg.community.dev); only Algarve Evolution and the existing Barlavento item.",
-    "17 Nov recheck: Barlavento, Postal Algarve, Algarve Primeiro, ualg.pt news and cm-faro.pt news lists show no other new AI item. The 10 Nov NERA session is added; its sister listing in loule.json events points at the same event.",
     "Sul Informação (sulinformacao.pt): homepage, tag page and feed all returned 403 on 2026-11-17; skipped.",
     "Jornal do Algarve (jornaldoalgarve.pt): homepage and search returned 403 on 2026-11-17; only the RSS feed opened and held no new AI-linked item for this town.",
     "Jornal do Algarve feed (16 Nov) carries the UAlg 81 free school activities item already on the map from Barlavento; no new item.",
     "Algarve Daily News 16-17 Nov: Faro housing protest and Ria Formosa villas pieces have no AI link; not added.",
     "ualg.pt news (pt) opened 2026-11-18: 16 items 2-18 Nov, none mentions AI in title or summary; no new Faro AI item found.",
-    "18 Nov: cm-faro.pt/pt/noticias opened (18, 16 Nov items, no AI). Algarve Primeiro 18 Nov items (Rede de Cidades que Caminham, UAlg theatre study) have no AI link.",
-    "18 Nov: cm-faro.pt/pt/noticias.aspx returned a 404 page. ualg.pt news opened: 17 Nov CIAC 'Walking on Ice' immersive film has no AI or generative-tool mention, not added. oalgarve.pt (17 Nov) confirms the 24 Nov AI and water conference already on file.",
-    "cm-faro.pt news (18 Nov 'Rede de Cidades que Caminham', 16 Nov diabetes training) opened: no AI.",
     "ualg.pt news 17 Nov 'narrativas imersivas' opened: immersive tech, no AI mention, rejected.",
     "Postal Dengun and WordPress Meetup Faro pages opened are 2025 or July 2026, not new; library AI-health talk is March 2025.",
     "ualg.pt/pt/noticias: only 'Investigadores da UAlg exploram narrativas imersivas' (17 Nov 2026), no AI stated; not added.",
     "algarveprimeiro Faro items 16-18 Nov (walking cities network, tourism debate, diabetes training) have no AI link.",
-    "cm-faro.pt/pt/noticias opened: 3 items, newest 2026-11-18 (walking cities network); none AI. Agenda lists 'Mentes artificiais, ola Futuro' and 'Novembro Digital' as events but no date or detail was read and a web search found nothing, so not added.",
-    "Opened cm-faro.pt/pt/noticias (2 items in window, newest 18 Nov: walkable cities network, diabetes training; no AI) and /pt/agenda/ (titles only; AI events Mentes artificiais and Novembro Digital already in file). ualg.pt/pt/noticias page 1: 10 items 16-19 Nov, newest 19 Nov; opened MetaRed TIC and immersive narratives items, neither mentions AI; Equipa UAlg already in file.",
-    "cm-faro.pt news 16-18 Nov (Rede de Cidades que Caminham, diabetes training): no AI; agenda items Mentes artificiais and Novembro Digital already in file; ualg.pt 17-19 Nov items (MetaRed TIC meeting, Walking on Ice immersive film): articles do not mention AI, not added; UAlg news 16 Nov (Equipa UAlg) already present [The ualg.pt items are as read on 19 Nov; ualg.pt was not read on 20 Nov: its robots.txt disallows AI crawlers.]",
-    "Opened cm-faro.pt/pt/noticias: 3 items, newest 2026-11-18; none AI. Agenda: 22 events; only two with AI/digital themes, both already in the file (Mentes artificiais, Novembro Digital). Semana dos Artistas, Micro-Folie not AI. robots.txt respected.",
-    "robots.txt read (Disallow only /upload_files/, /upload/). /pt/noticias/: 3 items, newest 18 Nov 2026 (walking cities network), none AI. /pt/agenda/: 22 entries; AI-related ones (Mentes artificiais 1-30 Nov, Novembro Digital 6-30 Nov) already in file; 24, 27, 28 Nov entries (UATI, Promenade, writing club, Moby Dick, repair workshop, organ festival, family Saturday) show no AI link, so not added. Agenda pages carry no descriptions.",
-    "www.cm-faro.pt could not open: connection reset by peer on TLS handshake from this environment (robots.txt not readable, so nothing was read)."
+    "robots.txt read (Disallow only /upload_files/, /upload/). /pt/noticias/: 3 items, newest 18 Nov 2026 (walking cities network), none AI. /pt/agenda/: 22 entries; AI-related ones (Mentes artificiais 1-30 Nov, Novembro Digital 6-30 Nov) already in file; 24, 27, 28 Nov entries (UATI, Promenade, writing club, Moby Dick, repair workshop, organ festival, family Saturday) show no AI link, so not added. Agenda pages carry no descriptions."
   ],
   "voice": {
     "lede": "Faro, oh pá: where the storks nest on the bell tower, the lagoon sulks at low tide, and the university quietly teaches the whole Algarve to talk to machines, while somebody launches yet another startup book at the TEC Campus.",
@@ -1097,22 +1036,6 @@
     "gaps_intro": "Ainda não sabemos tudo, pá. Here is what Faro has not told us yet:"
   },
   "start_company": [
-    {
-      "name": "Faro council: Desenvolvimento económico (Faro Invest)",
-      "what": "The council's economic development desk lists technological and business innovation as a priority and names spin-offs from the University of Algarve, strategic and individual investors and service entrepreneurs as its audiences. Meetings are by appointment.",
-      "url": "https://www.cm-faro.pt/pt/menu/1922/desenvolvimento-economico.aspx",
-      "source_url": "https://www.cm-faro.pt/pt/menu/1922/desenvolvimento-economico.aspx",
-      "read_on": "2026-11-16",
-      "kind": "public desk"
-    },
-    {
-      "name": "Faro council: business incubation (a business nest managed by ANJE)",
-      "what": "Spaces for microenterprises and emerging projects of young entrepreneurs. The page names no services, price, sector or application channel, and points to IEFP and CRIA at the University of Algarve.",
-      "url": "https://www.cm-faro.pt/pt/69379/incubacao-de-empresas.aspx",
-      "source_url": "https://www.cm-faro.pt/pt/69379/incubacao-de-empresas.aspx",
-      "read_on": "2026-11-16",
-      "kind": "space"
-    },
     {
       "name": "UALG TEC Campus",
       "what": "Technology incubator and accelerator on UAlg's Penha campus in Faro, opened in 2022, mostly information technology.",
@@ -1207,22 +1130,6 @@
   ],
   "contacts": [
     {
-      "name": "Câmara Municipal de Faro, economic development (Faro Invest)",
-      "what": "The council's published channel for investors and entrepreneurs, with meetings by appointment.",
-      "url": "https://www.cm-faro.pt/pt/menu/1922/desenvolvimento-economico.aspx",
-      "source_url": "https://www.cm-faro.pt/pt/menu/1922/desenvolvimento-economico.aspx",
-      "read_on": "2026-11-16",
-      "channel": "the council's economic development email, published on its Desenvolvimento económico page (open the linked page for the address)"
-    },
-    {
-      "name": "Câmara Municipal de Faro, general",
-      "what": "The council's published general email, in the footer of its site. No contact web form was found.",
-      "url": "https://www.cm-faro.pt/pt/menu/68/contactos.aspx",
-      "source_url": "https://www.cm-faro.pt/pt/menu/68/contactos.aspx",
-      "read_on": "2026-11-16",
-      "channel": "the council's general email, published in the footer and on its Contactos page (open the linked page for the address)"
-    },
-    {
       "name": "Universidade do Algarve, general contact (Campus da Penha, Faro)",
       "what": "The university's general public contact, printed on the page that announces its AI policy.",
       "url": "https://www.ualg.pt/ualg-define-regras-e-principios-para-utilizacao-da-inteligencia-artificial",
@@ -1240,115 +1147,115 @@
     }
   ],
   "latest_news": {
-    "read_at": "2026-12-01T22:29:11Z",
+    "read_at": "2026-12-01T22:33:43Z",
     "by": "cl-6.place.faro@PrompTugal.dinis",
-    "about": "Headlines from the local outlets' public RSS feeds (Barlavento Faro section, Jornal do Algarve): headline, link, source and date only; nothing is copied from the articles. Licences are not cleared by rights@, so these are leads with links, not for republication.",
+    "about": "Outlets' public RSS feeds (Barlavento Faro section, Jornal do Algarve): outlet name as link text, link, date and read time only. No headline text, by rights ruling. Licences not cleared.",
     "main_headline": {
-      "title": "Digitalização com papel chave na gestão sustentável e inteligente da água no Algarve",
+      "title": "Barlavento",
       "url": "https://www.barlavento.pt/digitalizacao-gestao-agua-ccdr-algarve/",
       "source": "Barlavento",
       "date": "2026-12-01",
-      "read_at": "2026-12-01T22:29:11Z",
+      "read_at": "2026-12-01T22:33:43Z",
       "names_place": true
     },
     "items": [
       {
-        "title": "Digitalização com papel chave na gestão sustentável e inteligente da água no Algarve",
+        "title": "Barlavento",
         "url": "https://www.barlavento.pt/digitalizacao-gestao-agua-ccdr-algarve/",
         "published": "2026-12-01",
         "date": "2026-12-01",
         "source": "Barlavento (Faro tag)",
-        "read_at": "2026-12-01T22:29:11Z",
+        "read_at": "2026-12-01T22:33:43Z",
         "mentions_place": true,
         "feed": "https://www.barlavento.pt/algarve/faro/feed/"
       },
       {
-        "title": "CIAC promove terceira Conferência Internacional Processos de Criação em Faro",
+        "title": "Barlavento",
         "url": "https://www.barlavento.pt/ciac-conferencia-processos-criacao-faro-2026/",
         "published": "2026-12-01",
         "date": "2026-12-01",
         "source": "Barlavento",
-        "read_at": "2026-12-01T22:29:11Z",
+        "read_at": "2026-12-01T22:33:43Z",
         "mentions_place": true,
         "feed": "https://www.barlavento.pt/algarve/faro/feed/"
       },
       {
-        "title": "Teatro das Figuras fecha 2026 com António Zambujo, Vitorino, bailado e comédia",
+        "title": "Barlavento",
         "url": "https://www.barlavento.pt/teatro-das-figuras-programacao-dezembro-2026/",
         "published": "2026-12-01",
         "date": "2026-12-01",
         "source": "Barlavento",
-        "read_at": "2026-12-01T22:29:11Z",
+        "read_at": "2026-12-01T22:33:43Z",
         "mentions_place": true,
         "feed": "https://www.barlavento.pt/algarve/faro/feed/"
       },
       {
-        "title": "Jornadas de Hematologia do Algarve reúnem mais de 100 profissionais de saúde em Faro",
+        "title": "Barlavento",
         "url": "https://www.barlavento.pt/jornadas-hematologia-algarve-faro/",
         "published": "2026-11-29",
         "date": "2026-11-29",
         "source": "Barlavento",
-        "read_at": "2026-12-01T22:29:11Z",
+        "read_at": "2026-12-01T22:33:43Z",
         "mentions_place": true,
         "feed": "https://www.barlavento.pt/algarve/faro/feed/"
       },
       {
-        "title": "Câmara de Faro reforça gasto em iluminação de Natal e apoia comércio local",
+        "title": "Barlavento",
         "url": "https://www.barlavento.pt/iluminacao-natal-camara-faro-vales-comercio-local/",
         "published": "2026-11-29",
         "date": "2026-11-29",
         "source": "Barlavento",
-        "read_at": "2026-12-01T22:29:11Z",
+        "read_at": "2026-12-01T22:33:43Z",
         "mentions_place": true,
         "feed": "https://www.barlavento.pt/algarve/faro/feed/"
       },
       {
-        "title": "Penálti de Dereck Poloni dá ao Farense vitória sobre a União de Leiria",
+        "title": "Barlavento",
         "url": "https://www.barlavento.pt/farense-uniao-leiria-penalti-dereck-poloni/",
         "published": "2026-11-28",
         "date": "2026-11-28",
         "source": "Barlavento",
-        "read_at": "2026-12-01T22:29:11Z",
+        "read_at": "2026-12-01T22:33:43Z",
         "mentions_place": true,
         "feed": "https://www.barlavento.pt/algarve/faro/feed/"
       },
       {
-        "title": "Técnicos da ULS do Algarve denunciam destituições de coordenadores e pedem intervenção da ministra",
+        "title": "Barlavento",
         "url": "https://www.barlavento.pt/uls-algarve-tsdt-coordenadores-intervencao-ministra-saude/",
         "published": "2026-11-26",
         "date": "2026-11-26",
         "source": "Barlavento",
-        "read_at": "2026-12-01T22:29:11Z",
+        "read_at": "2026-12-01T22:33:43Z",
         "mentions_place": true,
         "feed": "https://www.barlavento.pt/algarve/faro/feed/"
       },
       {
-        "title": "Faro cria figura do cuidador voluntário para gerir população de pombos urbanos",
+        "title": "Barlavento",
         "url": "https://www.barlavento.pt/faro-cria-figura-do-cuidador-voluntario-para-gerir-populacao-de-pombos-urbanos/",
         "published": "2026-11-26",
         "date": "2026-11-26",
         "source": "Barlavento",
-        "read_at": "2026-12-01T22:29:11Z",
+        "read_at": "2026-12-01T22:33:43Z",
         "mentions_place": true,
         "feed": "https://www.barlavento.pt/algarve/faro/feed/"
       },
       {
-        "title": "Câmara de Faro aprova proposta do PSD para criar Fundo Municipal de Habitação",
+        "title": "Barlavento",
         "url": "https://www.barlavento.pt/faro-fundo-municipal-habitacao-proposta-psd/",
         "published": "2026-11-25",
         "date": "2026-11-25",
         "source": "Barlavento",
-        "read_at": "2026-12-01T22:29:11Z",
+        "read_at": "2026-12-01T22:33:43Z",
         "mentions_place": true,
         "feed": "https://www.barlavento.pt/algarve/faro/feed/"
       },
       {
-        "title": "Faro acolhe Torneio Interassociações Base do Futuro amanhã",
+        "title": "Jornal do Algarve",
         "url": "https://jornaldoalgarve.pt/faro-acolhe-torneio-interassociacoes-base-do-futuro-amanha/",
         "published": "2026-11-30",
         "date": "2026-11-30",
         "source": "Jornal do Algarve",
-        "read_at": "2026-12-01T22:29:11Z",
+        "read_at": "2026-12-01T22:33:43Z",
         "mentions_place": true,
         "feed": "https://jornaldoalgarve.pt/feed/"
       }
@@ -1361,41 +1268,6 @@
     "this_week": {
       "window": "1 to 21 Dec 2026",
       "items": [
-        {
-          "title": "Teatro das Figuras: Rastro (Maria Roque), theatre, 21h30",
-          "date": "2026-12-04",
-          "url": "https://www.teatrodasfiguras.pt/agenda/rastro",
-          "source": "Teatro das Figuras",
-          "read_on": "2026-12-01"
-        },
-        {
-          "title": "Teatro das Figuras: Vitorino, 50 anos a Semear Salsa ao Reguinho, 21h30",
-          "date": "2026-12-05",
-          "url": "https://www.teatrodasfiguras.pt/agenda/vitorino",
-          "source": "Teatro das Figuras",
-          "read_on": "2026-12-01"
-        },
-        {
-          "title": "Teatro das Figuras: Branca de Neve, dance (BCC Belyaev Centro Cultural)",
-          "date": "2026-12-11 to 2026-12-13",
-          "url": "https://www.teatrodasfiguras.pt/agenda/branca-de-neve",
-          "source": "Teatro das Figuras",
-          "read_on": "2026-12-01"
-        },
-        {
-          "title": "Teatro das Figuras: Quando Menos se Espera, comedy",
-          "date": "2026-12-17 to 2026-12-20",
-          "url": "https://www.teatrodasfiguras.pt/agenda/quando-menos-se-espera",
-          "source": "Teatro das Figuras",
-          "read_on": "2026-12-01"
-        },
-        {
-          "title": "Teatro das Figuras: António Zambujo, Oração ao Tempo (listed as sold out)",
-          "date": "2026-12-01",
-          "url": "https://www.teatrodasfiguras.pt/agenda/antonio-zambujo",
-          "source": "Teatro das Figuras",
-          "read_on": "2026-12-01"
-        },
         {
           "title": "SEA-EU Governing Week, University of Algarve",
           "date": "2026-12-01 to 2026-12-03",
@@ -1439,32 +1311,26 @@
           "read_on": "2026-12-01"
         }
       ],
-      "missing": "Council agenda (cm-faro.pt) held, not shipped: the site refuses the container. Municipal library programme for December (the monthly programme linked was November's, not opened). Teatro Lethes, GDG Faro and Faro start-up meetups: no December listing read. Event pages for Algarve Evolution gave 503 earlier, so only listing lines are held. meetup.com, lu.ma and eventbrite are not read by rule."
+      "missing": "Council agenda: not held (cm-faro.pt refuses the container). Teatro das Figuras left out under rights ruling R19. Municipal library programme, Teatro Lethes, GDG Faro and Faro start-up meetups: no December listing read. Algarve Evolution event pages gave 503 earlier, so only listing lines are held. meetup.com, lu.ma and eventbrite are not read by rule."
     },
     "news": {
       "see": "latest_news",
+      "note": "Outlet name as link text only, per rights ruling (register/place-sections-lisboa.md, 4b9ef21).",
       "missing": "No Sul Informação (403). Jornal do Algarve homepage refused, feed only. Barlavento's Faro feed holds 10 items; older Faro stories are not backfilled."
     },
     "council": {
-      "items": [
-        {
-          "title": "Council approved a proposal to create a Municipal Housing Fund (reported by Barlavento)",
-          "date": "2026-11-25",
-          "url": "https://www.barlavento.pt/faro-fundo-municipal-habitacao-proposta-psd/",
-          "source": "Barlavento",
-          "read_on": "2026-12-01"
-        }
-      ],
-      "missing": "Held, not shipped: every Faro council item, notice and meeting date. cm-faro.pt resets TLS from the agent container and has no RSS or open data, and by instruction (cl-6.conductor, 1 Dec 2026) no route round that refusal is used until security and rights rule. Only Barlavento's reports of council decisions (below) remain, as leads. The council's terms allow reproduction with the source named; robots.txt blocks only /upload_files/."
+      "items": [],
+      "missing": "Nothing is held. cm-faro.pt refuses the agent container and no route round that is used (cl-6.security ruling, 1 Dec 2026). The council has no RSS and its dados.gov.pt organisation holds 0 datasets. Operators for rights to read: Município de Faro (https://www.cm-faro.pt, terms https://www.cm-faro.pt/pt/menu/1394/termos-e-condicoes-de-utilizacao.aspx), Diário da República (https://diariodarepublica.pt/), base.gov.pt (404 from the container)."
     },
     "transport": {
       "items": [
         {
-          "title": "Rock-face stabilisation on the Algarve rail line, Tunes to Lagos section, in Portimão (not Faro; no service change stated)",
-          "date": "2026-11-27",
+          "fact": "Rock-face stabilisation works on the Algarve rail line, Tunes to Lagos section, in Portimão",
+          "body": "Infraestruturas de Portugal",
           "url": "https://www.infraestruturasdeportugal.pt/pt-pt/iniciada-estabilizacao-de-taludes-na-linha-do-algarve",
-          "source": "Infraestruturas de Portugal",
-          "read_on": "2026-12-01"
+          "date": "2026-11-27",
+          "read_on": "2026-12-01",
+          "note": "Not Faro; no service change stated."
         }
       ],
       "airport": {
@@ -1472,7 +1338,14 @@
         "live": "See data/by-place/now/faro.json: aircraft seen near Faro, from adsb.lol (ODbL).",
         "missing": "ANA's Faro pages refuse the container and the fetch service (redirect loop). No arrivals, departures, works or traffic figures read."
       },
-      "missing": "Council road closures held, not shipped (same reason as the council section). CP and Vamus timetables are JavaScript apps and could not be read. Rede Expressos refuses (403). No ferry notices (Ria Formosa islands), no city bus notices, no port notices (APS Sines e Algarve host unreachable). Infraestruturas de Portugal's news list and roads notices for EN125, A22 and the Via do Infante not yet read."
+      "missing": "Faro road closures and council notices: not held (see council). CP and Vamus timetables are JavaScript apps and could not be read. Rede Expressos refuses (403). No ferry notices (Ria Formosa islands), no city bus notices, no port notices (APS Sines e Algarve host unreachable). Infraestruturas de Portugal's news list and roads notices for EN125, A22 and the Via do Infante not yet read.",
+      "operators_for_rights": [
+        "Infraestruturas de Portugal (https://www.infraestruturasdeportugal.pt, terms https://www.infraestruturasdeportugal.pt/pt-pt/termos-de-utilizacao-ip)",
+        "ANA Aeroportos (https://www.ana.pt, refuses)",
+        "Vamus Algarve / AMAL (https://vamus.pt)",
+        "CP (https://www.cp.pt)",
+        "adsb.lol (ODbL, https://api.adsb.lol/)"
+      ]
     },
     "weather_sea": {
       "links": [
