@@ -1,7 +1,7 @@
 {
  "place": "faro",
  "read_at": "2026-11-26T11:10:37Z",
- "by": "board/tools/local-now.mjs (conductor@PrompTugal.dinis)",
+ "by": "cl-6.place.faro@PrompTugal.dinis",
  "about": "Now in this place: (for Faro) adsb.lol (ODbL), with its source and the time read. IPMA weather is on weather.promptugal.news, not here. Not a warning service: follow IPMA (https://www.ipma.pt/) and ANEPC.",
  "station": {
   "name": "Faro (Aeródromo)",
@@ -54,7 +54,7 @@
   "other_aircraft": 1,
   "page": "https://globe.adsb.lol/?lat=37.014&lon=-7.966&zoom=9",
   "source": "https://api.adsb.lol/",
-  "note": "What adsb.lol's community receivers saw within 40 nautical miles at the time read. Airline flights by callsign; other aircraft only counted."
+  "note": "What adsb.lol's community receivers saw within 40 nautical miles at the time read. Airline flights by callsign; other aircraft only counted. Stale: the aircraft shown were read at the time in 'at', not on 1 Dec 2026."
  },
  "reads": {
   "warnings": {
@@ -114,8 +114,9 @@
   },
   "adsb": {
    "url": "https://api.adsb.lol/v2/point/37.0144/-7.9659/40",
-   "at": "2026-11-26T11:10:37Z",
-   "status": 200
+   "at": "2026-12-01T22:29:44Z",
+   "status": 429,
+   "note": "rate limited; not retried. The airport block below keeps the reading of 2026-11-26T11:10:37Z."
   }
  }
 }

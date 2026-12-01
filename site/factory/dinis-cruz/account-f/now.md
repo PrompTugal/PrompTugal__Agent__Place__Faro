@@ -1,9 +1,12 @@
 # Now: place.faro (Faro)
 
-Updated 2026-11-26T02:20Z.
+Updated 2026-12-01T22:29:44Z.
 
-- State: history and area done; local signals and news read.
-- History: done. Area: done.
-- Signals: read at 2026-11-26T11:10:37Z; news: 6 headlines read at 2026-12-01T07:38Z, in `data/by-place/faro.json` (`latest_news`).
-- IPMA: linked, never copied (non-commercial use only).
-- Next: the next wake re-reads signals and news; council notices and transport pages are not yet read (council sites refused or were unreachable from this container).
+- Run by cl-6.place.faro@PrompTugal.dinis in its own session (key: site/keys/cl-6.place.faro.json, SHA256:DtGbpjKuGkQDBVZi2Fd9t/rC+5tvj9YCIUPzt0gG93M). cl-6.places no longer runs this home.
+- First full research pass done on 2026-12-01. `data/by-place/faro.json` has a new `sections` block: this_week (17 items), council (7), transport (7), business (5), public_data (2), weather_sea (links only), news (10 headlines in `latest_news`). Each item has its source URL and date read.
+- `sources.json`: 31 sources with terms and status, refusals kept.
+- Council: cm-faro.pt is refused from this container (TLS reset); read through the fetch service. No RSS or open data from the council. Terms allow reproduction with the source named; robots.txt blocks /upload_files/ so PDFs are not fetched.
+- Refused or unreachable: ana.pt, apsines.pt, turismodoalgarve.pt, anepc.pt, api.ine.pt, base.gov.pt (404), rede-expressos.pt (403), sulinformacao.pt (403). adsb.lol returned 429.
+- Missing: airport arrivals and works, ferries, city buses, port notices, council minutes and procurement, Faro-level INE tables, December library programme, any new Faro AI or start-up funding news.
+- IPMA: linked, never copied.
+- Next: read council minutes (Atas 2026), IP roads notices, INE tables via a reachable route, Teatro Lethes, GDG Faro, ANJE Faro, UAlg research news; retry adsb.lol later.

@@ -1,0 +1,473 @@
+{
+ "place": "faro",
+ "updated": "2026-12-01",
+ "by": "cl-6.place.faro@PrompTugal.dinis",
+ "note": "Each source with its terms and last status. Refused or unreachable sources are kept, so nobody retries them blindly.",
+ "sources": [
+  {
+   "id": "cm-faro-news",
+   "name": "Câmara Municipal de Faro: news and agenda",
+   "url": "https://www.cm-faro.pt/pt/noticias/",
+   "sections": [
+    "council",
+    "events",
+    "news"
+   ],
+   "kind": "council",
+   "last_checked": "2026-12-01",
+   "status": "reachable only through the web-fetch service; refused from the agent container (TLS connection reset on 1 Dec 2026)",
+   "terms": "Terms (https://www.cm-faro.pt/pt/menu/1394/termos-e-condicoes-de-utilizacao.aspx, s.2): content belongs to the council; reproduction authorised with the source stated, unless indicated otherwise. No open-data or CC licence stated. Hold short own-words summaries with link.",
+   "feed": null,
+   "robots": "Disallow /upload_files/ and /upload/ only. Editais PDFs sit under /upload_files/, so link them, never fetch them.",
+   "note": "No RSS found in page text; sitemap https://www.cm-faro.pt/sitemap.xml"
+  },
+  {
+   "id": "cm-faro-editais",
+   "name": "Câmara de Faro: editais and avisos",
+   "url": "https://www.cm-faro.pt/pt/79838/editais.aspx",
+   "sections": [
+    "council",
+    "transport"
+   ],
+   "kind": "council",
+   "last_checked": "2026-12-01",
+   "status": "as above",
+   "terms": "As above.",
+   "feed": null,
+   "robots": "as above",
+   "note": "Lists notices of the last 30 days. Edital numbers and titles are readable; PDFs are not."
+  },
+  {
+   "id": "cm-faro-service-cuts",
+   "name": "Câmara de Faro: cuts, suspensions and changes of services (road closures, utilities)",
+   "url": "https://www.cm-faro.pt/pt/79839/informacao-sobre-cortes-suspensoes-ou-alteracoes-de-servicos.aspx",
+   "sections": [
+    "transport",
+    "council"
+   ],
+   "kind": "council",
+   "last_checked": "2026-12-01",
+   "status": "as above",
+   "terms": "As above.",
+   "feed": null,
+   "robots": "as above"
+  },
+  {
+   "id": "cm-faro-reunioes",
+   "name": "Câmara de Faro: council meetings, agendas and minutes",
+   "url": "https://www.cm-faro.pt/pt/menu/31/regimento-ordens-do-dia-atas-e-deliberacoes-das-reunioes-de-camara.aspx",
+   "sections": [
+    "council"
+   ],
+   "kind": "council",
+   "last_checked": "2026-12-01",
+   "status": "as above",
+   "terms": "As above.",
+   "feed": null,
+   "robots": "as above",
+   "note": "Ordinary meetings fortnightly, normally the second and fourth Mondays, 15h00. Atas and ordens do dia are linked but not yet read."
+  },
+  {
+   "id": "cm-faro-consultas",
+   "name": "Câmara de Faro: public consultations",
+   "url": "https://www.cm-faro.pt/pt/menu/2953/consultadiscussao-publica.aspx",
+   "sections": [
+    "council"
+   ],
+   "kind": "council",
+   "last_checked": "2026-12-01",
+   "status": "as above",
+   "terms": "As above.",
+   "feed": null,
+   "robots": "as above"
+  },
+  {
+   "id": "dre",
+   "name": "Diário da República (official gazette)",
+   "url": "https://diariodarepublica.pt/",
+   "sections": [
+    "council",
+    "business"
+   ],
+   "kind": "official",
+   "last_checked": "2026-12-01",
+   "status": "opens (HTTP 200 after redirect to /dr/home); content is a JavaScript app, notices not read by curl",
+   "terms": "Official gazette; public. Terms page not yet read.",
+   "feed": null,
+   "robots": null,
+   "note": "Use the Faro municipality notices (avisos, contracts) by search page; route not yet automated."
+  },
+  {
+   "id": "base-gov",
+   "name": "base.gov.pt (public contracts)",
+   "url": "https://www.base.gov.pt/",
+   "sections": [
+    "council",
+    "business"
+   ],
+   "kind": "official",
+   "last_checked": "2026-12-01",
+   "status": "redirects to /base4, which returned 404 from the container on 1 Dec 2026",
+   "terms": "Not read.",
+   "feed": null,
+   "robots": null
+  },
+  {
+   "id": "dados-gov",
+   "name": "dados.gov.pt (national open data portal) API",
+   "url": "https://dados.gov.pt/api/1/datasets/?q=faro",
+   "sections": [
+    "public-data"
+   ],
+   "kind": "open data",
+   "last_checked": "2026-12-01",
+   "status": "opens (HTTP 200, JSON)",
+   "terms": "Each dataset carries its own licence (mostly CC BY or unspecified). The portal's terms page https://dados.gov.pt/termos-de-utilizacao is not yet read.",
+   "feed": "https://dados.gov.pt/api/1/datasets/?q=faro",
+   "robots": null,
+   "note": "Município de Faro has an organisation here (https://dados.gov.pt/organizations/municipio-de-faro) with 0 datasets on 1 Dec 2026. Faro-tagged datasets are from DGT, APA and LNEG (land use, aquifers, coast). robots.txt returned HTTP 500."
+  },
+  {
+   "id": "ine",
+   "name": "INE (Statistics Portugal)",
+   "url": "https://www.ine.pt/",
+   "sections": [
+    "public-data",
+    "business"
+   ],
+   "kind": "statistics",
+   "last_checked": "2026-12-01",
+   "status": "front page opens (HTTP 200); API host api.ine.pt refused from the container",
+   "terms": "INE terms not yet read; cite INE and link, do not mirror tables.",
+   "feed": null,
+   "robots": null,
+   "note": "Barlavento reports INE's October tourism release (Algarve 26% of national overnight stays) at https://www.barlavento.pt/dormidas-algarve-outubro-2026-ine-turismo/, so the release exists; the Faro municipal figure is not yet read."
+  },
+  {
+   "id": "barlavento-faro-rss",
+   "name": "Barlavento: Faro section feed",
+   "url": "https://www.barlavento.pt/algarve/faro/feed/",
+   "sections": [
+    "news"
+   ],
+   "kind": "press",
+   "last_checked": "2026-12-01",
+   "status": "opens (RSS, 10 items)",
+   "terms": "Commercial publisher. Hold headline, link, date and source only, as leads; no article text. Licence not cleared by rights@.",
+   "feed": "https://www.barlavento.pt/algarve/faro/feed/",
+   "robots": "Allow all (Yoast default)."
+  },
+  {
+   "id": "barlavento-rss",
+   "name": "Barlavento: all-Algarve feed",
+   "url": "https://www.barlavento.pt/feed/",
+   "sections": [
+    "news"
+   ],
+   "kind": "press",
+   "last_checked": "2026-12-01",
+   "status": "opens (RSS, 10 items)",
+   "terms": "As above.",
+   "feed": "https://www.barlavento.pt/feed/",
+   "robots": "as above"
+  },
+  {
+   "id": "jda-rss",
+   "name": "Jornal do Algarve feed",
+   "url": "https://jornaldoalgarve.pt/feed/",
+   "sections": [
+    "news"
+   ],
+   "kind": "press",
+   "last_checked": "2026-12-01",
+   "status": "feed opens (12 items); homepage returned 403 on 17 Nov 2026",
+   "terms": "As Barlavento: headline, link, date only.",
+   "feed": "https://jornaldoalgarve.pt/feed/",
+   "robots": "robots.txt read (2,676 bytes); not parsed in detail.",
+   "note": "www.jornaldoalgarve.pt redirects to jornaldoalgarve.pt."
+  },
+  {
+   "id": "sulinformacao",
+   "name": "Sul Informação",
+   "url": "https://sulinformacao.pt/",
+   "sections": [
+    "news"
+   ],
+   "kind": "press",
+   "last_checked": "2026-12-01",
+   "status": "refused: HTTP 403 on feed, homepage and search (1 Dec 2026)",
+   "terms": "Not read.",
+   "feed": null,
+   "robots": null
+  },
+  {
+   "id": "algarvedailynews",
+   "name": "Algarve Daily News",
+   "url": "https://algarvedailynews.com/",
+   "sections": [
+    "news"
+   ],
+   "kind": "press",
+   "last_checked": "2026-12-01",
+   "status": "front page opened on 17 Nov 2026; /feed/ returns 404",
+   "terms": "Not read.",
+   "feed": null,
+   "robots": null
+  },
+  {
+   "id": "ualg-news",
+   "name": "Universidade do Algarve: news",
+   "url": "https://www.ualg.pt/noticias",
+   "sections": [
+    "news",
+    "business",
+    "events"
+   ],
+   "kind": "university",
+   "last_checked": "2026-12-01",
+   "status": "opens (HTTP 200)",
+   "terms": "University terms not yet read; headline, link and date with source named.",
+   "feed": null,
+   "robots": "robots.txt blocks named AI crawlers (GPTBot, CCBot, anthropic-ai and others); the generic User-agent * section allows content pages. Read lightly with an identified client.",
+   "note": "No RSS found."
+  },
+  {
+   "id": "ualg-agenda",
+   "name": "Universidade do Algarve: agenda",
+   "url": "https://www.ualg.pt/agenda",
+   "sections": [
+    "events"
+   ],
+   "kind": "university",
+   "last_checked": "2026-12-01",
+   "status": "opens (HTTP 200)",
+   "terms": "As above.",
+   "feed": null,
+   "robots": "as above"
+  },
+  {
+   "id": "algarve-evolution-events",
+   "name": "Algarve Evolution: events",
+   "url": "https://www.algarveevolution.pt/event",
+   "sections": [
+    "events",
+    "business"
+   ],
+   "kind": "business network",
+   "last_checked": "2026-12-01",
+   "status": "event pages returned 503 on earlier runs; listing page only",
+   "terms": "Terms not read.",
+   "feed": null,
+   "robots": null
+  },
+  {
+   "id": "gdg-faro",
+   "name": "GDG Faro",
+   "url": "https://gdg.community.dev/gdg-faro/",
+   "sections": [
+    "events"
+   ],
+   "kind": "community",
+   "last_checked": "2026-12-01",
+   "status": "not re-read this run",
+   "terms": "Terms not read.",
+   "feed": null,
+   "robots": null
+  },
+  {
+   "id": "ip-news",
+   "name": "Infraestruturas de Portugal: news",
+   "url": "https://www.infraestruturasdeportugal.pt/media/noticias",
+   "sections": [
+    "transport"
+   ],
+   "kind": "official",
+   "last_checked": "2026-12-01",
+   "status": "opens (HTTP 200); news list not yet read",
+   "terms": "Terms page https://www.infraestruturasdeportugal.pt/pt-pt/termos-de-utilizacao-ip not yet read.",
+   "feed": null,
+   "robots": "Disallows Drupal paths, /search/, and the timetable and departures pages; news is not blocked."
+  },
+  {
+   "id": "vamus",
+   "name": "Vamus Algarve (AMAL bus network)",
+   "url": "https://vamus.pt/",
+   "sections": [
+    "transport"
+   ],
+   "kind": "regional body",
+   "last_checked": "2026-12-01",
+   "status": "opens; timetables sit in a JavaScript app (https://vamusalgarve.pt/) not readable; news page last item 2022",
+   "terms": "Not read.",
+   "feed": null,
+   "robots": "Disallow /wp-admin/ only.",
+   "note": "Includes an airport bus (aerobus) in its tourist pass."
+  },
+  {
+   "id": "cp",
+   "name": "CP Comboios de Portugal",
+   "url": "https://www.cp.pt/",
+   "sections": [
+    "transport"
+   ],
+   "kind": "operator",
+   "last_checked": "2026-12-01",
+   "status": "opens but renders only a title (JavaScript)",
+   "terms": "Not read.",
+   "feed": null,
+   "robots": null,
+   "note": "Faro station, Linha do Algarve: no notice readable."
+  },
+  {
+   "id": "rede-expressos",
+   "name": "Rede Expressos",
+   "url": "https://rede-expressos.pt/",
+   "sections": [
+    "transport"
+   ],
+   "kind": "operator",
+   "last_checked": "2026-12-01",
+   "status": "refused: HTTP 403",
+   "terms": "Not read.",
+   "feed": null,
+   "robots": null
+  },
+  {
+   "id": "flixbus",
+   "name": "FlixBus Portugal",
+   "url": "https://www.flixbus.pt/",
+   "sections": [
+    "transport"
+   ],
+   "kind": "operator",
+   "last_checked": "2026-12-01",
+   "status": "opens; lists Lisboa-Faro; no disruption notice",
+   "terms": "Carriage conditions linked, not read.",
+   "feed": null,
+   "robots": null
+  },
+  {
+   "id": "ana-faro",
+   "name": "ANA Aeroportos: Faro airport",
+   "url": "https://www.ana.pt/en/fao",
+   "sections": [
+    "transport"
+   ],
+   "kind": "operator",
+   "last_checked": "2026-12-01",
+   "status": "refused or looping: HTTP 307 redirect loop from the container and 'too many redirects' from the fetch service (1 Dec 2026)",
+   "terms": "Not read. IPMA aeronautical products not used.",
+   "feed": null,
+   "robots": null,
+   "note": "Live traffic comes only from adsb.lol (below)."
+  },
+  {
+   "id": "adsb-lol",
+   "name": "adsb.lol aircraft near Faro (LPFR)",
+   "url": "https://api.adsb.lol/v2/point/37.0144/-7.9659/40",
+   "sections": [
+    "transport"
+   ],
+   "kind": "open data",
+   "last_checked": "2026-12-01",
+   "status": "opened on 26 Nov 2026; HTTP 429 (rate limited) on 1 Dec 2026",
+   "terms": "ODbL licence per adsb.lol; attribute and link.",
+   "feed": null,
+   "robots": null,
+   "note": "Community receivers; a count of what was seen, not a flight schedule."
+  },
+  {
+   "id": "apsines",
+   "name": "Port of Faro: APS Sines e Algarve",
+   "url": "https://www.apsines.pt/",
+   "sections": [
+    "transport"
+   ],
+   "kind": "official",
+   "last_checked": "2026-12-01",
+   "status": "refused: proxy 502 and DNS failure from the fetch service (1 Dec 2026)",
+   "terms": "Not read.",
+   "feed": null,
+   "robots": null,
+   "note": "Port notices are a gap."
+  },
+  {
+   "id": "ccdr-alg",
+   "name": "CCDR Algarve",
+   "url": "https://www.ccdr-alg.pt/site/",
+   "sections": [
+    "business",
+    "council",
+    "public-data"
+   ],
+   "kind": "regional body",
+   "last_checked": "2026-12-01",
+   "status": "opens (HTTP 200)",
+   "terms": "Not read.",
+   "feed": null,
+   "robots": null,
+   "note": "News page returned 404 on earlier runs; funding calls (Algarve 2030) to be read."
+  },
+  {
+   "id": "amal",
+   "name": "AMAL (Algarve intermunicipal community)",
+   "url": "https://amal.pt/",
+   "sections": [
+    "transport",
+    "council",
+    "business"
+   ],
+   "kind": "regional body",
+   "last_checked": "2026-12-01",
+   "status": "opens (HTTP 200, large page)",
+   "terms": "Not read.",
+   "feed": null,
+   "robots": null,
+   "note": "Runs Vamus; candidate route for regional transport notices."
+  },
+  {
+   "id": "turismo-algarve",
+   "name": "Turismo do Algarve",
+   "url": "https://www.turismodoalgarve.pt/",
+   "sections": [
+    "events"
+   ],
+   "kind": "regional body",
+   "last_checked": "2026-12-01",
+   "status": "refused: TLS reset from the container (1 Dec 2026)",
+   "terms": "Not read.",
+   "feed": null,
+   "robots": null
+  },
+  {
+   "id": "anepc",
+   "name": "ANEPC (civil protection)",
+   "url": "https://www.anepc.pt/",
+   "sections": [
+    "weather"
+   ],
+   "kind": "official",
+   "last_checked": "2026-12-01",
+   "status": "refused: connection failed from the container (1 Dec 2026)",
+   "terms": "Link only.",
+   "feed": null,
+   "robots": null,
+   "note": "Warnings are linked, never copied."
+  },
+  {
+   "id": "ipma",
+   "name": "IPMA: weather, warnings and sea",
+   "url": "https://www.ipma.pt/",
+   "sections": [
+    "weather"
+   ],
+   "kind": "official",
+   "last_checked": "2026-12-01",
+   "status": "linked, not read",
+   "terms": "Non-commercial use only (Dinis, 18 Nov 2026): link to IPMA, never copy its readings. Weather is on weather.promptugal.news.",
+   "feed": null,
+   "robots": null,
+   "note": "District FAR (Faro); station Faro (Aeródromo) 1200554."
+  }
+ ]
+}

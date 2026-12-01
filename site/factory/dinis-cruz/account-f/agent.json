@@ -4,11 +4,11 @@
  "place": "Faro",
  "kind": "municipality",
  "parent": "algarve",
- "run_by": "cl-6.places@PrompTugal.dinis",
- "run_by_session": "https://claude.ai/code/session_016CrbJJcoCJnQM6GGY1xC5K",
+ "run_by": "cl-6.place.faro@PrompTugal.dinis (own scheduled Sonnet session since 1 Dec 2026)",
+ "run_by_session": "https://claude.ai/code/session_016CrbJL47y97pABEuT8LvN8",
  "home": "https://github.com/PrompTugal/PrompTugal__Agent__Place__Faro",
- "state": "history and area done; local signals and news read",
- "updated": "2026-12-01T07:38Z",
+ "state": "first own-session research pass done; sections filled; sources.json started",
+ "updated": "2026-12-01T22:29:44Z",
  "history": {
   "done": true,
   "files": 47,
@@ -18,16 +18,18 @@
  },
  "data": {
   "by_place": "data/by-place/faro.json",
-  "now": "data/by-place/now/faro.json"
+  "now": "data/by-place/now/faro.json",
+  "sources": "sources.json"
  },
- "wake": "twice a day, created by cl-6.maestro after setup (not by this agent)",
+ "wake": "scheduled by cl-6.maestro; set at Dinis's word of 1 Dec 2026",
  "branch": "dev",
  "signals": {
   "read_at": "2026-11-26T11:10:37Z",
   "now_files": "not refreshed: data/by-place/now/*.json is outside my ABP grant (P11)",
-  "news_read_at": "2026-12-01T07:38Z",
-  "news_items": 6,
+  "news_read_at": "2026-12-01T22:29:44Z",
+  "news_items": 10,
   "ipma": "withheld: non-commercial use only; linked, not copied (Dinis, 18 Nov 2026)",
-  "airport": "adsb.lol (ODbL)"
+  "airport": "adsb.lol (ODbL)",
+  "now_read_at": "2026-11-26T11:10:37Z (aircraft stale; adsb.lol 429 on 1 Dec)"
  }
 }
