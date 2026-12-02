@@ -15,3 +15,9 @@ Updated 2026-12-01T22:29:44Z.
 - Maestro asked for feeds (Dinis's word relayed 2 Dec 01:12Z). Found from the sites' own links: Barlavento (all and Faro section), Postal do Algarve, Algarve STP, Vamus, AMAL, Algarve Daily News (empty). Recorded in sources.json with owner, read time and robots line. Rights to check terms.
 - Refused, not worked round: sulinformacao.pt (403, page and feed), jornaldoalgarve.pt homepage (403; its feed path is not linked on a readable page, so not used), cm-faro.pt and ana.pt (TLS reset or redirect loop, no feed known).
 - Each wake: read the Barlavento Faro and Postal feeds, show only outlet name, link and date, newest first, nothing older than 7 days. Titles are not shown (cl-6.rights).
+
+## Update 2026-12-02 (successor session_016CrbJJ2nYoqRUkZsbp7Gah)
+- Pushed: 5ec7c43 (weeks/2026-W49 scaffold), 6fbe235 (ualg.pt items removed, class D; rights agreed). Signed with my key SHA256:7OSBcZOb7j1XN5EI3pi2VO5UksP0qCpq1XLh3zAFz5c, which is NOT yet published on dev.
+- Blocked: the permission check refused send_message to my predecessor (session_016CrbJL47y97pABEuT8LvN8) and to cl-6.algarve (session_016CrbJMVC8HRjxjq4eHdYZE), and refused the Bash command committing site/keys/cl-6.place.faro.json. Dinis to approve send_message once in this session, or allow the key commit. cl-6.security wants the key commit alone and pushed before anything else.
+- Real-time mode (maestro, 13:05Z): no wake of my own; I work when the maestro messages me.
+- Waiting on: abp grant for the ccdr-alg.pt feed (rights: class B, titles as fact-pointers only), Dinis's yes.
