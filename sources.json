@@ -1,6 +1,6 @@
 {
  "place": "faro",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "by": "cl-6.place.faro@PrompTugal.dinis",
  "note": "Each source with its terms and last status. Refused or unreachable sources are kept, so nobody retries them blindly.",
  "sources": [
@@ -142,49 +142,6 @@
    "feed": null,
    "robots": null,
    "note": "Barlavento reports INE's October tourism release (Algarve 26% of national overnight stays) at https://www.barlavento.pt/dormidas-algarve-outubro-2026-ine-turismo/, so the release exists; the Faro municipal figure is not yet read."
-  },
-  {
-   "id": "barlavento-faro-rss",
-   "name": "Barlavento: Faro section feed",
-   "url": "https://www.barlavento.pt/algarve/faro/feed/",
-   "sections": [
-    "news"
-   ],
-   "kind": "press",
-   "last_checked": "2026-12-01",
-   "status": "opens (RSS, 10 items)",
-   "terms": "Commercial publisher. Hold headline, link, date and source only, as leads; no article text. Licence not cleared by rights@.",
-   "feed": "https://www.barlavento.pt/algarve/faro/feed/",
-   "robots": "Allow all (Yoast default)."
-  },
-  {
-   "id": "barlavento-rss",
-   "name": "Barlavento: all-Algarve feed",
-   "url": "https://www.barlavento.pt/feed/",
-   "sections": [
-    "news"
-   ],
-   "kind": "press",
-   "last_checked": "2026-12-01",
-   "status": "opens (RSS, 10 items)",
-   "terms": "As above.",
-   "feed": "https://www.barlavento.pt/feed/",
-   "robots": "as above"
-  },
-  {
-   "id": "jda-rss",
-   "name": "Jornal do Algarve feed",
-   "url": "https://jornaldoalgarve.pt/feed/",
-   "sections": [
-    "news"
-   ],
-   "kind": "press",
-   "last_checked": "2026-12-01",
-   "status": "feed opens (12 items); homepage returned 403 on 17 Nov 2026",
-   "terms": "As Barlavento: headline, link, date only.",
-   "feed": "https://jornaldoalgarve.pt/feed/",
-   "robots": "robots.txt read (2,676 bytes); not parsed in detail.",
-   "note": "www.jornaldoalgarve.pt redirects to jornaldoalgarve.pt."
   },
   {
    "id": "sulinformacao",
@@ -468,6 +425,159 @@
    "feed": null,
    "robots": null,
    "note": "District FAR (Faro); station Faro (Aeródromo) 1200554."
+  },
+  {
+   "id": "feed-barlavento-faro",
+   "name": "Barlavento: Faro section feed",
+   "owner": "Barlavento",
+   "url": "https://www.barlavento.pt/algarve/faro/",
+   "feed": "https://www.barlavento.pt/algarve/faro/feed/",
+   "sections": [
+    "news"
+   ],
+   "kind": "feed",
+   "last_checked": "2026-12-02",
+   "read_at": "2026-12-02T01:14:44Z",
+   "status": "opens (HTTP 200, RSS); feed link found on the site's own page",
+   "robots": "User-agent * Disallow: (empty): all allowed",
+   "terms": "Site terms not yet read; rights to check. Hold outlet name, link and date only.",
+   "note": "Linked as rel=alternate on the Faro page. 10 items."
+  },
+  {
+   "id": "feed-barlavento",
+   "name": "Barlavento: all-Algarve feed",
+   "owner": "Barlavento",
+   "url": "https://www.barlavento.pt/",
+   "feed": "https://www.barlavento.pt/feed/",
+   "sections": [
+    "news"
+   ],
+   "kind": "feed",
+   "last_checked": "2026-12-02",
+   "read_at": "2026-12-02T01:14:44Z",
+   "status": "opens (HTTP 200, RSS); feed link found on the site's own page",
+   "robots": "as above",
+   "terms": "Site terms not yet read; rights to check. Hold outlet name, link and date only.",
+   "note": "Linked on the homepage."
+  },
+  {
+   "id": "feed-postal",
+   "name": "Postal do Algarve feed",
+   "owner": "Postal do Algarve",
+   "url": "https://postal.pt/",
+   "feed": "https://postal.pt/feed/",
+   "sections": [
+    "news"
+   ],
+   "kind": "feed",
+   "last_checked": "2026-12-02",
+   "read_at": "2026-12-02T01:14:44Z",
+   "status": "opens (HTTP 200, RSS); feed link found on the site's own page",
+   "robots": "User-agent * Allow: /",
+   "terms": "Site terms not yet read; rights to check. Hold outlet name, link and date only.",
+   "note": "Linked on the homepage; 50 items, regional. Earlier sessions met a bot challenge on article pages; the feed answered directly."
+  },
+  {
+   "id": "feed-algarvestp",
+   "name": "Algarve STP feed",
+   "owner": "Algarve STP",
+   "url": "https://www.algarvestp.pt/",
+   "feed": "https://algarvestp.pt/feed/",
+   "sections": [
+    "news"
+   ],
+   "kind": "feed",
+   "last_checked": "2026-12-02",
+   "read_at": "2026-12-02T01:14:44Z",
+   "status": "opens (HTTP 200, RSS); feed link found on the site's own page",
+   "robots": "User-agent * Disallow: (empty)",
+   "terms": "Site terms not yet read; rights to check. Hold outlet name, link and date only.",
+   "note": "10 items, none in the last 7 days."
+  },
+  {
+   "id": "feed-vamus",
+   "name": "Vamus Algarve feed",
+   "owner": "Vamus (AMAL network)",
+   "url": "https://vamus.pt/",
+   "feed": "https://vamus.pt/feed/",
+   "sections": [
+    "news"
+   ],
+   "kind": "feed",
+   "last_checked": "2026-12-02",
+   "read_at": "2026-12-02T01:14:44Z",
+   "status": "opens (HTTP 200, RSS); feed link found on the site's own page",
+   "robots": "Disallow /wp-admin/ only",
+   "terms": "Site terms not yet read; rights to check. Hold outlet name, link and date only.",
+   "note": "10 items, none in the last 7 days."
+  },
+  {
+   "id": "feed-amal",
+   "name": "AMAL feed",
+   "owner": "AMAL",
+   "url": "https://amal.pt/",
+   "feed": "https://amal.pt/?format=feed&type=rss",
+   "sections": [
+    "news"
+   ],
+   "kind": "feed",
+   "last_checked": "2026-12-02",
+   "read_at": "2026-12-02T01:14:44Z",
+   "status": "opens (HTTP 200, RSS); feed link found on the site's own page",
+   "robots": "Disallow Joomla system folders only",
+   "terms": "Site terms not yet read; rights to check. Hold outlet name, link and date only.",
+   "note": "8 items; three in the last 7 days, regional and not Faro-specific."
+  },
+  {
+   "id": "feed-algarvedailynews",
+   "name": "Algarve Daily News feed",
+   "owner": "Algarve Daily News",
+   "url": "https://algarvedailynews.com/",
+   "feed": "https://algarvedailynews.com/?format=feed&type=rss",
+   "sections": [
+    "news"
+   ],
+   "kind": "feed",
+   "last_checked": "2026-12-02",
+   "read_at": "2026-12-02T01:14:44Z",
+   "status": "opens (HTTP 200, RSS); feed link found on the site's own page",
+   "robots": "Crawl-delay 20 (respected: one request); Disallow Joomla folders",
+   "terms": "Site terms not yet read; rights to check. Hold outlet name, link and date only.",
+   "note": "Feed returned 0 items."
+  },
+  {
+   "id": "jda-feed-candidate",
+   "name": "Jornal do Algarve feed (not used)",
+   "owner": "Jornal do Algarve",
+   "url": "https://jornaldoalgarve.pt/",
+   "feed": "https://jornaldoalgarve.pt/feed/",
+   "sections": [
+    "news"
+   ],
+   "kind": "feed",
+   "last_checked": "2026-12-02",
+   "read_at": "2026-12-02T01:14:44Z",
+   "status": "homepage refuses (HTTP 403); feed URL answers but no link to it was readable on the site, so it is a guessed path and is not used",
+   "robots": "User-agent * Allow /, Content-Signal: search=yes, ai-train=no, use=reference",
+   "terms": "Not read.",
+   "note": "Pending cl-6.rights."
+  },
+  {
+   "id": "feed-ine",
+   "name": "INE feeds page",
+   "owner": "INE",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ics_feeds&xlang=EN",
+   "feed": null,
+   "sections": [
+    "public-data"
+   ],
+   "kind": "feed list",
+   "last_checked": "2026-12-02",
+   "read_at": "2026-12-02T01:14:44Z",
+   "status": "page opens; linked from the INE homepage. Feed addresses not yet extracted",
+   "robots": "INE has no robots.txt (404)",
+   "terms": "Not read.",
+   "note": "Next run: read which feeds exist."
   }
  ]
 }

@@ -5,7 +5,7 @@
   "kind": "municipality",
   "parent": "algarve",
   "status": "live",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "by": "cl-6.place.faro@PrompTugal.dinis",
   "mandate": "PrompTugal.news Faro: AI and technology in Faro, a university city whose centre of gravity is the Universidade do Algarve, its research and its startup campus, and what reaches Faro from the Algarve, Portugal and the world. Independent; every fact sourced.",
   "gravity": {
@@ -1145,7 +1145,7 @@
     }
   ],
   "latest_news": {
-    "read_at": "2026-12-01T22:33:43Z",
+    "read_at": "2026-12-02T01:14:44Z",
     "by": "cl-6.place.faro@PrompTugal.dinis",
     "about": "Outlets' public RSS feeds (Barlavento Faro section, Jornal do Algarve): outlet name as link text, link, date and read time only. No headline text, by rights ruling. Licences not cleared.",
     "main_headline": {
@@ -1153,109 +1153,108 @@
       "url": "https://www.barlavento.pt/digitalizacao-gestao-agua-ccdr-algarve/",
       "source": "Barlavento",
       "date": "2026-12-01",
-      "read_at": "2026-12-01T22:33:43Z",
+      "read_at": "2026-12-02T01:14:44Z",
       "names_place": true
     },
     "items": [
       {
         "title": "Barlavento",
         "url": "https://www.barlavento.pt/digitalizacao-gestao-agua-ccdr-algarve/",
-        "published": "2026-12-01",
+        "published": "2026-12-01T13:06Z",
         "date": "2026-12-01",
-        "source": "Barlavento (Faro tag)",
-        "read_at": "2026-12-01T22:33:43Z",
-        "mentions_place": true,
-        "feed": "https://www.barlavento.pt/algarve/faro/feed/"
+        "source": "Barlavento",
+        "feed": "https://www.barlavento.pt/algarve/faro/feed/",
+        "read_at": "2026-12-02T01:14:44Z"
       },
       {
         "title": "Barlavento",
         "url": "https://www.barlavento.pt/ciac-conferencia-processos-criacao-faro-2026/",
-        "published": "2026-12-01",
+        "published": "2026-12-01T11:14Z",
         "date": "2026-12-01",
         "source": "Barlavento",
-        "read_at": "2026-12-01T22:33:43Z",
-        "mentions_place": true,
-        "feed": "https://www.barlavento.pt/algarve/faro/feed/"
+        "feed": "https://www.barlavento.pt/algarve/faro/feed/",
+        "read_at": "2026-12-02T01:14:44Z"
       },
       {
         "title": "Barlavento",
         "url": "https://www.barlavento.pt/teatro-das-figuras-programacao-dezembro-2026/",
-        "published": "2026-12-01",
+        "published": "2026-12-01T10:31Z",
         "date": "2026-12-01",
         "source": "Barlavento",
-        "read_at": "2026-12-01T22:33:43Z",
-        "mentions_place": true,
-        "feed": "https://www.barlavento.pt/algarve/faro/feed/"
+        "feed": "https://www.barlavento.pt/algarve/faro/feed/",
+        "read_at": "2026-12-02T01:14:44Z"
+      },
+      {
+        "title": "Postal do Algarve",
+        "url": "https://postal.pt/algarve/faro-recebe-seminario-com-carlos-neto-sobre-a-importancia-do-brincar-e-o-papel-dos-espacos-escolares/",
+        "published": "2026-12-01T10:10Z",
+        "date": "2026-12-01",
+        "source": "Postal do Algarve",
+        "feed": "https://postal.pt/feed/",
+        "read_at": "2026-12-02T01:14:44Z"
+      },
+      {
+        "title": "Barlavento",
+        "url": "https://www.barlavento.pt/isilda-gomes-faro-algarve-europa/",
+        "published": "2026-11-29T12:31Z",
+        "date": "2026-11-29",
+        "source": "Barlavento",
+        "feed": "https://www.barlavento.pt/algarve/faro/feed/",
+        "read_at": "2026-12-02T01:14:44Z"
       },
       {
         "title": "Barlavento",
         "url": "https://www.barlavento.pt/jornadas-hematologia-algarve-faro/",
-        "published": "2026-11-29",
+        "published": "2026-11-29T12:15Z",
         "date": "2026-11-29",
         "source": "Barlavento",
-        "read_at": "2026-12-01T22:33:43Z",
-        "mentions_place": true,
-        "feed": "https://www.barlavento.pt/algarve/faro/feed/"
+        "feed": "https://www.barlavento.pt/algarve/faro/feed/",
+        "read_at": "2026-12-02T01:14:44Z"
       },
       {
         "title": "Barlavento",
         "url": "https://www.barlavento.pt/iluminacao-natal-camara-faro-vales-comercio-local/",
-        "published": "2026-11-29",
+        "published": "2026-11-29T11:20Z",
         "date": "2026-11-29",
         "source": "Barlavento",
-        "read_at": "2026-12-01T22:33:43Z",
-        "mentions_place": true,
-        "feed": "https://www.barlavento.pt/algarve/faro/feed/"
+        "feed": "https://www.barlavento.pt/algarve/faro/feed/",
+        "read_at": "2026-12-02T01:14:44Z"
       },
       {
         "title": "Barlavento",
         "url": "https://www.barlavento.pt/farense-uniao-leiria-penalti-dereck-poloni/",
-        "published": "2026-11-28",
+        "published": "2026-11-28T17:50Z",
         "date": "2026-11-28",
         "source": "Barlavento",
-        "read_at": "2026-12-01T22:33:43Z",
-        "mentions_place": true,
-        "feed": "https://www.barlavento.pt/algarve/faro/feed/"
+        "feed": "https://www.barlavento.pt/algarve/faro/feed/",
+        "read_at": "2026-12-02T01:14:44Z"
       },
       {
         "title": "Barlavento",
         "url": "https://www.barlavento.pt/uls-algarve-tsdt-coordenadores-intervencao-ministra-saude/",
-        "published": "2026-11-26",
+        "published": "2026-11-26T16:00Z",
         "date": "2026-11-26",
         "source": "Barlavento",
-        "read_at": "2026-12-01T22:33:43Z",
-        "mentions_place": true,
-        "feed": "https://www.barlavento.pt/algarve/faro/feed/"
+        "feed": "https://www.barlavento.pt/algarve/faro/feed/",
+        "read_at": "2026-12-02T01:14:44Z"
       },
       {
         "title": "Barlavento",
         "url": "https://www.barlavento.pt/faro-cria-figura-do-cuidador-voluntario-para-gerir-populacao-de-pombos-urbanos/",
-        "published": "2026-11-26",
+        "published": "2026-11-26T12:26Z",
         "date": "2026-11-26",
         "source": "Barlavento",
-        "read_at": "2026-12-01T22:33:43Z",
-        "mentions_place": true,
-        "feed": "https://www.barlavento.pt/algarve/faro/feed/"
+        "feed": "https://www.barlavento.pt/algarve/faro/feed/",
+        "read_at": "2026-12-02T01:14:44Z"
       },
       {
         "title": "Barlavento",
         "url": "https://www.barlavento.pt/faro-fundo-municipal-habitacao-proposta-psd/",
-        "published": "2026-11-25",
+        "published": "2026-11-25T13:44Z",
         "date": "2026-11-25",
         "source": "Barlavento",
-        "read_at": "2026-12-01T22:33:43Z",
-        "mentions_place": true,
-        "feed": "https://www.barlavento.pt/algarve/faro/feed/"
-      },
-      {
-        "title": "Jornal do Algarve",
-        "url": "https://jornaldoalgarve.pt/faro-acolhe-torneio-interassociacoes-base-do-futuro-amanha/",
-        "published": "2026-11-30",
-        "date": "2026-11-30",
-        "source": "Jornal do Algarve",
-        "read_at": "2026-12-01T22:33:43Z",
-        "mentions_place": true,
-        "feed": "https://jornaldoalgarve.pt/feed/"
+        "feed": "https://www.barlavento.pt/algarve/faro/feed/",
+        "read_at": "2026-12-02T01:14:44Z"
       }
     ]
   },
@@ -1322,76 +1321,84 @@
           "url": "https://www.barlavento.pt/digitalizacao-gestao-agua-ccdr-algarve/",
           "date": "2026-12-01",
           "source": "Barlavento",
-          "read_at": "2026-12-01T22:34:30Z"
+          "read_at": "2026-12-02T01:14:44Z"
         },
         {
           "title": "Barlavento",
           "url": "https://www.barlavento.pt/ciac-conferencia-processos-criacao-faro-2026/",
           "date": "2026-12-01",
           "source": "Barlavento",
-          "read_at": "2026-12-01T22:34:30Z"
+          "read_at": "2026-12-02T01:14:44Z"
         },
         {
           "title": "Barlavento",
           "url": "https://www.barlavento.pt/teatro-das-figuras-programacao-dezembro-2026/",
           "date": "2026-12-01",
           "source": "Barlavento",
-          "read_at": "2026-12-01T22:34:30Z"
+          "read_at": "2026-12-02T01:14:44Z"
+        },
+        {
+          "title": "Postal do Algarve",
+          "url": "https://postal.pt/algarve/faro-recebe-seminario-com-carlos-neto-sobre-a-importancia-do-brincar-e-o-papel-dos-espacos-escolares/",
+          "date": "2026-12-01",
+          "source": "Postal do Algarve",
+          "read_at": "2026-12-02T01:14:44Z"
+        },
+        {
+          "title": "Barlavento",
+          "url": "https://www.barlavento.pt/isilda-gomes-faro-algarve-europa/",
+          "date": "2026-11-29",
+          "source": "Barlavento",
+          "read_at": "2026-12-02T01:14:44Z"
         },
         {
           "title": "Barlavento",
           "url": "https://www.barlavento.pt/jornadas-hematologia-algarve-faro/",
           "date": "2026-11-29",
           "source": "Barlavento",
-          "read_at": "2026-12-01T22:34:30Z"
+          "read_at": "2026-12-02T01:14:44Z"
         },
         {
           "title": "Barlavento",
           "url": "https://www.barlavento.pt/iluminacao-natal-camara-faro-vales-comercio-local/",
           "date": "2026-11-29",
           "source": "Barlavento",
-          "read_at": "2026-12-01T22:34:30Z"
+          "read_at": "2026-12-02T01:14:44Z"
         },
         {
           "title": "Barlavento",
           "url": "https://www.barlavento.pt/farense-uniao-leiria-penalti-dereck-poloni/",
           "date": "2026-11-28",
           "source": "Barlavento",
-          "read_at": "2026-12-01T22:34:30Z"
+          "read_at": "2026-12-02T01:14:44Z"
         },
         {
           "title": "Barlavento",
           "url": "https://www.barlavento.pt/uls-algarve-tsdt-coordenadores-intervencao-ministra-saude/",
           "date": "2026-11-26",
           "source": "Barlavento",
-          "read_at": "2026-12-01T22:34:30Z"
+          "read_at": "2026-12-02T01:14:44Z"
         },
         {
           "title": "Barlavento",
           "url": "https://www.barlavento.pt/faro-cria-figura-do-cuidador-voluntario-para-gerir-populacao-de-pombos-urbanos/",
           "date": "2026-11-26",
           "source": "Barlavento",
-          "read_at": "2026-12-01T22:34:30Z"
+          "read_at": "2026-12-02T01:14:44Z"
         },
         {
           "title": "Barlavento",
           "url": "https://www.barlavento.pt/faro-fundo-municipal-habitacao-proposta-psd/",
           "date": "2026-11-25",
           "source": "Barlavento",
-          "read_at": "2026-12-01T22:34:30Z"
-        },
-        {
-          "title": "Jornal do Algarve",
-          "url": "https://jornaldoalgarve.pt/faro-acolhe-torneio-interassociacoes-base-do-futuro-amanha/",
-          "date": "2026-11-30",
-          "source": "Jornal do Algarve",
-          "read_at": "2026-12-01T22:34:30Z"
+          "read_at": "2026-12-02T01:14:44Z"
         }
       ],
       "missing": [
-        "Sul Informação refuses (403).",
-        "Jornal do Algarve's homepage refused; its feed is used.",
-        "Barlavento's Faro feed holds only the latest 10 items; older Faro stories are not backfilled."
+        "Sul Informação refuses (403 on page and feed).",
+        "Jornal do Algarve: homepage refuses (403) and no feed link was readable on its own pages, so its feed is not used until rights rules.",
+        "Barlavento and Postal feeds are read for the last 7 days only. Council and airport publish no feed that answers.",
+        "Outlet name as link text only (cl-6.rights ruling); headline text is not shown."
       ]
     },
     "council": {

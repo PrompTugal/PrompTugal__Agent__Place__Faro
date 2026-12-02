@@ -10,3 +10,8 @@ Updated 2026-12-01T22:29:44Z.
 - Missing: airport arrivals and works, ferries, city buses, port notices, council minutes and procurement, Faro-level INE tables, December library programme, any new Faro AI or start-up funding news.
 - IPMA: linked, never copied.
 - Next: read council minutes (Atas 2026), IP roads notices, INE tables via a reachable route, Teatro Lethes, GDG Faro, ANJE Faro, UAlg research news; retry adsb.lol later.
+
+## Feeds (2026-12-02T01:14:44Z)
+- Maestro asked for feeds (Dinis's word relayed 2 Dec 01:12Z). Found from the sites' own links: Barlavento (all and Faro section), Postal do Algarve, Algarve STP, Vamus, AMAL, Algarve Daily News (empty). Recorded in sources.json with owner, read time and robots line. Rights to check terms.
+- Refused, not worked round: sulinformacao.pt (403, page and feed), jornaldoalgarve.pt homepage (403; its feed path is not linked on a readable page, so not used), cm-faro.pt and ana.pt (TLS reset or redirect loop, no feed known).
+- Each wake: read the Barlavento Faro and Postal feeds, show only outlet name, link and date, newest first, nothing older than 7 days. Titles are not shown (cl-6.rights).
