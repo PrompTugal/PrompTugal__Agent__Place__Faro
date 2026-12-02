@@ -578,6 +578,95 @@
    "robots": "INE has no robots.txt (404)",
    "terms": "Not read.",
    "note": "National releases only. Includes 20 Nov items on AI use by people and by enterprises."
+  },
+  {
+   "id": "feed-barlavento-ai",
+   "name": "Barlavento: artificial intelligence tag feed",
+   "owner": "Barlavento",
+   "url": "https://www.barlavento.pt/etiquetas/inteligencia-artificial/",
+   "feed": "https://www.barlavento.pt/etiquetas/inteligencia-artificial/feed/",
+   "sections": [
+    "business",
+    "news"
+   ],
+   "kind": "feed",
+   "last_checked": "2026-12-02",
+   "read_at": "2026-12-02T01:52:49Z",
+   "status": "opens (RSS, 10 items); linked from the tag page",
+   "robots": "all allowed",
+   "terms": "Not yet read; rights to check.",
+   "note": "Newest item 6 Nov 2026."
+  },
+  {
+   "id": "feed-ani",
+   "name": "ANI (Agência Nacional de Inovação) feed",
+   "owner": "ANI",
+   "url": "https://ani.pt/",
+   "feed": "https://ani.pt/feed/",
+   "sections": [
+    "business",
+    "news"
+   ],
+   "kind": "feed",
+   "last_checked": "2026-12-02",
+   "read_at": "2026-12-02T01:52:49Z",
+   "status": "opens (RSS); linked from the homepage",
+   "robots": "robots.txt gave no rules",
+   "terms": "Not yet read; rights to check.",
+   "note": "National innovation news."
+  },
+  {
+   "id": "feed-fct",
+   "name": "FCT feed",
+   "owner": "FCT",
+   "url": "https://www.fct.pt/",
+   "feed": "https://www.fct.pt/rss-feed/",
+   "sections": [
+    "business",
+    "news"
+   ],
+   "kind": "feed",
+   "last_checked": "2026-12-02",
+   "read_at": "2026-12-02T01:52:49Z",
+   "status": "linked on the site but returns malformed XML; not read",
+   "robots": "robots.txt gave no rules",
+   "terms": "Not yet read; rights to check.",
+   "note": null
+  },
+  {
+   "id": "ccdr-news",
+   "name": "CCDR Algarve news page",
+   "owner": "CCDR Algarve",
+   "url": "https://www.ccdr-alg.pt/site/",
+   "feed": null,
+   "sections": [
+    "business",
+    "council"
+   ],
+   "kind": "news page",
+   "last_checked": "2026-12-02",
+   "read_at": "2026-12-02T01:52:49Z",
+   "status": "opens; no feed found; robots allows content pages",
+   "robots": "Allows content; Drupal asset rules only",
+   "terms": "Not yet read.",
+   "note": "Read as an HTML page with the honest agent name."
+  },
+  {
+   "id": "dengun",
+   "name": "Dengun",
+   "owner": "Dengun",
+   "url": "https://www.dengun.com/",
+   "feed": null,
+   "sections": [
+    "business"
+   ],
+   "kind": "company",
+   "last_checked": "2026-12-02",
+   "read_at": "2026-12-02T01:52:49Z",
+   "status": "refused: HTTP 403 (2 Dec 2026)",
+   "robots": "not read",
+   "terms": "Not read.",
+   "note": "Not worked round."
   }
  ]
 }
