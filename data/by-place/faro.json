@@ -1,1646 +1,1438 @@
 {
-  "$schema": "../schemas/by-place.schema.json",
-  "id": "faro",
-  "name": "Faro",
-  "kind": "municipality",
-  "parent": "algarve",
-  "status": "live",
-  "updated": "2026-12-02",
-  "by": "cl-6.place.faro@PrompTugal.dinis",
-  "mandate": "PrompTugal.news Faro: AI and technology in Faro, a university city whose centre of gravity is the Universidade do Algarve, its research and its startup campus, and what reaches Faro from the Algarve, Portugal and the world. Independent; every fact sourced.",
-  "gravity": {
-    "text": "Faro is home to the Universidade do Algarve, whose campuses in the city anchor most of the region's AI activity: research (a 31.5 million euro archaeological innovation centre that will use AI), teaching (a published university AI policy, a health-AI executive course with a health-tech company), and the UALG TEC Campus where business events on AI are held. The community layer is also here: GDG Faro runs the city's developer conference on agentic AI, and Algarve Evolution, Algarve STP and the council add events and programmes. The municipality itself shows little AI use in what we could read, so innovation and research, not city government, is Faro's centre of gravity.",
-    "sources": [
-      {
-        "title": "UAlg secures 31.5 million euros for an archaeological innovation centre using AI (Barlavento, 23 April 2026)",
-        "url": "https://www.barlavento.pt/?p=397911",
-        "read_on": "2026-11-15"
-      },
-      {
-        "title": "UAlg defines rules and principles for the use of AI (Universidade do Algarve, 24 September 2026)",
-        "url": "https://www.ualg.pt/ualg-define-regras-e-principios-para-utilizacao-da-inteligencia-artificial",
-        "read_on": "2026-11-15"
-      },
-      {
-        "title": "AuroraMed launches an AI in health course with UAlg (Barlavento, 19 March 2026)",
-        "url": "https://www.barlavento.pt/auroramed-lanca-curso-de-ia-na-saude-com-a-ualg/",
-        "read_on": "2026-11-15"
-      },
-      {
-        "title": "DevFest dedicates two days to practical AI in Faro (Barlavento, 6 November 2026)",
-        "url": "https://www.barlavento.pt/devfest-faro-inteligencia-artificial/",
-        "read_on": "2026-11-15"
-      }
-    ]
-  },
-  "look": {
-    "accent": "#0B5C7A",
-    "landmark": "Arco da Vila, the neoclassical gate into Faro's old town",
-    "motif": "Ria Formosa lagoon blues, white storks on the bell towers, a university town by the water"
-  },
-  "ai_news": [
-    {
-      "title": "Barlavento",
-      "date": "2026-11-16",
-      "publisher": "Barlavento",
-      "url": "https://www.barlavento.pt/equipa-ualg-palestras-escolas/",
-      "read_on": "2026-11-16",
-      "ai_path": "A university programme that puts AI talks in front of Algarve pupils and teachers: AI is one topic in the catalogue, one step from the story.",
-      "steps": 1,
-      "significance": "region",
-      "blast": [
-        "olhao",
-        "sao-bras-de-alportel",
-        "loule",
-        "tavira"
-      ],
-      "license": "https://creativecommons.org/licenses/by/4.0/",
-      "source_license": {
-        "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
-        "url": "https://www.barlavento.pt/"
-      },
-      "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here",
-      "hold": "held under R12 (ABP v1.18.1): the source's licence is not yet read or cleared by rights@, so this item is not to be published or shown until it is; it stays here as a lead with its link",
-      "rights_note": "Outlet name as link text; headline and summary removed per cl-6.rights ruling of 1 Dec 2026. Date, link and own AI-path note kept."
-    },
-    {
-      "title": "Postal do Algarve",
-      "date": "2026-11-12",
-      "publisher": "Postal do Algarve",
-      "url": "https://postal.pt/economia/nera-reune-25-empresarias-em-faro-para-explorar-inteligencia-artificial-nos-negocios/",
-      "read_on": "2026-11-17",
-      "ai_path": "Directly about AI: practical AI tools for small business customer analysis, run at the University of the Algarve.",
-      "steps": 0,
-      "significance": "region",
-      "blast": [
-        "loule",
-        "olhao"
-      ],
-      "license": "https://creativecommons.org/licenses/by/4.0/",
-      "source_license": {
-        "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
-        "url": "https://postal.pt/"
-      },
-      "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here",
-      "hold": "held under R12 (ABP v1.18.1): the source's licence is not yet read or cleared by rights@, so this item is not to be published or shown until it is; it stays here as a lead with its link",
-      "rights_note": "Outlet name as link text; headline and summary removed per cl-6.rights ruling of 1 Dec 2026. Date, link and own AI-path note kept."
-    },
-    {
-      "title": "Barlavento",
-      "date": "2026-11-06",
-      "publisher": "Barlavento",
-      "url": "https://www.barlavento.pt/devfest-faro-inteligencia-artificial/",
-      "read_on": "2026-11-15",
-      "ai_path": "A developer conference on building AI applications, held in Faro: directly about AI.",
-      "steps": 0,
-      "license": "https://creativecommons.org/licenses/by/4.0/",
-      "source_license": {
-        "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
-        "url": "https://www.barlavento.pt/"
-      },
-      "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here",
-      "hold": "held under R12 (ABP v1.18.1): the source's licence is not yet read or cleared by rights@, so this item is not to be published or shown until it is; it stays here as a lead with its link",
-      "rights_note": "Outlet name as link text; headline and summary removed per cl-6.rights ruling of 1 Dec 2026. Date, link and own AI-path note kept."
-    },
-    {
-      "title": "SGit Newsroom",
-      "date": "2026-10-31",
-      "publisher": "SGit Newsroom",
-      "url": "https://newsroom.sgit.ai/articles/vibathon-algarve-2026.html",
-      "read_on": "2026-11-15",
-      "ai_path": "A hands-on AI app-building day held in Faro: directly about AI. The article's author, Dinis Cruz, spoke at the event and is PrompTugal's operator, so read it as an insider's account.",
-      "steps": 0,
-      "license": "https://creativecommons.org/licenses/by/4.0/",
-      "source_license": {
-        "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
-        "url": "https://newsroom.sgit.ai/"
-      },
-      "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here",
-      "hold": "held under R12 (ABP v1.18.1): the source's licence is not yet read or cleared by rights@, so this item is not to be published or shown until it is; it stays here as a lead with its link",
-      "rights_note": "Outlet name as link text; headline and summary removed per cl-6.rights ruling of 1 Dec 2026. Date, link and own AI-path note kept."
-    },
-    {
-      "title": "Barlavento",
-      "date": "2026-10-22",
-      "publisher": "Barlavento",
-      "url": "https://www.barlavento.pt/caritas-inteligencia-artificial-dignidade-humana-justica-social-faro/",
-      "read_on": "2026-11-15",
-      "ai_path": "A public conference in Faro on the social effects of AI: directly about AI.",
-      "steps": 0,
-      "license": "https://creativecommons.org/licenses/by/4.0/",
-      "source_license": {
-        "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
-        "url": "https://www.barlavento.pt/"
-      },
-      "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here",
-      "hold": "held under R12 (ABP v1.18.1): the source's licence is not yet read or cleared by rights@, so this item is not to be published or shown until it is; it stays here as a lead with its link",
-      "rights_note": "Outlet name as link text; headline and summary removed per cl-6.rights ruling of 1 Dec 2026. Date, link and own AI-path note kept."
-    },
-    {
-      "title": "Universidade do Algarve",
-      "date": "2026-10-16",
-      "publisher": "Universidade do Algarve",
-      "url": "https://www.ualg.pt/ualg-integra-rede-para-promover-inteligencia-artificial-responsavel-no-ensino-superior",
-      "read_on": "2026-11-16",
-      "ai_path": "A Faro university joins a network on the responsible use of AI in teaching and research: directly about AI.",
-      "steps": 0,
-      "significance": "country",
-      "blast": [],
-      "license": "https://creativecommons.org/licenses/by/4.0/",
-      "source_license": {
-        "note": "robots.txt read 2026-11-19: it disallows named AI crawlers (among them GPTBot, CCBot, anthropic-ai, Google-Extended, cohere-ai); no terms page found (only a privacy policy and a ficha tecnica). This desk therefore reads ualg.pt by machine no more until rights@ rules; the item is held and kept only as a short own-words summary with the link.",
-        "url": "https://www.ualg.pt/",
-        "legal_page_url": "https://www.ualg.pt/ficha-tecnica"
-      },
-      "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here",
-      "hold": "held under R12 (ABP v1.18.1): the source's licence is not yet read or cleared by rights@, so this item is not to be published or shown until it is; it stays here as a lead with its link",
-      "rights_note": "Outlet name as link text; headline and summary removed per cl-6.rights ruling of 1 Dec 2026. Date, link and own AI-path note kept."
-    },
-    {
-      "title": "Barlavento",
-      "date": "2026-10-08",
-      "publisher": "Barlavento",
-      "url": "https://www.barlavento.pt/livro-ia-criacao-startups-ualg-tec-campus/",
-      "read_on": "2026-11-15",
-      "ai_path": "A Faro launch of a startup method built on AI prompts: directly about AI.",
-      "steps": 0,
-      "license": "https://creativecommons.org/licenses/by/4.0/",
-      "source_license": {
-        "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
-        "url": "https://www.barlavento.pt/"
-      },
-      "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here",
-      "hold": "held under R12 (ABP v1.18.1): the source's licence is not yet read or cleared by rights@, so this item is not to be published or shown until it is; it stays here as a lead with its link",
-      "rights_note": "Outlet name as link text; headline and summary removed per cl-6.rights ruling of 1 Dec 2026. Date, link and own AI-path note kept."
-    },
-    {
-      "title": "Universidade do Algarve",
-      "date": "2026-10-06",
-      "publisher": "Universidade do Algarve",
-      "url": "https://www.ualg.pt/confoa-2026-ciencia-aberta-na-era-da-inteligencia-artificial",
-      "read_on": "2026-11-15",
-      "ai_path": "A national research conference on science in the age of AI, hosted by Faro's university: directly about AI. The date is the conference start because the page shows no publication date.",
-      "steps": 0,
-      "license": "https://creativecommons.org/licenses/by/4.0/",
-      "source_license": {
-        "note": "robots.txt read 2026-11-19: it disallows named AI crawlers (among them GPTBot, CCBot, anthropic-ai, Google-Extended, cohere-ai); no terms page found (only a privacy policy and a ficha tecnica). This desk therefore reads ualg.pt by machine no more until rights@ rules; the item is held and kept only as a short own-words summary with the link.",
-        "url": "https://www.ualg.pt/",
-        "legal_page_url": "https://www.ualg.pt/ficha-tecnica"
-      },
-      "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here",
-      "hold": "held under R12 (ABP v1.18.1): the source's licence is not yet read or cleared by rights@, so this item is not to be published or shown until it is; it stays here as a lead with its link",
-      "rights_note": "Outlet name as link text; headline and summary removed per cl-6.rights ruling of 1 Dec 2026. Date, link and own AI-path note kept."
-    },
-    {
-      "title": "Universidade do Algarve",
-      "date": "2026-09-24",
-      "publisher": "Universidade do Algarve",
-      "url": "https://www.ualg.pt/ualg-define-regras-e-principios-para-utilizacao-da-inteligencia-artificial",
-      "read_on": "2026-11-15",
-      "ai_path": "The Faro-based university sets its own rules for AI use: directly about AI.",
-      "steps": 0,
-      "license": "https://creativecommons.org/licenses/by/4.0/",
-      "source_license": {
-        "note": "robots.txt read 2026-11-19: it disallows named AI crawlers (among them GPTBot, CCBot, anthropic-ai, Google-Extended, cohere-ai); no terms page found (only a privacy policy and a ficha tecnica). This desk therefore reads ualg.pt by machine no more until rights@ rules; the item is held and kept only as a short own-words summary with the link.",
-        "url": "https://www.ualg.pt/",
-        "legal_page_url": "https://www.ualg.pt/ficha-tecnica"
-      },
-      "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here",
-      "hold": "held under R12 (ABP v1.18.1): the source's licence is not yet read or cleared by rights@, so this item is not to be published or shown until it is; it stays here as a lead with its link",
-      "rights_note": "Outlet name as link text; headline and summary removed per cl-6.rights ruling of 1 Dec 2026. Date, link and own AI-path note kept."
-    },
-    {
-      "title": "Postal do Algarve",
-      "date": "2026-09-24",
-      "publisher": "Postal do Algarve",
-      "url": "https://postal.pt/algarve/estadio-algarve-vai-ter-centro-tecnologico-de-35-milhoes-para-atrair-empresas-e-startups/",
-      "read_on": "2026-11-18",
-      "ai_path": "Centre for startups and tech testing; AI is one named solution area (stadium run jointly by Faro and Loule).",
-      "steps": 2,
-      "significance": "region",
-      "blast": [
-        "loule",
-        "quarteira"
-      ],
-      "license": "https://creativecommons.org/licenses/by/4.0/",
-      "source_license": {
-        "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
-        "url": "https://postal.pt/"
-      },
-      "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here",
-      "hold": "held under R12 (ABP v1.18.1): the source's licence is not yet read or cleared by rights@, so this item is not to be published or shown until it is; it stays here as a lead with its link",
-      "rights_note": "Outlet name as link text; headline and summary removed per cl-6.rights ruling of 1 Dec 2026. Date, link and own AI-path note kept."
-    },
-    {
-      "title": "Barlavento",
-      "date": "2026-09-10",
-      "publisher": "Barlavento",
-      "url": "https://www.barlavento.pt/webseminario-uls-algarve-inteligencia-artificial-sns/",
-      "read_on": "2026-11-15",
-      "ai_path": "The Algarve health unit debates AI in healthcare: directly about AI.",
-      "steps": 0,
-      "license": "https://creativecommons.org/licenses/by/4.0/",
-      "source_license": {
-        "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
-        "url": "https://www.barlavento.pt/"
-      },
-      "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here",
-      "hold": "held under R12 (ABP v1.18.1): the source's licence is not yet read or cleared by rights@, so this item is not to be published or shown until it is; it stays here as a lead with its link",
-      "rights_note": "Outlet name as link text; headline and summary removed per cl-6.rights ruling of 1 Dec 2026. Date, link and own AI-path note kept."
-    },
-    {
-      "title": "GDG Faro",
-      "date": "2026-07-18",
-      "publisher": "GDG Faro",
-      "url": "https://gdg.community.dev/gdg-faro/",
-      "read_on": "2026-11-16",
-      "ai_path": "A developer community hackathon built around an AI model: directly about AI.",
-      "steps": 0,
-      "significance": "town",
-      "blast": [],
-      "license": "https://creativecommons.org/licenses/by/4.0/",
-      "source_license": {
-        "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
-        "url": "https://gdg.community.dev/"
-      },
-      "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here",
-      "hold": "held under R12 (ABP v1.18.1): the source's licence is not yet read or cleared by rights@, so this item is not to be published or shown until it is; it stays here as a lead with its link",
-      "rights_note": "Outlet name as link text; headline and summary removed per cl-6.rights ruling of 1 Dec 2026. Date, link and own AI-path note kept."
-    },
-    {
-      "title": "Barlavento",
-      "date": "2026-07-17",
-      "publisher": "Barlavento",
-      "url": "https://www.barlavento.pt/faro-debate-inteligencia-artificial-empresas/",
-      "read_on": "2026-11-15",
-      "ai_path": "A business panel in Faro on how AI systems recommend companies: directly about AI.",
-      "steps": 0,
-      "license": "https://creativecommons.org/licenses/by/4.0/",
-      "source_license": {
-        "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
-        "url": "https://www.barlavento.pt/"
-      },
-      "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here",
-      "hold": "held under R12 (ABP v1.18.1): the source's licence is not yet read or cleared by rights@, so this item is not to be published or shown until it is; it stays here as a lead with its link",
-      "rights_note": "Outlet name as link text; headline and summary removed per cl-6.rights ruling of 1 Dec 2026. Date, link and own AI-path note kept."
-    },
-    {
-      "title": "Postal do Algarve",
-      "date": "2026-07-17",
-      "publisher": "Postal do Algarve",
-      "url": "https://postal.pt/cultura/ensino/faro-recebe-painel-sobre-inteligencia-artificial-e-visibilidade-das-empresas-no-ualg-tec-campus/",
-      "read_on": "2026-11-17",
-      "ai_path": "Event is directly about AI assistants and search recommendation of local firms",
-      "steps": 0,
-      "significance": "town",
-      "blast": [
-        "loule",
-        "olhao"
-      ],
-      "license": "https://creativecommons.org/licenses/by/4.0/",
-      "source_license": {
-        "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
-        "url": "https://postal.pt/"
-      },
-      "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here",
-      "hold": "held under R12 (ABP v1.18.1): the source's licence is not yet read or cleared by rights@, so this item is not to be published or shown until it is; it stays here as a lead with its link",
-      "rights_note": "Outlet name as link text; headline and summary removed per cl-6.rights ruling of 1 Dec 2026. Date, link and own AI-path note kept."
-    },
-    {
-      "title": "Barlavento",
-      "date": "2026-07-10",
-      "publisher": "Barlavento",
-      "url": "https://www.barlavento.pt/?p=404460",
-      "read_on": "2026-11-15",
-      "ai_path": "A regional startup programme whose cohort includes AI companies, one of them based in Faro: one step from AI.",
-      "steps": 1,
-      "license": "https://creativecommons.org/licenses/by/4.0/",
-      "source_license": {
-        "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
-        "url": "https://www.barlavento.pt/"
-      },
-      "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here",
-      "hold": "held under R12 (ABP v1.18.1): the source's licence is not yet read or cleared by rights@, so this item is not to be published or shown until it is; it stays here as a lead with its link",
-      "rights_note": "Outlet name as link text; headline and summary removed per cl-6.rights ruling of 1 Dec 2026. Date, link and own AI-path note kept."
-    },
-    {
-      "title": "Barlavento",
-      "date": "2026-06-22",
-      "publisher": "Barlavento",
-      "url": "https://www.barlavento.pt/?p=402708",
-      "read_on": "2026-11-16",
-      "ai_path": "A private hospital planned in Faro whose chief executive says AI will be built in: AI is the stated design principle, but no system is named, so one step.",
-      "steps": 1,
-      "significance": "region",
-      "blast": [
-        "olhao",
-        "sao-bras-de-alportel",
-        "loule"
-      ],
-      "license": "https://creativecommons.org/licenses/by/4.0/",
-      "source_license": {
-        "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
-        "url": "https://www.barlavento.pt/"
-      },
-      "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here",
-      "hold": "held under R12 (ABP v1.18.1): the source's licence is not yet read or cleared by rights@, so this item is not to be published or shown until it is; it stays here as a lead with its link",
-      "rights_note": "Outlet name as link text; headline and summary removed per cl-6.rights ruling of 1 Dec 2026. Date, link and own AI-path note kept."
-    },
-    {
-      "title": "Postal do Algarve",
-      "date": "2026-06-20",
-      "publisher": "Postal do Algarve",
-      "url": "https://postal.pt/saude/utentes-do-algarve-vao-poder-fazer-fisioterapia-em-casa-com-apoio-de-inteligencia-artificial/",
-      "read_on": "2026-11-16",
-      "ai_path": "AI-guided rehabilitation offered to patients of the regional health unit based in Faro: directly about AI.",
-      "steps": 0,
-      "significance": "region",
-      "blast": [
-        "olhao",
-        "sao-bras-de-alportel",
-        "loule",
-        "tavira"
-      ],
-      "license": "https://creativecommons.org/licenses/by/4.0/",
-      "source_license": {
-        "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
-        "url": "https://postal.pt/"
-      },
-      "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here",
-      "hold": "held under R12 (ABP v1.18.1): the source's licence is not yet read or cleared by rights@, so this item is not to be published or shown until it is; it stays here as a lead with its link",
-      "rights_note": "Outlet name as link text; headline and summary removed per cl-6.rights ruling of 1 Dec 2026. Date, link and own AI-path note kept."
-    },
-    {
-      "title": "Barlavento",
-      "date": "2026-06-19",
-      "publisher": "Barlavento",
-      "url": "https://www.barlavento.pt/algarvestp-programa-gratuito-12-empresas-algarvias/",
-      "read_on": "2026-11-16",
-      "ai_path": "A startup mentoring programme that covers AI adoption, run from the Faro ecosystem around the university: one step from AI.",
-      "steps": 1,
-      "license": "https://creativecommons.org/licenses/by/4.0/",
-      "source_license": {
-        "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
-        "url": "https://www.barlavento.pt/"
-      },
-      "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here",
-      "hold": "held under R12 (ABP v1.18.1): the source's licence is not yet read or cleared by rights@, so this item is not to be published or shown until it is; it stays here as a lead with its link",
-      "rights_note": "Outlet name as link text; headline and summary removed per cl-6.rights ruling of 1 Dec 2026. Date, link and own AI-path note kept."
-    },
-    {
-      "title": "Barlavento",
-      "date": "2026-05-29",
-      "publisher": "Barlavento",
-      "url": "https://www.barlavento.pt/bernardo-correia-algarve-tecnologias-do-futuro/",
-      "read_on": "2026-11-15",
-      "ai_path": "A regional AI strategy debate in which the University of Algarve is a named partner: directly about AI, one step from Faro.",
-      "steps": 1,
-      "license": "https://creativecommons.org/licenses/by/4.0/",
-      "source_license": {
-        "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
-        "url": "https://www.barlavento.pt/"
-      },
-      "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here",
-      "hold": "held under R12 (ABP v1.18.1): the source's licence is not yet read or cleared by rights@, so this item is not to be published or shown until it is; it stays here as a lead with its link",
-      "rights_note": "Outlet name as link text; headline and summary removed per cl-6.rights ruling of 1 Dec 2026. Date, link and own AI-path note kept."
-    },
-    {
-      "title": "Barlavento",
-      "date": "2026-04-23",
-      "publisher": "Barlavento",
-      "url": "https://www.barlavento.pt/?p=397911",
-      "read_on": "2026-11-15",
-      "ai_path": "A Faro university research centre that will apply AI to heritage protection: directly about AI.",
-      "steps": 0,
-      "license": "https://creativecommons.org/licenses/by/4.0/",
-      "source_license": {
-        "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
-        "url": "https://www.barlavento.pt/"
-      },
-      "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here",
-      "hold": "held under R12 (ABP v1.18.1): the source's licence is not yet read or cleared by rights@, so this item is not to be published or shown until it is; it stays here as a lead with its link",
-      "rights_note": "Outlet name as link text; headline and summary removed per cl-6.rights ruling of 1 Dec 2026. Date, link and own AI-path note kept."
-    },
-    {
-      "title": "Postal do Algarve",
-      "date": "2026-04-08",
-      "publisher": "Postal do Algarve",
-      "url": "https://postal.pt/algarve/wordpress-faro-meetup-regressa-com-foco-na-inteligencia-artificial/",
-      "read_on": "2026-11-16",
-      "ai_path": "A community meetup in Faro on AI inside websites: directly about AI.",
-      "steps": 0,
-      "significance": "town",
-      "blast": [],
-      "license": "https://creativecommons.org/licenses/by/4.0/",
-      "source_license": {
-        "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
-        "url": "https://postal.pt/"
-      },
-      "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here",
-      "hold": "held under R12 (ABP v1.18.1): the source's licence is not yet read or cleared by rights@, so this item is not to be published or shown until it is; it stays here as a lead with its link",
-      "rights_note": "Outlet name as link text; headline and summary removed per cl-6.rights ruling of 1 Dec 2026. Date, link and own AI-path note kept."
-    },
-    {
-      "title": "Barlavento",
-      "date": "2026-03-26",
-      "publisher": "Barlavento",
-      "url": "https://www.barlavento.pt/turismo-algarve-bootcamps-eficiencia-hidrica-inteligencia-artificial/",
-      "read_on": "2026-11-15",
-      "ai_path": "Regional training in AI for tourism, with the Faro hospitality school a partner: one step from AI.",
-      "steps": 1,
-      "license": "https://creativecommons.org/licenses/by/4.0/",
-      "source_license": {
-        "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
-        "url": "https://www.barlavento.pt/"
-      },
-      "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here",
-      "hold": "held under R12 (ABP v1.18.1): the source's licence is not yet read or cleared by rights@, so this item is not to be published or shown until it is; it stays here as a lead with its link",
-      "rights_note": "Outlet name as link text; headline and summary removed per cl-6.rights ruling of 1 Dec 2026. Date, link and own AI-path note kept."
-    },
-    {
-      "title": "Barlavento",
-      "date": "2026-03-20",
-      "publisher": "Barlavento",
-      "url": "https://www.barlavento.pt/fundos-europeus-ia-robotica-15-empresas-turismo-algarve/",
-      "read_on": "2026-11-15",
-      "ai_path": "A region-wide AI adoption programme run by an association that works with Faro's university and incubator: one step from AI.",
-      "steps": 1,
-      "license": "https://creativecommons.org/licenses/by/4.0/",
-      "source_license": {
-        "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
-        "url": "https://www.barlavento.pt/"
-      },
-      "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here",
-      "hold": "held under R12 (ABP v1.18.1): the source's licence is not yet read or cleared by rights@, so this item is not to be published or shown until it is; it stays here as a lead with its link",
-      "rights_note": "Outlet name as link text; headline and summary removed per cl-6.rights ruling of 1 Dec 2026. Date, link and own AI-path note kept."
-    },
-    {
-      "title": "Barlavento",
-      "date": "2026-03-19",
-      "publisher": "Barlavento",
-      "url": "https://www.barlavento.pt/auroramed-lanca-curso-de-ia-na-saude-com-a-ualg/",
-      "read_on": "2026-11-15",
-      "ai_path": "A university course on AI for healthcare managers: directly about AI.",
-      "steps": 0,
-      "license": "https://creativecommons.org/licenses/by/4.0/",
-      "source_license": {
-        "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
-        "url": "https://www.barlavento.pt/"
-      },
-      "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here",
-      "hold": "held under R12 (ABP v1.18.1): the source's licence is not yet read or cleared by rights@, so this item is not to be published or shown until it is; it stays here as a lead with its link",
-      "rights_note": "Outlet name as link text; headline and summary removed per cl-6.rights ruling of 1 Dec 2026. Date, link and own AI-path note kept."
-    },
-    {
-      "title": "ECO",
-      "date": "2026-02-18",
-      "publisher": "ECO",
-      "url": "https://eco.sapo.pt/entrevista/alexandra-teodosio-tenho-a-ambicao-de-transformar-um-pouco-o-ensino-que-se-faz-atualmente/",
-      "read_on": "2026-11-16",
-      "ai_path": "The head of the Faro-based university sets out her stance on AI in teaching: directly about AI.",
-      "steps": 0,
-      "significance": "region",
-      "blast": [
-        "olhao",
-        "sao-bras-de-alportel",
-        "loule"
-      ],
-      "license": "https://creativecommons.org/licenses/by/4.0/",
-      "source_license": {
-        "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
-        "url": "https://eco.sapo.pt/"
-      },
-      "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here",
-      "hold": "held under R12 (ABP v1.18.1): the source's licence is not yet read or cleared by rights@, so this item is not to be published or shown until it is; it stays here as a lead with its link",
-      "rights_note": "Outlet name as link text; headline and summary removed per cl-6.rights ruling of 1 Dec 2026. Date, link and own AI-path note kept."
-    },
-    {
-      "title": "Postal do Algarve",
-      "date": "2026-02-16",
-      "publisher": "Postal do Algarve",
-      "url": "https://postal.pt/tech/projeto-europeu-lanca-em-faro-recursos-gratuitos-sobre-ia-para-tecnicos-de-juventude/",
-      "read_on": "2026-11-18",
-      "ai_path": "Free AI tools, training and competence framework for youth workers, launched in Faro.",
-      "steps": 0,
-      "significance": "region",
-      "blast": [
-        "loule",
-        "olhao"
-      ],
-      "license": "https://creativecommons.org/licenses/by/4.0/",
-      "source_license": {
-        "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
-        "url": "https://postal.pt/"
-      },
-      "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here",
-      "hold": "held under R12 (ABP v1.18.1): the source's licence is not yet read or cleared by rights@, so this item is not to be published or shown until it is; it stays here as a lead with its link",
-      "rights_note": "Outlet name as link text; headline and summary removed per cl-6.rights ruling of 1 Dec 2026. Date, link and own AI-path note kept."
-    },
-    {
-      "title": "Postal do Algarve",
-      "date": "2025-06-17",
-      "publisher": "Postal do Algarve",
-      "url": "https://postal.pt/europedirectalgarve/conectar-dois-mundos-tecnologia-e-youth-work-unidos-para-moldar-o-futuro-da-ia-reunem-se-em-faro/",
-      "read_on": "2026-11-17",
-      "ai_path": "Workshop directly on AI literacy; older item (event 2 April 2025)",
-      "steps": 0,
-      "significance": "town",
-      "blast": [],
-      "license": "https://creativecommons.org/licenses/by/4.0/",
-      "source_license": {
-        "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
-        "url": "https://postal.pt/"
-      },
-      "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here",
-      "hold": "held under R12 (ABP v1.18.1): the source's licence is not yet read or cleared by rights@, so this item is not to be published or shown until it is; it stays here as a lead with its link",
-      "rights_note": "Outlet name as link text; headline and summary removed per cl-6.rights ruling of 1 Dec 2026. Date, link and own AI-path note kept."
-    },
-    {
-      "title": "Barlavento",
-      "date": "2025-03-19",
-      "publisher": "Barlavento",
-      "url": "https://www.barlavento.pt/ualg-tec-campus-acolhe-apresentacao-de-projeto-sobre-inteligencia-artificial-para-jovens/",
-      "read_on": "2026-11-16",
-      "ai_path": "A session on AI for youth work held in Faro: directly about AI. Older than the 2026 items.",
-      "steps": 0,
-      "license": "https://creativecommons.org/licenses/by/4.0/",
-      "source_license": {
-        "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
-        "url": "https://www.barlavento.pt/"
-      },
-      "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here",
-      "hold": "held under R12 (ABP v1.18.1): the source's licence is not yet read or cleared by rights@, so this item is not to be published or shown until it is; it stays here as a lead with its link",
-      "rights_note": "Outlet name as link text; headline and summary removed per cl-6.rights ruling of 1 Dec 2026. Date, link and own AI-path note kept."
-    }
-  ],
+ "$schema": "../schemas/by-place.schema.json",
+ "id": "faro",
+ "name": "Faro",
+ "kind": "municipality",
+ "parent": "algarve",
+ "status": "live",
+ "updated": "2026-12-02",
+ "by": "cl-6.place.faro@PrompTugal.dinis",
+ "mandate": "PrompTugal.news Faro: AI and technology in Faro, a university city whose centre of gravity is the Universidade do Algarve, its research and its startup campus, and what reaches Faro from the Algarve, Portugal and the world. Independent; every fact sourced.",
+ "gravity": {
+  "text": "Faro is home to the Universidade do Algarve, whose campuses in the city anchor most of the region's AI activity: research (a 31.5 million euro archaeological innovation centre that will use AI), teaching (a published university AI policy, a health-AI executive course with a health-tech company), and the UALG TEC Campus where business events on AI are held. The community layer is also here: GDG Faro runs the city's developer conference on agentic AI, and Algarve Evolution, Algarve STP and the council add events and programmes. The municipality itself shows little AI use in what we could read, so innovation and research, not city government, is Faro's centre of gravity.",
   "sources": [
-    {
-      "name": "Barlavento: Faro section",
-      "url": "https://www.barlavento.pt/algarve/faro/",
-      "kind": "press",
-      "feed": "https://www.barlavento.pt/feed/"
-    },
-    {
-      "name": "Barlavento: AI tag",
-      "url": "https://www.barlavento.pt/etiquetas/inteligencia-artificial/",
-      "kind": "press",
-      "feed": null
-    },
-    {
-      "name": "Universidade do Algarve",
-      "url": "https://www.ualg.pt",
-      "kind": "university",
-      "feed": null
-    },
-    {
-      "name": "Algarve Evolution",
-      "url": "http://www.algarveevolution.pt",
-      "kind": "business",
-      "feed": null
-    },
-    {
-      "name": "GDG Faro",
-      "url": "https://gdg.community.dev/gdg-faro/",
-      "kind": "events",
-      "feed": null
-    },
-    {
-      "name": "Turismo do Algarve",
-      "url": "https://www.barlavento.pt/turismo-algarve-bootcamps-eficiencia-hidrica-inteligencia-artificial/",
-      "kind": "other",
-      "feed": null
-    },
-    {
-      "name": "Algarve Evolution: events",
-      "url": "https://www.algarveevolution.pt/event",
-      "kind": "events",
-      "feed": null
-    },
-    {
-      "name": "SGit Newsroom (Algarve Evolution coverage, insider)",
-      "url": "https://newsroom.sgit.ai/articles/vibathon-algarve-2026.html",
-      "kind": "press",
-      "feed": null
-    },
-    {
-      "name": "UAlg news",
-      "url": "https://www.ualg.pt/noticias",
-      "kind": "university",
-      "feed": null
-    },
-    {
-      "name": "UAlg agenda",
-      "url": "https://www.ualg.pt/agenda",
-      "kind": "university",
-      "feed": null
-    },
-    {
-      "name": "Algarve Primeiro",
-      "url": "https://www.algarveprimeiro.com",
-      "kind": "press",
-      "feed": null
-    },
-    {
-      "name": "Postal do Algarve",
-      "url": "https://postal.pt",
-      "kind": "press",
-      "feed": null
-    },
-    {
-      "name": "ECO (Local Online)",
-      "url": "https://eco.sapo.pt",
-      "kind": "press",
-      "feed": null
-    },
-    {
-      "name": "Algarve Tech Hub",
-      "url": "https://algarvetechhub.com",
-      "kind": "events",
-      "feed": null
-    },
-    {
-      "name": "Diario da Republica, public contracts (Municipio de Faro notices)",
-      "url": "https://files.diariodarepublica.pt",
-      "kind": "other",
-      "feed": null
-    },
-    {
-      "name": "Algarve Daily News",
-      "url": "https://www.algarvedailynews.com/",
-      "kind": "local news (English); read 2026-11-17, front page, technology section and a Vilamoura article: no AI-linked local item"
-    },
-    {
-      "name": "Jornal do Algarve",
-      "url": "https://jornaldoalgarve.pt/",
-      "kind": "regional news; homepage 403, but the RSS feed opened (12 items, 16-17 Nov)",
-      "feed": "https://www.jornaldoalgarve.pt/feed/"
-    },
-    {
-      "name": "Jornal do Algarve RSS",
-      "url": "https://www.jornaldoalgarve.pt/feed/",
-      "kind": "press"
-    }
-  ],
-  "events": [
-    {
-      "title": "Do you know UAlgTec Heritage? (Algarve Evolution, Faro)",
-      "date": "2026-11-17",
-      "url": "https://www.algarveevolution.pt/event",
-      "read_on": "2026-11-15",
-      "ai_path": "UAlgTec Heritage is the 31.5 million euro UAlg centre that will use AI on archaeological heritage: one step from AI. The listing gives no programme.",
-      "license": "https://creativecommons.org/licenses/by/4.0/",
-      "source_license": {
-        "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
-        "url": "https://www.algarveevolution.pt/"
-      },
-      "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here"
-    },
-    {
-      "title": "Open Mic Pitch Night, second edition (Algarve Evolution, Faro)",
-      "date": "2026-11-19",
-      "url": "https://www.algarveevolution.pt/event",
-      "read_on": "2026-11-15",
-      "ai_path": null,
-      "license": "https://creativecommons.org/licenses/by/4.0/",
-      "source_license": {
-        "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
-        "url": "https://www.algarveevolution.pt/"
-      },
-      "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here"
-    },
-    {
-      "title": "DevFest 2026: Build, Secure and Scale in the Agentic Era (GDG Faro, Campus da Penha)",
-      "date": "2026-11-27 to 2026-11-28",
-      "url": "https://www.barlavento.pt/devfest-faro-inteligencia-artificial/",
-      "read_on": "2026-11-15",
-      "ai_path": "A two-day conference on agentic AI: directly about AI.",
-      "license": "https://creativecommons.org/licenses/by/4.0/",
-      "source_license": {
-        "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
-        "url": "https://www.barlavento.pt/"
-      },
-      "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here"
-    },
-    {
-      "title": "Algarve 2030 and Público conference on AI and water management, update with details",
-      "date": "2026-11-24",
-      "url": "https://postal.pt/europedirectalgarve/faro-recebe-conferencia-sobre-inteligencia-artificial-e-gestao-da-agua-no-algarve/",
-      "read_on": "2026-11-16",
-      "note": "14:00 to 18:00, Auditório 1.4, Campus da Penha, University of the Algarve, Faro; panels on smart water management and smart cities with water and municipal utility bodies (Águas do Algarve, AMAL, APA among them); minister closes online; no registration stated; no change to date",
-      "license": "https://creativecommons.org/licenses/by/4.0/",
-      "source_license": {
-        "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
-        "url": "https://postal.pt/"
-      },
-      "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here"
-    }
-  ],
-  "ai_map": [
-    {
-      "name": "Universidade do Algarve (UAlg)",
-      "type": "institution",
-      "url": "https://www.ualg.pt",
-      "what": "The Algarve's public university, with its main contact address in Faro. Published an AI use policy on 24 September 2026.",
-      "source_url": "https://www.ualg.pt/ualg-define-regras-e-principios-para-utilizacao-da-inteligencia-artificial",
-      "read_on": "2026-11-15",
-      "ai_path": "Sets AI policy and hosts AI research and courses.",
-      "steps": 0
-    },
-    {
-      "name": "ICArEHB (UAlg research centre)",
-      "type": "institution",
-      "what": "UAlg archaeology research centre behind UAlgTec Heritage, funded with 31.5 million euros to use AI in heritage protection.",
-      "url": "https://www.barlavento.pt/?p=397911",
-      "source_url": "https://www.barlavento.pt/?p=397911",
-      "read_on": "2026-11-15",
-      "ai_path": "Will apply AI to risk forecasting and decision support for archaeological sites.",
-      "steps": 0
-    },
-    {
-      "name": "UALG TEC Campus",
-      "type": "institution",
-      "what": "The University of Algarve's technology incubator and accelerator on its Penha campus in Faro, opened in March 2022 with about 16 companies and 300 workers, mostly in information technology. It has since hosted the July 2026 AI search panel, the 30 September 2026 founders' book launch and Vibathon Algarve 2026 on 31 October.",
-      "url": "https://www.barlavento.pt/ualg-tec-campus-traz-desafios-e-beneficios-para-o-algarve-e-o-pais/",
-      "source_url": "https://www.barlavento.pt/ualg-tec-campus-traz-desafios-e-beneficios-para-o-algarve-e-o-pais/",
-      "read_on": "2026-11-15",
-      "ai_path": "Hosts startups and AI events.",
-      "steps": 1
-    },
-    {
-      "name": "expressTEC",
-      "type": "startup",
-      "what": "Faro biotech startup spun out of UAlg research, building an RNA-based test to guide cancer therapy, with machine-learning software that produces the clinical report.",
-      "url": "https://www.barlavento.pt/teste-inovador-desenvolvido-no-algarve-vai-ajudar-a-escolher-terapias-mais-eficazes-contra-o-cancro/",
-      "source_url": "https://www.barlavento.pt/teste-inovador-desenvolvido-no-algarve-vai-ajudar-a-escolher-terapias-mais-eficazes-contra-o-cancro/",
-      "read_on": "2026-11-15",
-      "ai_path": "A machine-learning product at the core of its test (the source is sponsored content).",
-      "steps": 0
-    },
-    {
-      "name": "GDG Faro",
-      "type": "community",
-      "what": "Independent, community-run developer meetup in Faro. Runs DevFest 2026 and ran an AI hackathon on Gemma on 18 July 2026.",
-      "url": "https://gdg.community.dev/gdg-faro/",
-      "source_url": "https://gdg.community.dev/gdg-faro/",
-      "read_on": "2026-11-15",
-      "ai_path": "Its events are about building with AI.",
-      "steps": 0
-    },
-    {
-      "name": "Algarve Evolution",
-      "type": "organisation",
-      "what": "Association of entrepreneurs, talent and startups (106 active members by its own count) building an innovation ecosystem in the Algarve. Ran Vibathon Algarve 2026 in Faro on 31 October, runs the AI and Robotics programme for 15 tourism SMEs, and hosts events in Faro including one on UAlgTec Heritage on 17 November. Its pages do not state a base city.",
-      "url": "http://www.algarveevolution.pt",
-      "source_url": "https://newsroom.sgit.ai/articles/vibathon-algarve-2026.html",
-      "read_on": "2026-11-15",
-      "ai_path": "Runs an AI and robotics adoption programme and the regional digital ecosystem.",
-      "steps": 0
-    },
-    {
-      "name": "Algarve STP",
-      "type": "organisation",
-      "what": "Science and technology park association that ran the first Venture Lab (12 firms, AI among the sectors) and co-hosted the July 2026 AI panel at UALG TEC Campus.",
-      "url": "https://www.barlavento.pt/?p=404460",
-      "source_url": "https://www.barlavento.pt/?p=404460",
-      "read_on": "2026-11-15",
-      "ai_path": "Mentors AI startups and hosts AI events.",
-      "steps": 1
-    },
-    {
-      "name": "AuroraMed",
-      "type": "company",
-      "what": "Portuguese health-tech company applying AI to clinical management, which launched an AI course with UAlg's medical faculty in Faro.",
-      "url": "https://www.barlavento.pt/auroramed-lanca-curso-de-ia-na-saude-com-a-ualg/",
-      "source_url": "https://www.barlavento.pt/auroramed-lanca-curso-de-ia-na-saude-com-a-ualg/",
-      "read_on": "2026-11-15",
-      "ai_path": "Sells AI for healthcare and trains its leaders.",
-      "steps": 0
-    },
-    {
-      "name": "Flow Productions",
-      "type": "company",
-      "what": "Organised the July 2026 hybrid panel at UALG TEC Campus on AI search and company visibility, with Algarve STP.",
-      "url": "https://www.barlavento.pt/faro-debate-inteligencia-artificial-empresas/",
-      "source_url": "https://www.barlavento.pt/faro-debate-inteligencia-artificial-empresas/",
-      "read_on": "2026-11-15",
-      "ai_path": "Convenes business audiences on AI search.",
-      "steps": 1
-    },
-    {
-      "name": "ULS Algarve",
-      "type": "public body",
-      "what": "The Algarve's local health unit, which held a webinar on AI in the national health service on 15 September 2026.",
-      "url": "https://www.barlavento.pt/webseminario-uls-algarve-inteligencia-artificial-sns/",
-      "source_url": "https://www.barlavento.pt/webseminario-uls-algarve-inteligencia-artificial-sns/",
-      "read_on": "2026-11-15",
-      "ai_path": "A public health body debating AI in care.",
-      "steps": 1
-    },
-    {
-      "name": "Cáritas Diocesana do Algarve",
-      "type": "organisation",
-      "what": "Held an AI and human dignity conference at Faro's Seminário de São José on 29 October 2026.",
-      "url": "https://www.barlavento.pt/caritas-inteligencia-artificial-dignidade-humana-justica-social-faro/",
-      "source_url": "https://www.barlavento.pt/caritas-inteligencia-artificial-dignidade-humana-justica-social-faro/",
-      "read_on": "2026-11-15",
-      "ai_path": "Civil society debating AI's social effects.",
-      "steps": 1
-    },
-    {
-      "name": "Dengun",
-      "type": "company",
-      "url": "https://www.barlavento.pt/bernardo-correia-algarve-tecnologias-do-futuro/",
-      "what": "An Algarve-based company whose chief executive said in May 2026 that it plans to create 150 technology companies in the region within seven years and that the region lacks AI computing capacity. Its base city is not stated on the page we read.",
-      "source_url": "https://www.barlavento.pt/bernardo-correia-algarve-tecnologias-do-futuro/",
-      "read_on": "2026-11-15",
-      "ai_path": "Argues for regional AI infrastructure.",
-      "steps": 1
-    },
-    {
-      "name": "CEOT (Centro de Eletrónica, Optoelectrónica e Telecomunicações, UAlg)",
-      "type": "institution",
-      "url": "https://fct.ualg.pt/workshop-inteligencia-artificial-aplicada-ao-controlo-alimentar",
-      "what": "UAlg research centre that co-organised a 2024 workshop on deep learning for NIR chemometrics, AI applied to food control.",
-      "source_url": "https://fct.ualg.pt/workshop-inteligencia-artificial-aplicada-ao-controlo-alimentar",
-      "read_on": "2026-11-15",
-      "ai_path": "Applies deep learning to spectroscopy data.",
-      "steps": 0
-    },
-    {
-      "name": "Edit'AI",
-      "type": "company",
-      "url": "https://www.barlavento.pt/livro-ia-criacao-startups-ualg-tec-campus/",
-      "what": "Publisher of the founders' book with AI prompts that was presented at UALG TEC Campus in Faro on 30 September 2026.",
-      "source_url": "https://www.barlavento.pt/livro-ia-criacao-startups-ualg-tec-campus/",
-      "read_on": "2026-11-15",
-      "ai_path": "Publishes an AI-based startup method.",
-      "steps": 1
-    },
-    {
-      "name": "Geek Girls Faro",
-      "type": "community",
-      "url": "https://www.barlavento.pt/geek-girls-de-faro-provam-que-a-tecnologia-e-para-todas/",
-      "what": "Faro chapter of Geek Girls Portugal, which held an event in 2019 on women in AI and tech. We found nothing newer.",
-      "source_url": "https://www.barlavento.pt/geek-girls-de-faro-provam-que-a-tecnologia-e-para-todas/",
-      "read_on": "2026-11-15",
-      "ai_path": "A tech community that has put women in AI on its programme.",
-      "steps": 1
-    },
-    {
-      "name": "CRIA (UAlg entrepreneurship and technology transfer division)",
-      "type": "institution",
-      "url": "https://www.barlavento.pt/ualg-programa-apoiar-empresas-ideias-inovadoras/",
-      "what": "Runs UAlg's proof-of-concept validation programme for technology projects at maturity levels 3 to 6 (June 2026 call) and the Ideias em Caixa business-idea competition, with Algarve Evolution, Algarve STP, ANJE, AMAL and NERA.",
-      "source_url": "https://www.barlavento.pt/ualg-programa-apoiar-empresas-ideias-inovadoras/",
-      "read_on": "2026-11-16",
-      "ai_path": "Matures university technology, AI projects included, into startups.",
-      "steps": 2
-    },
-    {
-      "name": "CCDR Algarve",
-      "type": "public body",
-      "url": "https://www.ccdr-alg.pt/site/info/ccdr-algarve-promove-acao-de-formacao-em-inteligencia-artificial-para-os-seus-trabalhadores",
-      "what": "The Algarve's regional development body. Started its first AI course for its own staff in October 2025, 21 hours with ISCTE and funded by Algarve 2030. The page does not state its base city.",
-      "source_url": "https://www.ccdr-alg.pt/site/info/ccdr-algarve-promove-acao-de-formacao-em-inteligencia-artificial-para-os-seus-trabalhadores",
-      "read_on": "2026-11-16",
-      "ai_path": "A regional public body training its staff in AI.",
-      "steps": 0
-    },
-    {
-      "name": "MTI (Managing The Intelligence)",
-      "type": "startup",
-      "url": "https://www.ualg.pt/tecnologia-desenvolvida-na-ualg-promove-eficiencia-energetica-na-hotelaria",
-      "what": "UAlg spin-off founded in October 2019 and based at UALG TEC Campus. Sensors and a web app switch off hotel room air conditioning when a window opens or a room is empty. Backed by Portugal Ventures.",
-      "source_url": "https://www.ualg.pt/tecnologia-desenvolvida-na-ualg-promove-eficiencia-energetica-na-hotelaria",
-      "read_on": "2026-11-16",
-      "ai_path": "Its origin was a research project using AI algorithms, but the 2022 article does not say how the product uses AI now.",
-      "steps": 2
-    },
-    {
-      "name": "NOVA LINCS, UAlg pole (engineering laboratory, Campus da Penha)",
-      "type": "institution",
-      "url": "https://www.ualg.pt/sites/default/files/procedimentos/2025-11/edital-722025-pt.pdf",
-      "what": "A UAlg research centre in Faro. A November 2025 call for a one-year research grant starting in January 2026 places the work there, on the AI.INSIGHTS project (AI-powered real-time anonymous user monitoring), funded by Algarve FEDER, seeking computer vision and AI skills.",
-      "source_url": "https://www.ualg.pt/sites/default/files/procedimentos/2025-11/edital-722025-pt.pdf",
-      "read_on": "2026-11-16",
-      "ai_path": "Runs an AI research project in Faro.",
-      "steps": 0
-    },
-    {
-      "name": "SPIC",
-      "type": "company",
-      "url": "https://www.ualg.pt/banda-dzrt-regressou-aos-palcos-com-tecnologia-de-ia-desenvolvida-pela-spic",
-      "what": "A digital studio based in the Algarve (the page does not name the town) with an R&D consortium with UAlg. In 2023 it used AI trained on more than 9,000 records to build a stage hologram for the band D'ZRT.",
-      "source_url": "https://www.ualg.pt/banda-dzrt-regressou-aos-palcos-com-tecnologia-de-ia-desenvolvida-pela-spic",
-      "read_on": "2026-11-16",
-      "ai_path": "Builds AI-made holograms and co-develops projects with UAlg.",
-      "steps": 0
-    },
-    {
-      "name": "AI4Youth Work (Erasmus+ project, with Contextos and Algarve STP)",
-      "type": "community",
-      "url": "https://www.barlavento.pt/ualg-tec-campus-acolhe-apresentacao-de-projeto-sobre-inteligencia-artificial-para-jovens/",
-      "what": "An Erasmus+ project to help youth workers use AI tools, with partners in Portugal, Greece, Italy and Romania. Its Algarve session was held at UALG TEC Campus in Faro on 2 April 2025.",
-      "source_url": "https://www.barlavento.pt/ualg-tec-campus-acolhe-apresentacao-de-projeto-sobre-inteligencia-artificial-para-jovens/",
-      "read_on": "2026-11-16",
-      "ai_path": "A European project on AI for youth work, presented in Faro.",
-      "steps": 0
-    },
-    {
-      "name": "Grupo Lusiadas Saude (Hospital Lusiadas Faro, under construction)",
-      "type": "company",
-      "url": "https://www.barlavento.pt/?p=402708",
-      "what": "Private health group building its fourth Algarve hospital in Faro (60 million euros, opening end of 2027), which its chief executive calls native to AI and robotics.",
-      "source_url": "https://www.barlavento.pt/?p=402708",
-      "read_on": "2026-11-16",
-      "ai_path": "Plans AI built into a new Faro hospital; no system named yet.",
-      "steps": 1
-    },
-    {
-      "name": "Sword Health",
-      "type": "company",
-      "url": "https://postal.pt/saude/utentes-do-algarve-vao-poder-fazer-fisioterapia-em-casa-com-apoio-de-inteligencia-artificial/",
-      "what": "Portuguese company whose AI-guided home physiotherapy device is now prescribable in the national health service, ULS Algarve among the local health units that signed AI protocols. Its base city is not given on the page, so it is not placed in Faro.",
-      "source_url": "https://postal.pt/saude/utentes-do-algarve-vao-poder-fazer-fisioterapia-em-casa-com-apoio-de-inteligencia-artificial/",
-      "read_on": "2026-11-16",
-      "ai_path": "Supplies the AI that corrects patients' exercises: directly about AI.",
-      "steps": 0
-    },
-    {
-      "name": "GeSI DEFIA (Digital Education for Impact Alliance), with UAlg as a new member",
-      "type": "community",
-      "url": "https://www.ualg.pt/ualg-integra-rede-para-promover-inteligencia-artificial-responsavel-no-ensino-superior",
-      "what": "Global network promoting responsible AI in higher education; DEFIA Portugal was launched on 15 October 2026 and UAlg recently joined.",
-      "source_url": "https://www.ualg.pt/ualg-integra-rede-para-promover-inteligencia-artificial-responsavel-no-ensino-superior",
-      "read_on": "2026-11-16",
-      "ai_path": "A network on responsible AI in teaching and research: directly about AI.",
-      "steps": 0
-    },
-    {
-      "name": "Equipa UAlg (school outreach programme)",
-      "type": "institution",
-      "url": "https://www.barlavento.pt/equipa-ualg-palestras-escolas/",
-      "what": "UAlg programme with 81 free school talks in 2026/2027, AI and cybersecurity among them.",
-      "source_url": "https://www.barlavento.pt/equipa-ualg-palestras-escolas/",
-      "read_on": "2026-11-16",
-      "ai_path": "Brings AI topics to schools: one step.",
-      "steps": 1
-    }
-  ],
-  "extras": [],
-  "identity": {
-    "key_id": "site.faro-promptugal",
-    "signed_by": "place.faro@PrompTugal.dinis"
+   {
+    "title": "UAlg secures 31.5 million euros for an archaeological innovation centre using AI (Barlavento, 23 April 2026)",
+    "url": "https://www.barlavento.pt/?p=397911",
+    "read_on": "2026-11-15"
+   },
+   {
+    "title": "AuroraMed launches an AI in health course with UAlg (Barlavento, 19 March 2026)",
+    "url": "https://www.barlavento.pt/auroramed-lanca-curso-de-ia-na-saude-com-a-ualg/",
+    "read_on": "2026-11-15"
+   },
+   {
+    "title": "DevFest dedicates two days to practical AI in Faro (Barlavento, 6 November 2026)",
+    "url": "https://www.barlavento.pt/devfest-faro-inteligencia-artificial/",
+    "read_on": "2026-11-15"
+   }
+  ]
+ },
+ "look": {
+  "accent": "#0B5C7A",
+  "landmark": "Arco da Vila, the neoclassical gate into Faro's old town",
+  "motif": "Ria Formosa lagoon blues, white storks on the bell towers, a university town by the water"
+ },
+ "ai_news": [
+  {
+   "title": "Barlavento",
+   "date": "2026-11-16",
+   "publisher": "Barlavento",
+   "url": "https://www.barlavento.pt/equipa-ualg-palestras-escolas/",
+   "read_on": "2026-11-16",
+   "ai_path": "A university programme that puts AI talks in front of Algarve pupils and teachers: AI is one topic in the catalogue, one step from the story.",
+   "steps": 1,
+   "significance": "region",
+   "blast": [
+    "olhao",
+    "sao-bras-de-alportel",
+    "loule",
+    "tavira"
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "source_license": {
+    "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
+    "url": "https://www.barlavento.pt/"
+   },
+   "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here",
+   "hold": "held under R12 (ABP v1.18.1): the source's licence is not yet read or cleared by rights@, so this item is not to be published or shown until it is; it stays here as a lead with its link",
+   "rights_note": "Outlet name as link text; headline and summary removed per cl-6.rights ruling of 1 Dec 2026. Date, link and own AI-path note kept."
   },
-  "gaps": [
-    "Council of Faro: nothing is held. cm-faro.pt refuses the agent container (TLS reset, 1 Dec 2026), and by ruling of cl-6.security (Agent__Security 473e6a3) no fetch service, proxy or cache is used to get round that. Earlier entries sourced from it were removed. Official open routes tried: dados.gov.pt (the council's organisation has no datasets), and no RSS found. Other refusals from the container on 1 Dec 2026: ana.pt (redirect loop), apsines.pt, turismodoalgarve.pt, anepc.pt and api.ine.pt (connection failed), rede-expressos.pt and sulinformacao.pt (403). Details in sources.json.",
-    "Faro's council shows no AI use in its own services in what we could read (its news page, agenda and Balcão Digital mention none). We should look for council minutes, procurement notices on base.gov.pt and the Balcão Digital's technical pages.",
-    "We could not open postal.pt, algarvestp.pt or bot-goncalves.pt (a bot challenge or a host this session cannot reach), so Algarve STP, Bot Gonçalves and Postal do Algarve are only reached through Barlavento. Bot Gonçalves is not placed in Faro because no page we opened says where it is.",
-    "No feed found for the council, UAlg or Algarve Evolution. Barlavento's RSS works, while Sul Informação's feed returned 403.",
-    "Dengun's base city is not stated on the page we read, so it is not placed in Faro. Sul Informação, which covers it, and dengun.com both answer 403 to us.",
-    "Missing: dates for Algarve Evolution's AIA community meetups beyond what its own events page lists, since the listings also sit on meetup.com and luma.com, which we do not read, and weather from IPMA.",
-    "Algarve Evolution's own events page tags no event as AI. We list events by their content and say so.",
-    "AMAL, the Região de Turismo do Algarve and the Faro airport belong on the map as public bodies, but the pages we read do not connect them to AI, so we left them out for now.",
-    "Investors: the entries above are grants, a programme and one 2022 venture investment. We found no 2025 or 2026 funding round for a Faro company. Sources to look for: Portugal Ventures and Banco de Fomento notices, and company announcements (expressTEC and AuroraMed first).",
-    "Local talent is not filled: no Faro source lists anyone, and nobody has agreed to be listed here.",
-    "Still unsourced: other UAlg research groups beyond CEOT and NOVA LINCS, the Faro hospital's AI use, and Invisible CFO, FarmAssist and Witflow, whose base cities no page we opened gives. SPIC's town is also not stated.",
-    "Barlavento's AI tag shows no new Faro AI story dated after 6 November 2026 at 04:00 UTC on 16 November.",
-    "Faro council does run an economic development desk (Faro Invest) and a business nest managed by ANJE, but its incubation page names no services, price, sector or way to apply, and neither page mentions AI. We still need ANJE's own page for the nest.",
-    "The council's one candidate for AI in a public service is the inclusive virtual assistant of the Acessibilidades 2.0 project, run by Associação Salvador with the council (a 2025 focus group, a June 2026 launch session at the municipal library, a demonstration in October 2026). None of the three pages we read says it uses AI, so it is not on the AI map. If the project or the council confirms it, it becomes the council's first AI service.",
-    "Faro council tenders: the 2026 Diario da Republica notices we could read (8 May, 3.46 million euros, Bairro Ribeirinho urban renewal; 15 June, 113,450 euros, pavements) are not about AI or software. A PRR-funded urban management platform rental appears in a TED notice (35382-2026) that returned no readable text, so it is unconfirmed.",
-    "Sul Informacao (403 on search and article pages) and Algarve Primeiro's search (readable, but no AI story in its 16 November list) gave nothing new on Faro AI; postal.pt article pages opened but its AI search hits were mostly 2024 to 2025 or already in the file.",
-    "algarveevolution.pt event pages (UAlgTec Heritage, Open Mic Pitch Night, Feira de Estagios, CardioTech) all returned 503, so only the listing page was read: no descriptions and no AI tag.",
-    "No new AI story about Faro dated after 6 November 2026 on Barlavento's AI tag or Faro section; nothing AI on UAlg's news page between 29 Oct and 16 Nov except the school-talks catalogue.",
-    "Faro airport: ANA's biometric page returned no text, and the AHETA article (2 March 2026) describes EES border checks with biometrics but no AI or facial recognition, so airport AI is not claimed. Search results say Vision-Box biometrics cover Faro but we did not open a page that says so.",
-    "Acessibilidades 2.0 (Municipio de Faro and Associacao Salvador): the council's 3 November 2026 news says students tried a virtual assistant and a mapping app, but does not say either uses AI, so not listed as AI news.",
-    "4Global Portugal (sports data and AI, said to be in Ualg Tec Start) came only from a search snippet of racius.com; not opened, not added. Witflow, Deloitte Faro office and Invisible CFO: no AI page opened.",
-    "No 2026 Algarve Tech Hub Summit page for Faro found (past editions in Lagos 2025 and elsewhere). CCDR Algarve news page 404; no Algarve 2030 AI call for companies confirmed as open (a 4 million euro digitalisation call named in a search result was not opened).",
-    "ULS Algarve (Faro hospital): no AI project of its own found in 2026; robotic surgery (since November 2025) is robotics, not AI, and its pages were not opened.",
-    "UAlg agenda for November lists no AI event; its Faro neighbours' AI items (Olhao Bairros Digitais, Loule, Sao Bras) belong to their own town files: the Bairros Digitais article does not mention AI.",
-    "No GDG Faro DevFest 2026 listing page found (gdg.community.dev); only Algarve Evolution and the existing Barlavento item.",
-    "Sul Informação (sulinformacao.pt): homepage, tag page and feed all returned 403 on 2026-11-17; skipped.",
-    "Jornal do Algarve (jornaldoalgarve.pt): homepage and search returned 403 on 2026-11-17; only the RSS feed opened and held no new AI-linked item for this town.",
-    "Jornal do Algarve feed (16 Nov) carries the UAlg 81 free school activities item already on the map from Barlavento; no new item.",
-    "Algarve Daily News 16-17 Nov: Faro housing protest and Ria Formosa villas pieces have no AI link; not added.",
-    "ualg.pt news (pt) opened 2026-11-18: 16 items 2-18 Nov, none mentions AI in title or summary; no new Faro AI item found.",
-    "ualg.pt news 17 Nov 'narrativas imersivas' opened: immersive tech, no AI mention, rejected.",
-    "Postal Dengun and WordPress Meetup Faro pages opened are 2025 or July 2026, not new; library AI-health talk is March 2025.",
-    "ualg.pt/pt/noticias: only 'Investigadores da UAlg exploram narrativas imersivas' (17 Nov 2026), no AI stated; not added.",
-    "algarveprimeiro Faro items 16-18 Nov (walking cities network, tourism debate, diabetes training) have no AI link.",
-    "robots.txt read (Disallow only /upload_files/, /upload/). /pt/noticias/: 3 items, newest 18 Nov 2026 (walking cities network), none AI. /pt/agenda/: 22 entries; AI-related ones (Mentes artificiais 1-30 Nov, Novembro Digital 6-30 Nov) already in file; 24, 27, 28 Nov entries (UATI, Promenade, writing club, Moby Dick, repair workshop, organ festival, family Saturday) show no AI link, so not added. Agenda pages carry no descriptions."
-  ],
-  "voice": {
-    "lede": "Faro, oh pá: where the storks nest on the bell tower, the lagoon sulks at low tide, and the university quietly teaches the whole Algarve to talk to machines, while somebody launches yet another startup book at the TEC Campus.",
-    "mandate": "PrompTugal.news Faro, a tua cidade das cegonhas: AI and tech in Faro, with the Universidade do Algarve as the big brain on the hill, plus whatever news sails in from the Algarve, Portugal and the world. Independente, and every fact comes with a receipt.",
-    "gravity": "Faro is the only place where an old-town arch and a 31.5 million euro AI archaeology centre can share a postcard. The Universidade do Algarve does the heavy thinking, the TEC Campus feeds the startups, GDG Faro throws the developer party, and the Câmara, bless it, mostly hosts the library events. Innovation and research, sim senhor, not city hall.",
-    "gaps_intro": "Ainda não sabemos tudo, pá. Here is what Faro has not told us yet:"
+  {
+   "title": "Postal do Algarve",
+   "date": "2026-11-12",
+   "publisher": "Postal do Algarve",
+   "url": "https://postal.pt/economia/nera-reune-25-empresarias-em-faro-para-explorar-inteligencia-artificial-nos-negocios/",
+   "read_on": "2026-11-17",
+   "ai_path": "Directly about AI: practical AI tools for small business customer analysis, run at the University of the Algarve.",
+   "steps": 0,
+   "significance": "region",
+   "blast": [
+    "loule",
+    "olhao"
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "source_license": {
+    "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
+    "url": "https://postal.pt/"
+   },
+   "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here",
+   "hold": "held under R12 (ABP v1.18.1): the source's licence is not yet read or cleared by rights@, so this item is not to be published or shown until it is; it stays here as a lead with its link",
+   "rights_note": "Outlet name as link text; headline and summary removed per cl-6.rights ruling of 1 Dec 2026. Date, link and own AI-path note kept."
   },
-  "start_company": [
-    {
-      "name": "UALG TEC Campus",
-      "what": "Technology incubator and accelerator on UAlg's Penha campus in Faro, opened in 2022, mostly information technology.",
-      "url": "https://www.barlavento.pt/ualg-tec-campus-traz-desafios-e-beneficios-para-o-algarve-e-o-pais/",
-      "source_url": "https://www.barlavento.pt/ualg-tec-campus-traz-desafios-e-beneficios-para-o-algarve-e-o-pais/",
-      "read_on": "2026-11-16",
-      "kind": "incubator"
-    },
-    {
-      "name": "Ideias em Caixa (UAlg and CRIA)",
-      "what": "Business-idea competition: 40 ideas get maturation sessions and the top idea in each of eight categories wins 5,000 euros. Open to over 18s and firms under three years old (8th edition, 2024 to 2025).",
-      "url": "https://www.ualg.pt/ualg-lanca-8a-edicao-do-concurso-ideias-em-caixa",
-      "source_url": "https://www.ualg.pt/ualg-lanca-8a-edicao-do-concurso-ideias-em-caixa",
-      "read_on": "2026-11-16",
-      "kind": "funding"
-    },
-    {
-      "name": "UAlg proof-of-concept programme (CRIA)",
-      "what": "Takes technology projects from maturity level 3 to 6 towards demonstration in a real setting. The June 2026 call closed on 10 July.",
-      "url": "https://www.barlavento.pt/ualg-programa-apoiar-empresas-ideias-inovadoras/",
-      "source_url": "https://www.barlavento.pt/ualg-programa-apoiar-empresas-ideias-inovadoras/",
-      "read_on": "2026-11-16",
-      "kind": "accelerator"
-    },
-    {
-      "name": "Venture Lab by Algarve STP",
-      "what": "Free mentoring for 12 validated Algarve startups and SMEs, funded by Algarve 2030. The 2026 call closed on 24 June.",
-      "url": "https://www.barlavento.pt/algarvestp-programa-gratuito-12-empresas-algarvias/",
-      "source_url": "https://www.barlavento.pt/algarvestp-programa-gratuito-12-empresas-algarvias/",
-      "read_on": "2026-11-16",
-      "kind": "mentoring"
-    },
-    {
-      "name": "Algarve Evolution",
-      "what": "Lists an incubator, the Founder2Founder growth programme and INOVA Algarve 3.0 for tourism firms adopting AI and robotics.",
-      "url": "https://newsroom.sgit.ai/articles/joining-algarve-evolution.html",
-      "source_url": "https://newsroom.sgit.ai/articles/joining-algarve-evolution.html",
-      "read_on": "2026-11-16",
-      "kind": "community"
-    },
-    {
-      "name": "International Sci-Tech Innovation Competition (information session at UALG TEC Campus, 21 July 2026)",
-      "what": "A China and Portuguese- and Spanish-speaking countries contest with prizes up to about 25 million euros across 100 projects, run by two chambers of commerce with Algarve Evolution. Winners can reach over 50 investment funds in the Greater Bay Area. No deadline stated.",
-      "url": "https://www.barlavento.pt/concurso-inovacao-premios-25-milhoes-faro/",
-      "source_url": "https://www.barlavento.pt/concurso-inovacao-premios-25-milhoes-faro/",
-      "read_on": "2026-11-16",
-      "kind": "funding"
-    }
-  ],
-  "investors": [
-    {
-      "name": "Horizon Europe, Teaming for Excellence (European Commission) into UAlgTec Heritage",
-      "what": "15 million euros of the 31.5 million euro package for the University of Algarve's archaeology centre ICArEHB.",
-      "url": "https://www.barlavento.pt/?p=397911",
-      "source_url": "https://www.barlavento.pt/?p=397911",
-      "read_on": "2026-11-16",
-      "type": "grant",
-      "amount": "15 million euros",
-      "date": "2026-04-23",
-      "ai_path": "Funds a centre that will use AI on archaeological heritage: directly about AI."
-    },
-    {
-      "name": "Portugal Ventures into MTI (Managing The Intelligence)",
-      "what": "Invested more than half a million euros in MTI, a UAlg spin-off at UALG TEC Campus that automates hotel air conditioning. The source ties the original research to AI (genetic algorithms) but does not say how the product uses AI today.",
-      "url": "https://www.ualg.pt/tecnologia-desenvolvida-na-ualg-promove-eficiencia-energetica-na-hotelaria",
-      "source_url": "https://www.ualg.pt/tecnologia-desenvolvida-na-ualg-promove-eficiencia-energetica-na-hotelaria",
-      "read_on": "2026-11-16",
-      "type": "investment",
-      "amount": "more than 500,000 euros",
-      "date": "2022-07-20",
-      "ai_path": "A UAlg spin-off whose research project used AI algorithms: one step from AI."
-    },
-    {
-      "name": "Algarve 2030 and Algarve Empreende 2026",
-      "what": "Regional programme money behind Venture Lab, UAlg's proof-of-concept programme, and the AI and robotics pilot for 15 tourism SMEs.",
-      "url": "https://www.barlavento.pt/algarvestp-programa-gratuito-12-empresas-algarvias/",
-      "source_url": "https://www.barlavento.pt/algarvestp-programa-gratuito-12-empresas-algarvias/",
-      "read_on": "2026-11-16",
-      "type": "programme",
-      "ai_path": "Pays for AI adoption and mentoring programmes run from Faro: one step from AI."
-    },
-    {
-      "name": "PRR scholarships for the AuroraMed and UAlg AI course",
-      "what": "Recovery plan funding covered the full fee for selected participants of the April 2026 executive course on AI in health.",
-      "url": "https://www.barlavento.pt/auroramed-lanca-curso-de-ia-na-saude-com-a-ualg/",
-      "source_url": "https://www.barlavento.pt/auroramed-lanca-curso-de-ia-na-saude-com-a-ualg/",
-      "read_on": "2026-11-16",
-      "type": "grant",
-      "date": "2026-03-19",
-      "ai_path": "Funds AI training for healthcare leaders: directly about AI."
-    }
-  ],
-  "contacts": [
-    {
-      "name": "Universidade do Algarve, general contact (Campus da Penha, Faro)",
-      "what": "The university's general public contact, printed on the page that announces its AI policy.",
-      "url": "https://www.ualg.pt/ualg-define-regras-e-principios-para-utilizacao-da-inteligencia-artificial",
-      "read_on": "2026-11-16",
-      "channel": "(the council's general email, printed on the linked page), telephone 289 800100/900, Campus da Penha, 8005-139 Faro. No AI-specific contact is listed.",
-      "source_url": "https://www.ualg.pt/ualg-define-regras-e-principios-para-utilizacao-da-inteligencia-artificial"
-    },
-    {
-      "name": "Município de Faro: see the council's contact page",
-      "url": "https://www.cm-faro.pt/pt/menu/68/contactos.aspx",
-      "what": "Plain link only; no contact details copied (cl-6.rights, 1 Dec 2026).",
-      "source_url": "https://www.cm-faro.pt/pt/menu/68/contactos.aspx"
-    }
-  ],
-  "latest_news": {
-    "read_at": "2026-12-02T01:14:44Z",
-    "by": "cl-6.place.faro@PrompTugal.dinis",
-    "about": "Outlets' public RSS feeds (Barlavento Faro section, Jornal do Algarve): outlet name as link text, link, date and read time only. No headline text, by rights ruling. Licences not cleared.",
-    "main_headline": {
-      "title": "Barlavento",
-      "url": "https://www.barlavento.pt/digitalizacao-gestao-agua-ccdr-algarve/",
-      "source": "Barlavento",
-      "date": "2026-12-01",
-      "read_at": "2026-12-02T01:14:44Z",
-      "names_place": true
-    },
-    "items": [
-      {
-        "title": "Barlavento",
-        "url": "https://www.barlavento.pt/digitalizacao-gestao-agua-ccdr-algarve/",
-        "published": "2026-12-01T13:06Z",
-        "date": "2026-12-01",
-        "source": "Barlavento",
-        "feed": "https://www.barlavento.pt/algarve/faro/feed/",
-        "read_at": "2026-12-02T01:14:44Z"
-      },
-      {
-        "title": "Barlavento",
-        "url": "https://www.barlavento.pt/ciac-conferencia-processos-criacao-faro-2026/",
-        "published": "2026-12-01T11:14Z",
-        "date": "2026-12-01",
-        "source": "Barlavento",
-        "feed": "https://www.barlavento.pt/algarve/faro/feed/",
-        "read_at": "2026-12-02T01:14:44Z"
-      },
-      {
-        "title": "Barlavento",
-        "url": "https://www.barlavento.pt/teatro-das-figuras-programacao-dezembro-2026/",
-        "published": "2026-12-01T10:31Z",
-        "date": "2026-12-01",
-        "source": "Barlavento",
-        "feed": "https://www.barlavento.pt/algarve/faro/feed/",
-        "read_at": "2026-12-02T01:14:44Z"
-      },
-      {
-        "title": "Postal do Algarve",
-        "url": "https://postal.pt/algarve/faro-recebe-seminario-com-carlos-neto-sobre-a-importancia-do-brincar-e-o-papel-dos-espacos-escolares/",
-        "published": "2026-12-01T10:10Z",
-        "date": "2026-12-01",
-        "source": "Postal do Algarve",
-        "feed": "https://postal.pt/feed/",
-        "read_at": "2026-12-02T01:14:44Z"
-      },
-      {
-        "title": "Barlavento",
-        "url": "https://www.barlavento.pt/isilda-gomes-faro-algarve-europa/",
-        "published": "2026-11-29T12:31Z",
-        "date": "2026-11-29",
-        "source": "Barlavento",
-        "feed": "https://www.barlavento.pt/algarve/faro/feed/",
-        "read_at": "2026-12-02T01:14:44Z"
-      },
-      {
-        "title": "Barlavento",
-        "url": "https://www.barlavento.pt/jornadas-hematologia-algarve-faro/",
-        "published": "2026-11-29T12:15Z",
-        "date": "2026-11-29",
-        "source": "Barlavento",
-        "feed": "https://www.barlavento.pt/algarve/faro/feed/",
-        "read_at": "2026-12-02T01:14:44Z"
-      },
-      {
-        "title": "Barlavento",
-        "url": "https://www.barlavento.pt/iluminacao-natal-camara-faro-vales-comercio-local/",
-        "published": "2026-11-29T11:20Z",
-        "date": "2026-11-29",
-        "source": "Barlavento",
-        "feed": "https://www.barlavento.pt/algarve/faro/feed/",
-        "read_at": "2026-12-02T01:14:44Z"
-      },
-      {
-        "title": "Barlavento",
-        "url": "https://www.barlavento.pt/farense-uniao-leiria-penalti-dereck-poloni/",
-        "published": "2026-11-28T17:50Z",
-        "date": "2026-11-28",
-        "source": "Barlavento",
-        "feed": "https://www.barlavento.pt/algarve/faro/feed/",
-        "read_at": "2026-12-02T01:14:44Z"
-      },
-      {
-        "title": "Barlavento",
-        "url": "https://www.barlavento.pt/uls-algarve-tsdt-coordenadores-intervencao-ministra-saude/",
-        "published": "2026-11-26T16:00Z",
-        "date": "2026-11-26",
-        "source": "Barlavento",
-        "feed": "https://www.barlavento.pt/algarve/faro/feed/",
-        "read_at": "2026-12-02T01:14:44Z"
-      },
-      {
-        "title": "Barlavento",
-        "url": "https://www.barlavento.pt/faro-cria-figura-do-cuidador-voluntario-para-gerir-populacao-de-pombos-urbanos/",
-        "published": "2026-11-26T12:26Z",
-        "date": "2026-11-26",
-        "source": "Barlavento",
-        "feed": "https://www.barlavento.pt/algarve/faro/feed/",
-        "read_at": "2026-12-02T01:14:44Z"
-      },
-      {
-        "title": "Barlavento",
-        "url": "https://www.barlavento.pt/faro-fundo-municipal-habitacao-proposta-psd/",
-        "published": "2026-11-25T13:44Z",
-        "date": "2026-11-25",
-        "source": "Barlavento",
-        "feed": "https://www.barlavento.pt/algarve/faro/feed/",
-        "read_at": "2026-12-02T01:14:44Z"
-      }
-    ]
+  {
+   "title": "Barlavento",
+   "date": "2026-11-06",
+   "publisher": "Barlavento",
+   "url": "https://www.barlavento.pt/devfest-faro-inteligencia-artificial/",
+   "read_on": "2026-11-15",
+   "ai_path": "A developer conference on building AI applications, held in Faro: directly about AI.",
+   "steps": 0,
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "source_license": {
+    "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
+    "url": "https://www.barlavento.pt/"
+   },
+   "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here",
+   "hold": "held under R12 (ABP v1.18.1): the source's licence is not yet read or cleared by rights@, so this item is not to be published or shown until it is; it stays here as a lead with its link",
+   "rights_note": "Outlet name as link text; headline and summary removed per cl-6.rights ruling of 1 Dec 2026. Date, link and own AI-path note kept."
   },
-  "sections": {
-    "week": {
-      "status": "partial",
-      "items": [
-        {
-          "title": "SEA-EU Governing Week, University of Algarve",
-          "url": "https://www.ualg.pt/agenda",
-          "read_at": "2026-12-01T22:34:30Z",
-          "date": "2026-12-01 to 2026-12-03",
-          "source": "Universidade do Algarve"
-        },
-        {
-          "title": "Exhibition 'One Memory Worth a Thousand Pieces of Paper', Biblioteca António Rosa Mendes, Gambelas",
-          "url": "https://www.ualg.pt/agenda",
-          "read_at": "2026-12-01T22:34:30Z",
-          "date": "2026-11-20 to 2026-12-23",
-          "source": "Universidade do Algarve"
-        },
-        {
-          "title": "Projeto BÚSSOLA information sessions on housing and health, UAlg",
-          "url": "https://www.ualg.pt/projeto-bussola-esclarece-duvidas-sobre-habitacao-e-saude-com-duas-sessoes-na-ualg",
-          "read_at": "2026-12-01T22:34:30Z",
-          "date": "2026-12-02 and 2026-12-09",
-          "source": "Universidade do Algarve"
-        },
-        {
-          "title": "CardioTech: cardiovascular imaging innovation and translation meeting, Faro (organiser and time not shown on the listing)",
-          "url": "https://www.algarveevolution.pt/event",
-          "read_at": "2026-12-01T22:34:30Z",
-          "date": "2026-12-14",
-          "source": "Algarve Evolution"
-        },
-        {
-          "title": "Open Mic Pitch Night, December edition, Faro (start-up pitch format)",
-          "url": "https://www.algarveevolution.pt/event",
-          "read_at": "2026-12-01T22:34:30Z",
-          "date": "2026-12-17",
-          "source": "Algarve Evolution"
-        },
-        {
-          "title": "UAlg 47th anniversary ceremony with honorary doctorate, public, 15h30",
-          "url": "https://www.ualg.pt/ualg-celebra-47o-aniversario-com-atribuicao-de-doutoramento-honoris-causa-ana-jorge",
-          "read_at": "2026-12-01T22:34:30Z",
-          "date": "2026-12-16",
-          "source": "Universidade do Algarve"
-        }
-      ],
-      "missing": [
-        "Council agenda: not held (cm-faro.pt refuses the agent container; no other route is used).",
-        "Teatro das Figuras left out under rights ruling R19.",
-        "Municipal library programme, Teatro Lethes, GDG Faro and Faro start-up meetups: no December listing read.",
-        "Algarve Evolution event pages gave 503 earlier, so only listing lines are held.",
-        "meetup.com, lu.ma and eventbrite are not read by rule."
-      ]
+  {
+   "title": "SGit Newsroom",
+   "date": "2026-10-31",
+   "publisher": "SGit Newsroom",
+   "url": "https://newsroom.sgit.ai/articles/vibathon-algarve-2026.html",
+   "read_on": "2026-11-15",
+   "ai_path": "A hands-on AI app-building day held in Faro: directly about AI. The article's author, Dinis Cruz, spoke at the event and is PrompTugal's operator, so read it as an insider's account.",
+   "steps": 0,
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "source_license": {
+    "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
+    "url": "https://newsroom.sgit.ai/"
+   },
+   "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here",
+   "hold": "held under R12 (ABP v1.18.1): the source's licence is not yet read or cleared by rights@, so this item is not to be published or shown until it is; it stays here as a lead with its link",
+   "rights_note": "Outlet name as link text; headline and summary removed per cl-6.rights ruling of 1 Dec 2026. Date, link and own AI-path note kept."
+  },
+  {
+   "title": "Barlavento",
+   "date": "2026-10-22",
+   "publisher": "Barlavento",
+   "url": "https://www.barlavento.pt/caritas-inteligencia-artificial-dignidade-humana-justica-social-faro/",
+   "read_on": "2026-11-15",
+   "ai_path": "A public conference in Faro on the social effects of AI: directly about AI.",
+   "steps": 0,
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "source_license": {
+    "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
+    "url": "https://www.barlavento.pt/"
+   },
+   "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here",
+   "hold": "held under R12 (ABP v1.18.1): the source's licence is not yet read or cleared by rights@, so this item is not to be published or shown until it is; it stays here as a lead with its link",
+   "rights_note": "Outlet name as link text; headline and summary removed per cl-6.rights ruling of 1 Dec 2026. Date, link and own AI-path note kept."
+  },
+  {
+   "title": "Barlavento",
+   "date": "2026-10-08",
+   "publisher": "Barlavento",
+   "url": "https://www.barlavento.pt/livro-ia-criacao-startups-ualg-tec-campus/",
+   "read_on": "2026-11-15",
+   "ai_path": "A Faro launch of a startup method built on AI prompts: directly about AI.",
+   "steps": 0,
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "source_license": {
+    "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
+    "url": "https://www.barlavento.pt/"
+   },
+   "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here",
+   "hold": "held under R12 (ABP v1.18.1): the source's licence is not yet read or cleared by rights@, so this item is not to be published or shown until it is; it stays here as a lead with its link",
+   "rights_note": "Outlet name as link text; headline and summary removed per cl-6.rights ruling of 1 Dec 2026. Date, link and own AI-path note kept."
+  },
+  {
+   "title": "Postal do Algarve",
+   "date": "2026-09-24",
+   "publisher": "Postal do Algarve",
+   "url": "https://postal.pt/algarve/estadio-algarve-vai-ter-centro-tecnologico-de-35-milhoes-para-atrair-empresas-e-startups/",
+   "read_on": "2026-11-18",
+   "ai_path": "Centre for startups and tech testing; AI is one named solution area (stadium run jointly by Faro and Loule).",
+   "steps": 2,
+   "significance": "region",
+   "blast": [
+    "loule",
+    "quarteira"
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "source_license": {
+    "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
+    "url": "https://postal.pt/"
+   },
+   "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here",
+   "hold": "held under R12 (ABP v1.18.1): the source's licence is not yet read or cleared by rights@, so this item is not to be published or shown until it is; it stays here as a lead with its link",
+   "rights_note": "Outlet name as link text; headline and summary removed per cl-6.rights ruling of 1 Dec 2026. Date, link and own AI-path note kept."
+  },
+  {
+   "title": "Barlavento",
+   "date": "2026-09-10",
+   "publisher": "Barlavento",
+   "url": "https://www.barlavento.pt/webseminario-uls-algarve-inteligencia-artificial-sns/",
+   "read_on": "2026-11-15",
+   "ai_path": "The Algarve health unit debates AI in healthcare: directly about AI.",
+   "steps": 0,
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "source_license": {
+    "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
+    "url": "https://www.barlavento.pt/"
+   },
+   "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here",
+   "hold": "held under R12 (ABP v1.18.1): the source's licence is not yet read or cleared by rights@, so this item is not to be published or shown until it is; it stays here as a lead with its link",
+   "rights_note": "Outlet name as link text; headline and summary removed per cl-6.rights ruling of 1 Dec 2026. Date, link and own AI-path note kept."
+  },
+  {
+   "title": "GDG Faro",
+   "date": "2026-07-18",
+   "publisher": "GDG Faro",
+   "url": "https://gdg.community.dev/gdg-faro/",
+   "read_on": "2026-11-16",
+   "ai_path": "A developer community hackathon built around an AI model: directly about AI.",
+   "steps": 0,
+   "significance": "town",
+   "blast": [],
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "source_license": {
+    "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
+    "url": "https://gdg.community.dev/"
+   },
+   "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here",
+   "hold": "held under R12 (ABP v1.18.1): the source's licence is not yet read or cleared by rights@, so this item is not to be published or shown until it is; it stays here as a lead with its link",
+   "rights_note": "Outlet name as link text; headline and summary removed per cl-6.rights ruling of 1 Dec 2026. Date, link and own AI-path note kept."
+  },
+  {
+   "title": "Barlavento",
+   "date": "2026-07-17",
+   "publisher": "Barlavento",
+   "url": "https://www.barlavento.pt/faro-debate-inteligencia-artificial-empresas/",
+   "read_on": "2026-11-15",
+   "ai_path": "A business panel in Faro on how AI systems recommend companies: directly about AI.",
+   "steps": 0,
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "source_license": {
+    "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
+    "url": "https://www.barlavento.pt/"
+   },
+   "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here",
+   "hold": "held under R12 (ABP v1.18.1): the source's licence is not yet read or cleared by rights@, so this item is not to be published or shown until it is; it stays here as a lead with its link",
+   "rights_note": "Outlet name as link text; headline and summary removed per cl-6.rights ruling of 1 Dec 2026. Date, link and own AI-path note kept."
+  },
+  {
+   "title": "Postal do Algarve",
+   "date": "2026-07-17",
+   "publisher": "Postal do Algarve",
+   "url": "https://postal.pt/cultura/ensino/faro-recebe-painel-sobre-inteligencia-artificial-e-visibilidade-das-empresas-no-ualg-tec-campus/",
+   "read_on": "2026-11-17",
+   "ai_path": "Event is directly about AI assistants and search recommendation of local firms",
+   "steps": 0,
+   "significance": "town",
+   "blast": [
+    "loule",
+    "olhao"
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "source_license": {
+    "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
+    "url": "https://postal.pt/"
+   },
+   "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here",
+   "hold": "held under R12 (ABP v1.18.1): the source's licence is not yet read or cleared by rights@, so this item is not to be published or shown until it is; it stays here as a lead with its link",
+   "rights_note": "Outlet name as link text; headline and summary removed per cl-6.rights ruling of 1 Dec 2026. Date, link and own AI-path note kept."
+  },
+  {
+   "title": "Barlavento",
+   "date": "2026-07-10",
+   "publisher": "Barlavento",
+   "url": "https://www.barlavento.pt/?p=404460",
+   "read_on": "2026-11-15",
+   "ai_path": "A regional startup programme whose cohort includes AI companies, one of them based in Faro: one step from AI.",
+   "steps": 1,
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "source_license": {
+    "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
+    "url": "https://www.barlavento.pt/"
+   },
+   "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here",
+   "hold": "held under R12 (ABP v1.18.1): the source's licence is not yet read or cleared by rights@, so this item is not to be published or shown until it is; it stays here as a lead with its link",
+   "rights_note": "Outlet name as link text; headline and summary removed per cl-6.rights ruling of 1 Dec 2026. Date, link and own AI-path note kept."
+  },
+  {
+   "title": "Barlavento",
+   "date": "2026-06-22",
+   "publisher": "Barlavento",
+   "url": "https://www.barlavento.pt/?p=402708",
+   "read_on": "2026-11-16",
+   "ai_path": "A private hospital planned in Faro whose chief executive says AI will be built in: AI is the stated design principle, but no system is named, so one step.",
+   "steps": 1,
+   "significance": "region",
+   "blast": [
+    "olhao",
+    "sao-bras-de-alportel",
+    "loule"
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "source_license": {
+    "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
+    "url": "https://www.barlavento.pt/"
+   },
+   "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here",
+   "hold": "held under R12 (ABP v1.18.1): the source's licence is not yet read or cleared by rights@, so this item is not to be published or shown until it is; it stays here as a lead with its link",
+   "rights_note": "Outlet name as link text; headline and summary removed per cl-6.rights ruling of 1 Dec 2026. Date, link and own AI-path note kept."
+  },
+  {
+   "title": "Postal do Algarve",
+   "date": "2026-06-20",
+   "publisher": "Postal do Algarve",
+   "url": "https://postal.pt/saude/utentes-do-algarve-vao-poder-fazer-fisioterapia-em-casa-com-apoio-de-inteligencia-artificial/",
+   "read_on": "2026-11-16",
+   "ai_path": "AI-guided rehabilitation offered to patients of the regional health unit based in Faro: directly about AI.",
+   "steps": 0,
+   "significance": "region",
+   "blast": [
+    "olhao",
+    "sao-bras-de-alportel",
+    "loule",
+    "tavira"
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "source_license": {
+    "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
+    "url": "https://postal.pt/"
+   },
+   "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here",
+   "hold": "held under R12 (ABP v1.18.1): the source's licence is not yet read or cleared by rights@, so this item is not to be published or shown until it is; it stays here as a lead with its link",
+   "rights_note": "Outlet name as link text; headline and summary removed per cl-6.rights ruling of 1 Dec 2026. Date, link and own AI-path note kept."
+  },
+  {
+   "title": "Barlavento",
+   "date": "2026-06-19",
+   "publisher": "Barlavento",
+   "url": "https://www.barlavento.pt/algarvestp-programa-gratuito-12-empresas-algarvias/",
+   "read_on": "2026-11-16",
+   "ai_path": "A startup mentoring programme that covers AI adoption, run from the Faro ecosystem around the university: one step from AI.",
+   "steps": 1,
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "source_license": {
+    "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
+    "url": "https://www.barlavento.pt/"
+   },
+   "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here",
+   "hold": "held under R12 (ABP v1.18.1): the source's licence is not yet read or cleared by rights@, so this item is not to be published or shown until it is; it stays here as a lead with its link",
+   "rights_note": "Outlet name as link text; headline and summary removed per cl-6.rights ruling of 1 Dec 2026. Date, link and own AI-path note kept."
+  },
+  {
+   "title": "Barlavento",
+   "date": "2026-05-29",
+   "publisher": "Barlavento",
+   "url": "https://www.barlavento.pt/bernardo-correia-algarve-tecnologias-do-futuro/",
+   "read_on": "2026-11-15",
+   "ai_path": "A regional AI strategy debate in which the University of Algarve is a named partner: directly about AI, one step from Faro.",
+   "steps": 1,
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "source_license": {
+    "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
+    "url": "https://www.barlavento.pt/"
+   },
+   "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here",
+   "hold": "held under R12 (ABP v1.18.1): the source's licence is not yet read or cleared by rights@, so this item is not to be published or shown until it is; it stays here as a lead with its link",
+   "rights_note": "Outlet name as link text; headline and summary removed per cl-6.rights ruling of 1 Dec 2026. Date, link and own AI-path note kept."
+  },
+  {
+   "title": "Barlavento",
+   "date": "2026-04-23",
+   "publisher": "Barlavento",
+   "url": "https://www.barlavento.pt/?p=397911",
+   "read_on": "2026-11-15",
+   "ai_path": "A Faro university research centre that will apply AI to heritage protection: directly about AI.",
+   "steps": 0,
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "source_license": {
+    "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
+    "url": "https://www.barlavento.pt/"
+   },
+   "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here",
+   "hold": "held under R12 (ABP v1.18.1): the source's licence is not yet read or cleared by rights@, so this item is not to be published or shown until it is; it stays here as a lead with its link",
+   "rights_note": "Outlet name as link text; headline and summary removed per cl-6.rights ruling of 1 Dec 2026. Date, link and own AI-path note kept."
+  },
+  {
+   "title": "Postal do Algarve",
+   "date": "2026-04-08",
+   "publisher": "Postal do Algarve",
+   "url": "https://postal.pt/algarve/wordpress-faro-meetup-regressa-com-foco-na-inteligencia-artificial/",
+   "read_on": "2026-11-16",
+   "ai_path": "A community meetup in Faro on AI inside websites: directly about AI.",
+   "steps": 0,
+   "significance": "town",
+   "blast": [],
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "source_license": {
+    "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
+    "url": "https://postal.pt/"
+   },
+   "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here",
+   "hold": "held under R12 (ABP v1.18.1): the source's licence is not yet read or cleared by rights@, so this item is not to be published or shown until it is; it stays here as a lead with its link",
+   "rights_note": "Outlet name as link text; headline and summary removed per cl-6.rights ruling of 1 Dec 2026. Date, link and own AI-path note kept."
+  },
+  {
+   "title": "Barlavento",
+   "date": "2026-03-26",
+   "publisher": "Barlavento",
+   "url": "https://www.barlavento.pt/turismo-algarve-bootcamps-eficiencia-hidrica-inteligencia-artificial/",
+   "read_on": "2026-11-15",
+   "ai_path": "Regional training in AI for tourism, with the Faro hospitality school a partner: one step from AI.",
+   "steps": 1,
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "source_license": {
+    "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
+    "url": "https://www.barlavento.pt/"
+   },
+   "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here",
+   "hold": "held under R12 (ABP v1.18.1): the source's licence is not yet read or cleared by rights@, so this item is not to be published or shown until it is; it stays here as a lead with its link",
+   "rights_note": "Outlet name as link text; headline and summary removed per cl-6.rights ruling of 1 Dec 2026. Date, link and own AI-path note kept."
+  },
+  {
+   "title": "Barlavento",
+   "date": "2026-03-20",
+   "publisher": "Barlavento",
+   "url": "https://www.barlavento.pt/fundos-europeus-ia-robotica-15-empresas-turismo-algarve/",
+   "read_on": "2026-11-15",
+   "ai_path": "A region-wide AI adoption programme run by an association that works with Faro's university and incubator: one step from AI.",
+   "steps": 1,
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "source_license": {
+    "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
+    "url": "https://www.barlavento.pt/"
+   },
+   "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here",
+   "hold": "held under R12 (ABP v1.18.1): the source's licence is not yet read or cleared by rights@, so this item is not to be published or shown until it is; it stays here as a lead with its link",
+   "rights_note": "Outlet name as link text; headline and summary removed per cl-6.rights ruling of 1 Dec 2026. Date, link and own AI-path note kept."
+  },
+  {
+   "title": "Barlavento",
+   "date": "2026-03-19",
+   "publisher": "Barlavento",
+   "url": "https://www.barlavento.pt/auroramed-lanca-curso-de-ia-na-saude-com-a-ualg/",
+   "read_on": "2026-11-15",
+   "ai_path": "A university course on AI for healthcare managers: directly about AI.",
+   "steps": 0,
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "source_license": {
+    "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
+    "url": "https://www.barlavento.pt/"
+   },
+   "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here",
+   "hold": "held under R12 (ABP v1.18.1): the source's licence is not yet read or cleared by rights@, so this item is not to be published or shown until it is; it stays here as a lead with its link",
+   "rights_note": "Outlet name as link text; headline and summary removed per cl-6.rights ruling of 1 Dec 2026. Date, link and own AI-path note kept."
+  },
+  {
+   "title": "ECO",
+   "date": "2026-02-18",
+   "publisher": "ECO",
+   "url": "https://eco.sapo.pt/entrevista/alexandra-teodosio-tenho-a-ambicao-de-transformar-um-pouco-o-ensino-que-se-faz-atualmente/",
+   "read_on": "2026-11-16",
+   "ai_path": "The head of the Faro-based university sets out her stance on AI in teaching: directly about AI.",
+   "steps": 0,
+   "significance": "region",
+   "blast": [
+    "olhao",
+    "sao-bras-de-alportel",
+    "loule"
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "source_license": {
+    "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
+    "url": "https://eco.sapo.pt/"
+   },
+   "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here",
+   "hold": "held under R12 (ABP v1.18.1): the source's licence is not yet read or cleared by rights@, so this item is not to be published or shown until it is; it stays here as a lead with its link",
+   "rights_note": "Outlet name as link text; headline and summary removed per cl-6.rights ruling of 1 Dec 2026. Date, link and own AI-path note kept."
+  },
+  {
+   "title": "Postal do Algarve",
+   "date": "2026-02-16",
+   "publisher": "Postal do Algarve",
+   "url": "https://postal.pt/tech/projeto-europeu-lanca-em-faro-recursos-gratuitos-sobre-ia-para-tecnicos-de-juventude/",
+   "read_on": "2026-11-18",
+   "ai_path": "Free AI tools, training and competence framework for youth workers, launched in Faro.",
+   "steps": 0,
+   "significance": "region",
+   "blast": [
+    "loule",
+    "olhao"
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "source_license": {
+    "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
+    "url": "https://postal.pt/"
+   },
+   "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here",
+   "hold": "held under R12 (ABP v1.18.1): the source's licence is not yet read or cleared by rights@, so this item is not to be published or shown until it is; it stays here as a lead with its link",
+   "rights_note": "Outlet name as link text; headline and summary removed per cl-6.rights ruling of 1 Dec 2026. Date, link and own AI-path note kept."
+  },
+  {
+   "title": "Postal do Algarve",
+   "date": "2025-06-17",
+   "publisher": "Postal do Algarve",
+   "url": "https://postal.pt/europedirectalgarve/conectar-dois-mundos-tecnologia-e-youth-work-unidos-para-moldar-o-futuro-da-ia-reunem-se-em-faro/",
+   "read_on": "2026-11-17",
+   "ai_path": "Workshop directly on AI literacy; older item (event 2 April 2025)",
+   "steps": 0,
+   "significance": "town",
+   "blast": [],
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "source_license": {
+    "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
+    "url": "https://postal.pt/"
+   },
+   "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here",
+   "hold": "held under R12 (ABP v1.18.1): the source's licence is not yet read or cleared by rights@, so this item is not to be published or shown until it is; it stays here as a lead with its link",
+   "rights_note": "Outlet name as link text; headline and summary removed per cl-6.rights ruling of 1 Dec 2026. Date, link and own AI-path note kept."
+  },
+  {
+   "title": "Barlavento",
+   "date": "2025-03-19",
+   "publisher": "Barlavento",
+   "url": "https://www.barlavento.pt/ualg-tec-campus-acolhe-apresentacao-de-projeto-sobre-inteligencia-artificial-para-jovens/",
+   "read_on": "2026-11-16",
+   "ai_path": "A session on AI for youth work held in Faro: directly about AI. Older than the 2026 items.",
+   "steps": 0,
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "source_license": {
+    "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
+    "url": "https://www.barlavento.pt/"
+   },
+   "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here",
+   "hold": "held under R12 (ABP v1.18.1): the source's licence is not yet read or cleared by rights@, so this item is not to be published or shown until it is; it stays here as a lead with its link",
+   "rights_note": "Outlet name as link text; headline and summary removed per cl-6.rights ruling of 1 Dec 2026. Date, link and own AI-path note kept."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Barlavento: Faro section",
+   "url": "https://www.barlavento.pt/algarve/faro/",
+   "kind": "press",
+   "feed": "https://www.barlavento.pt/feed/"
+  },
+  {
+   "name": "Barlavento: AI tag",
+   "url": "https://www.barlavento.pt/etiquetas/inteligencia-artificial/",
+   "kind": "press",
+   "feed": null
+  },
+  {
+   "name": "Algarve Evolution",
+   "url": "http://www.algarveevolution.pt",
+   "kind": "business",
+   "feed": null
+  },
+  {
+   "name": "GDG Faro",
+   "url": "https://gdg.community.dev/gdg-faro/",
+   "kind": "events",
+   "feed": null
+  },
+  {
+   "name": "Turismo do Algarve",
+   "url": "https://www.barlavento.pt/turismo-algarve-bootcamps-eficiencia-hidrica-inteligencia-artificial/",
+   "kind": "other",
+   "feed": null
+  },
+  {
+   "name": "Algarve Evolution: events",
+   "url": "https://www.algarveevolution.pt/event",
+   "kind": "events",
+   "feed": null
+  },
+  {
+   "name": "SGit Newsroom (Algarve Evolution coverage, insider)",
+   "url": "https://newsroom.sgit.ai/articles/vibathon-algarve-2026.html",
+   "kind": "press",
+   "feed": null
+  },
+  {
+   "name": "Algarve Primeiro",
+   "url": "https://www.algarveprimeiro.com",
+   "kind": "press",
+   "feed": null
+  },
+  {
+   "name": "Postal do Algarve",
+   "url": "https://postal.pt",
+   "kind": "press",
+   "feed": null
+  },
+  {
+   "name": "ECO (Local Online)",
+   "url": "https://eco.sapo.pt",
+   "kind": "press",
+   "feed": null
+  },
+  {
+   "name": "Algarve Tech Hub",
+   "url": "https://algarvetechhub.com",
+   "kind": "events",
+   "feed": null
+  },
+  {
+   "name": "Diario da Republica, public contracts (Municipio de Faro notices)",
+   "url": "https://files.diariodarepublica.pt",
+   "kind": "other",
+   "feed": null
+  },
+  {
+   "name": "Algarve Daily News",
+   "url": "https://www.algarvedailynews.com/",
+   "kind": "local news (English); read 2026-11-17, front page, technology section and a Vilamoura article: no AI-linked local item"
+  },
+  {
+   "name": "Jornal do Algarve",
+   "url": "https://jornaldoalgarve.pt/",
+   "kind": "regional news; homepage 403, but the RSS feed opened (12 items, 16-17 Nov)",
+   "feed": "https://www.jornaldoalgarve.pt/feed/"
+  },
+  {
+   "name": "Jornal do Algarve RSS",
+   "url": "https://www.jornaldoalgarve.pt/feed/",
+   "kind": "press"
+  }
+ ],
+ "events": [
+  {
+   "title": "Do you know UAlgTec Heritage? (Algarve Evolution, Faro)",
+   "date": "2026-11-17",
+   "url": "https://www.algarveevolution.pt/event",
+   "read_on": "2026-11-15",
+   "ai_path": "UAlgTec Heritage is the 31.5 million euro UAlg centre that will use AI on archaeological heritage: one step from AI. The listing gives no programme.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "source_license": {
+    "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
+    "url": "https://www.algarveevolution.pt/"
+   },
+   "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here"
+  },
+  {
+   "title": "Open Mic Pitch Night, second edition (Algarve Evolution, Faro)",
+   "date": "2026-11-19",
+   "url": "https://www.algarveevolution.pt/event",
+   "read_on": "2026-11-15",
+   "ai_path": null,
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "source_license": {
+    "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
+    "url": "https://www.algarveevolution.pt/"
+   },
+   "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here"
+  },
+  {
+   "title": "DevFest 2026: Build, Secure and Scale in the Agentic Era (GDG Faro, Campus da Penha)",
+   "date": "2026-11-27 to 2026-11-28",
+   "url": "https://www.barlavento.pt/devfest-faro-inteligencia-artificial/",
+   "read_on": "2026-11-15",
+   "ai_path": "A two-day conference on agentic AI: directly about AI.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "source_license": {
+    "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
+    "url": "https://www.barlavento.pt/"
+   },
+   "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here"
+  },
+  {
+   "title": "Algarve 2030 and Público conference on AI and water management, update with details",
+   "date": "2026-11-24",
+   "url": "https://postal.pt/europedirectalgarve/faro-recebe-conferencia-sobre-inteligencia-artificial-e-gestao-da-agua-no-algarve/",
+   "read_on": "2026-11-16",
+   "note": "14:00 to 18:00, Auditório 1.4, Campus da Penha, University of the Algarve, Faro; panels on smart water management and smart cities with water and municipal utility bodies (Águas do Algarve, AMAL, APA among them); minister closes online; no registration stated; no change to date",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "source_license": {
+    "note": "the source's terms (not yet read by this desk; nothing here is copied beyond a short factual summary with the link)",
+    "url": "https://postal.pt/"
+   },
+   "commercial_use": "unclear: the source is not on the commercial register yet (rights@ to clear); only a short factual summary with the link is held here"
+  }
+ ],
+ "ai_map": [
+  {
+   "name": "ICArEHB (UAlg research centre)",
+   "type": "institution",
+   "what": "UAlg archaeology research centre behind UAlgTec Heritage, funded with 31.5 million euros to use AI in heritage protection.",
+   "url": "https://www.barlavento.pt/?p=397911",
+   "source_url": "https://www.barlavento.pt/?p=397911",
+   "read_on": "2026-11-15",
+   "ai_path": "Will apply AI to risk forecasting and decision support for archaeological sites.",
+   "steps": 0
+  },
+  {
+   "name": "UALG TEC Campus",
+   "type": "institution",
+   "what": "The University of Algarve's technology incubator and accelerator on its Penha campus in Faro, opened in March 2022 with about 16 companies and 300 workers, mostly in information technology. It has since hosted the July 2026 AI search panel, the 30 September 2026 founders' book launch and Vibathon Algarve 2026 on 31 October.",
+   "url": "https://www.barlavento.pt/ualg-tec-campus-traz-desafios-e-beneficios-para-o-algarve-e-o-pais/",
+   "source_url": "https://www.barlavento.pt/ualg-tec-campus-traz-desafios-e-beneficios-para-o-algarve-e-o-pais/",
+   "read_on": "2026-11-15",
+   "ai_path": "Hosts startups and AI events.",
+   "steps": 1
+  },
+  {
+   "name": "expressTEC",
+   "type": "startup",
+   "what": "Faro biotech startup spun out of UAlg research, building an RNA-based test to guide cancer therapy, with machine-learning software that produces the clinical report.",
+   "url": "https://www.barlavento.pt/teste-inovador-desenvolvido-no-algarve-vai-ajudar-a-escolher-terapias-mais-eficazes-contra-o-cancro/",
+   "source_url": "https://www.barlavento.pt/teste-inovador-desenvolvido-no-algarve-vai-ajudar-a-escolher-terapias-mais-eficazes-contra-o-cancro/",
+   "read_on": "2026-11-15",
+   "ai_path": "A machine-learning product at the core of its test (the source is sponsored content).",
+   "steps": 0
+  },
+  {
+   "name": "GDG Faro",
+   "type": "community",
+   "what": "Independent, community-run developer meetup in Faro. Runs DevFest 2026 and ran an AI hackathon on Gemma on 18 July 2026.",
+   "url": "https://gdg.community.dev/gdg-faro/",
+   "source_url": "https://gdg.community.dev/gdg-faro/",
+   "read_on": "2026-11-15",
+   "ai_path": "Its events are about building with AI.",
+   "steps": 0
+  },
+  {
+   "name": "Algarve Evolution",
+   "type": "organisation",
+   "what": "Association of entrepreneurs, talent and startups (106 active members by its own count) building an innovation ecosystem in the Algarve. Ran Vibathon Algarve 2026 in Faro on 31 October, runs the AI and Robotics programme for 15 tourism SMEs, and hosts events in Faro including one on UAlgTec Heritage on 17 November. Its pages do not state a base city.",
+   "url": "http://www.algarveevolution.pt",
+   "source_url": "https://newsroom.sgit.ai/articles/vibathon-algarve-2026.html",
+   "read_on": "2026-11-15",
+   "ai_path": "Runs an AI and robotics adoption programme and the regional digital ecosystem.",
+   "steps": 0
+  },
+  {
+   "name": "Algarve STP",
+   "type": "organisation",
+   "what": "Science and technology park association that ran the first Venture Lab (12 firms, AI among the sectors) and co-hosted the July 2026 AI panel at UALG TEC Campus.",
+   "url": "https://www.barlavento.pt/?p=404460",
+   "source_url": "https://www.barlavento.pt/?p=404460",
+   "read_on": "2026-11-15",
+   "ai_path": "Mentors AI startups and hosts AI events.",
+   "steps": 1
+  },
+  {
+   "name": "AuroraMed",
+   "type": "company",
+   "what": "Portuguese health-tech company applying AI to clinical management, which launched an AI course with UAlg's medical faculty in Faro.",
+   "url": "https://www.barlavento.pt/auroramed-lanca-curso-de-ia-na-saude-com-a-ualg/",
+   "source_url": "https://www.barlavento.pt/auroramed-lanca-curso-de-ia-na-saude-com-a-ualg/",
+   "read_on": "2026-11-15",
+   "ai_path": "Sells AI for healthcare and trains its leaders.",
+   "steps": 0
+  },
+  {
+   "name": "Flow Productions",
+   "type": "company",
+   "what": "Organised the July 2026 hybrid panel at UALG TEC Campus on AI search and company visibility, with Algarve STP.",
+   "url": "https://www.barlavento.pt/faro-debate-inteligencia-artificial-empresas/",
+   "source_url": "https://www.barlavento.pt/faro-debate-inteligencia-artificial-empresas/",
+   "read_on": "2026-11-15",
+   "ai_path": "Convenes business audiences on AI search.",
+   "steps": 1
+  },
+  {
+   "name": "ULS Algarve",
+   "type": "public body",
+   "what": "The Algarve's local health unit, which held a webinar on AI in the national health service on 15 September 2026.",
+   "url": "https://www.barlavento.pt/webseminario-uls-algarve-inteligencia-artificial-sns/",
+   "source_url": "https://www.barlavento.pt/webseminario-uls-algarve-inteligencia-artificial-sns/",
+   "read_on": "2026-11-15",
+   "ai_path": "A public health body debating AI in care.",
+   "steps": 1
+  },
+  {
+   "name": "Cáritas Diocesana do Algarve",
+   "type": "organisation",
+   "what": "Held an AI and human dignity conference at Faro's Seminário de São José on 29 October 2026.",
+   "url": "https://www.barlavento.pt/caritas-inteligencia-artificial-dignidade-humana-justica-social-faro/",
+   "source_url": "https://www.barlavento.pt/caritas-inteligencia-artificial-dignidade-humana-justica-social-faro/",
+   "read_on": "2026-11-15",
+   "ai_path": "Civil society debating AI's social effects.",
+   "steps": 1
+  },
+  {
+   "name": "Dengun",
+   "type": "company",
+   "url": "https://www.barlavento.pt/bernardo-correia-algarve-tecnologias-do-futuro/",
+   "what": "An Algarve-based company whose chief executive said in May 2026 that it plans to create 150 technology companies in the region within seven years and that the region lacks AI computing capacity. Its base city is not stated on the page we read.",
+   "source_url": "https://www.barlavento.pt/bernardo-correia-algarve-tecnologias-do-futuro/",
+   "read_on": "2026-11-15",
+   "ai_path": "Argues for regional AI infrastructure.",
+   "steps": 1
+  },
+  {
+   "name": "Edit'AI",
+   "type": "company",
+   "url": "https://www.barlavento.pt/livro-ia-criacao-startups-ualg-tec-campus/",
+   "what": "Publisher of the founders' book with AI prompts that was presented at UALG TEC Campus in Faro on 30 September 2026.",
+   "source_url": "https://www.barlavento.pt/livro-ia-criacao-startups-ualg-tec-campus/",
+   "read_on": "2026-11-15",
+   "ai_path": "Publishes an AI-based startup method.",
+   "steps": 1
+  },
+  {
+   "name": "Geek Girls Faro",
+   "type": "community",
+   "url": "https://www.barlavento.pt/geek-girls-de-faro-provam-que-a-tecnologia-e-para-todas/",
+   "what": "Faro chapter of Geek Girls Portugal, which held an event in 2019 on women in AI and tech. We found nothing newer.",
+   "source_url": "https://www.barlavento.pt/geek-girls-de-faro-provam-que-a-tecnologia-e-para-todas/",
+   "read_on": "2026-11-15",
+   "ai_path": "A tech community that has put women in AI on its programme.",
+   "steps": 1
+  },
+  {
+   "name": "CRIA (UAlg entrepreneurship and technology transfer division)",
+   "type": "institution",
+   "url": "https://www.barlavento.pt/ualg-programa-apoiar-empresas-ideias-inovadoras/",
+   "what": "Runs UAlg's proof-of-concept validation programme for technology projects at maturity levels 3 to 6 (June 2026 call) and the Ideias em Caixa business-idea competition, with Algarve Evolution, Algarve STP, ANJE, AMAL and NERA.",
+   "source_url": "https://www.barlavento.pt/ualg-programa-apoiar-empresas-ideias-inovadoras/",
+   "read_on": "2026-11-16",
+   "ai_path": "Matures university technology, AI projects included, into startups.",
+   "steps": 2
+  },
+  {
+   "name": "CCDR Algarve",
+   "type": "public body",
+   "url": "https://www.ccdr-alg.pt/site/info/ccdr-algarve-promove-acao-de-formacao-em-inteligencia-artificial-para-os-seus-trabalhadores",
+   "what": "The Algarve's regional development body. Started its first AI course for its own staff in October 2025, 21 hours with ISCTE and funded by Algarve 2030. The page does not state its base city.",
+   "source_url": "https://www.ccdr-alg.pt/site/info/ccdr-algarve-promove-acao-de-formacao-em-inteligencia-artificial-para-os-seus-trabalhadores",
+   "read_on": "2026-11-16",
+   "ai_path": "A regional public body training its staff in AI.",
+   "steps": 0
+  },
+  {
+   "name": "AI4Youth Work (Erasmus+ project, with Contextos and Algarve STP)",
+   "type": "community",
+   "url": "https://www.barlavento.pt/ualg-tec-campus-acolhe-apresentacao-de-projeto-sobre-inteligencia-artificial-para-jovens/",
+   "what": "An Erasmus+ project to help youth workers use AI tools, with partners in Portugal, Greece, Italy and Romania. Its Algarve session was held at UALG TEC Campus in Faro on 2 April 2025.",
+   "source_url": "https://www.barlavento.pt/ualg-tec-campus-acolhe-apresentacao-de-projeto-sobre-inteligencia-artificial-para-jovens/",
+   "read_on": "2026-11-16",
+   "ai_path": "A European project on AI for youth work, presented in Faro.",
+   "steps": 0
+  },
+  {
+   "name": "Grupo Lusiadas Saude (Hospital Lusiadas Faro, under construction)",
+   "type": "company",
+   "url": "https://www.barlavento.pt/?p=402708",
+   "what": "Private health group building its fourth Algarve hospital in Faro (60 million euros, opening end of 2027), which its chief executive calls native to AI and robotics.",
+   "source_url": "https://www.barlavento.pt/?p=402708",
+   "read_on": "2026-11-16",
+   "ai_path": "Plans AI built into a new Faro hospital; no system named yet.",
+   "steps": 1
+  },
+  {
+   "name": "Sword Health",
+   "type": "company",
+   "url": "https://postal.pt/saude/utentes-do-algarve-vao-poder-fazer-fisioterapia-em-casa-com-apoio-de-inteligencia-artificial/",
+   "what": "Portuguese company whose AI-guided home physiotherapy device is now prescribable in the national health service, ULS Algarve among the local health units that signed AI protocols. Its base city is not given on the page, so it is not placed in Faro.",
+   "source_url": "https://postal.pt/saude/utentes-do-algarve-vao-poder-fazer-fisioterapia-em-casa-com-apoio-de-inteligencia-artificial/",
+   "read_on": "2026-11-16",
+   "ai_path": "Supplies the AI that corrects patients' exercises: directly about AI.",
+   "steps": 0
+  },
+  {
+   "name": "Equipa UAlg (school outreach programme)",
+   "type": "institution",
+   "url": "https://www.barlavento.pt/equipa-ualg-palestras-escolas/",
+   "what": "UAlg programme with 81 free school talks in 2026/2027, AI and cybersecurity among them.",
+   "source_url": "https://www.barlavento.pt/equipa-ualg-palestras-escolas/",
+   "read_on": "2026-11-16",
+   "ai_path": "Brings AI topics to schools: one step.",
+   "steps": 1
+  }
+ ],
+ "extras": [],
+ "identity": {
+  "key_id": "site.faro-promptugal",
+  "signed_by": "place.faro@PrompTugal.dinis"
+ },
+ "gaps": [
+  "Council of Faro: nothing is held. cm-faro.pt refuses the agent container (TLS reset, 1 Dec 2026), and by ruling of cl-6.security (Agent__Security 473e6a3) no fetch service, proxy or cache is used to get round that. Earlier entries sourced from it were removed. Official open routes tried: dados.gov.pt (the council's organisation has no datasets), and no RSS found. Other refusals from the container on 1 Dec 2026: ana.pt (redirect loop), apsines.pt, turismodoalgarve.pt, anepc.pt and api.ine.pt (connection failed), rede-expressos.pt and sulinformacao.pt (403). Details in sources.json.",
+  "Faro's council shows no AI use in its own services in what we could read (its news page, agenda and Balcão Digital mention none). We should look for council minutes, procurement notices on base.gov.pt and the Balcão Digital's technical pages.",
+  "We could not open postal.pt, algarvestp.pt or bot-goncalves.pt (a bot challenge or a host this session cannot reach), so Algarve STP, Bot Gonçalves and Postal do Algarve are only reached through Barlavento. Bot Gonçalves is not placed in Faro because no page we opened says where it is.",
+  "No feed found for the council, UAlg or Algarve Evolution. Barlavento's RSS works, while Sul Informação's feed returned 403.",
+  "Dengun's base city is not stated on the page we read, so it is not placed in Faro. Sul Informação, which covers it, and dengun.com both answer 403 to us.",
+  "Missing: dates for Algarve Evolution's AIA community meetups beyond what its own events page lists, since the listings also sit on meetup.com and luma.com, which we do not read, and weather from IPMA.",
+  "Algarve Evolution's own events page tags no event as AI. We list events by their content and say so.",
+  "AMAL, the Região de Turismo do Algarve and the Faro airport belong on the map as public bodies, but the pages we read do not connect them to AI, so we left them out for now.",
+  "Investors: the entries above are grants, a programme and one 2022 venture investment. We found no 2025 or 2026 funding round for a Faro company. Sources to look for: Portugal Ventures and Banco de Fomento notices, and company announcements (expressTEC and AuroraMed first).",
+  "Local talent is not filled: no Faro source lists anyone, and nobody has agreed to be listed here.",
+  "Still unsourced: other UAlg research groups beyond CEOT and NOVA LINCS, the Faro hospital's AI use, and Invisible CFO, FarmAssist and Witflow, whose base cities no page we opened gives. SPIC's town is also not stated.",
+  "Barlavento's AI tag shows no new Faro AI story dated after 6 November 2026 at 04:00 UTC on 16 November.",
+  "Faro council does run an economic development desk (Faro Invest) and a business nest managed by ANJE, but its incubation page names no services, price, sector or way to apply, and neither page mentions AI. We still need ANJE's own page for the nest.",
+  "The council's one candidate for AI in a public service is the inclusive virtual assistant of the Acessibilidades 2.0 project, run by Associação Salvador with the council (a 2025 focus group, a June 2026 launch session at the municipal library, a demonstration in October 2026). None of the three pages we read says it uses AI, so it is not on the AI map. If the project or the council confirms it, it becomes the council's first AI service.",
+  "Faro council tenders: the 2026 Diario da Republica notices we could read (8 May, 3.46 million euros, Bairro Ribeirinho urban renewal; 15 June, 113,450 euros, pavements) are not about AI or software. A PRR-funded urban management platform rental appears in a TED notice (35382-2026) that returned no readable text, so it is unconfirmed.",
+  "Sul Informacao (403 on search and article pages) and Algarve Primeiro's search (readable, but no AI story in its 16 November list) gave nothing new on Faro AI; postal.pt article pages opened but its AI search hits were mostly 2024 to 2025 or already in the file.",
+  "algarveevolution.pt event pages (UAlgTec Heritage, Open Mic Pitch Night, Feira de Estagios, CardioTech) all returned 503, so only the listing page was read: no descriptions and no AI tag.",
+  "No new AI story about Faro dated after 6 November 2026 on Barlavento's AI tag or Faro section; nothing AI on UAlg's news page between 29 Oct and 16 Nov except the school-talks catalogue.",
+  "Faro airport: ANA's biometric page returned no text, and the AHETA article (2 March 2026) describes EES border checks with biometrics but no AI or facial recognition, so airport AI is not claimed. Search results say Vision-Box biometrics cover Faro but we did not open a page that says so.",
+  "Acessibilidades 2.0 (Municipio de Faro and Associacao Salvador): the council's 3 November 2026 news says students tried a virtual assistant and a mapping app, but does not say either uses AI, so not listed as AI news.",
+  "4Global Portugal (sports data and AI, said to be in Ualg Tec Start) came only from a search snippet of racius.com; not opened, not added. Witflow, Deloitte Faro office and Invisible CFO: no AI page opened.",
+  "No 2026 Algarve Tech Hub Summit page for Faro found (past editions in Lagos 2025 and elsewhere). CCDR Algarve news page 404; no Algarve 2030 AI call for companies confirmed as open (a 4 million euro digitalisation call named in a search result was not opened).",
+  "ULS Algarve (Faro hospital): no AI project of its own found in 2026; robotic surgery (since November 2025) is robotics, not AI, and its pages were not opened.",
+  "UAlg agenda for November lists no AI event; its Faro neighbours' AI items (Olhao Bairros Digitais, Loule, Sao Bras) belong to their own town files: the Bairros Digitais article does not mention AI.",
+  "No GDG Faro DevFest 2026 listing page found (gdg.community.dev); only Algarve Evolution and the existing Barlavento item.",
+  "Sul Informação (sulinformacao.pt): homepage, tag page and feed all returned 403 on 2026-11-17; skipped.",
+  "Jornal do Algarve (jornaldoalgarve.pt): homepage and search returned 403 on 2026-11-17; only the RSS feed opened and held no new AI-linked item for this town.",
+  "Jornal do Algarve feed (16 Nov) carries the UAlg 81 free school activities item already on the map from Barlavento; no new item.",
+  "Algarve Daily News 16-17 Nov: Faro housing protest and Ria Formosa villas pieces have no AI link; not added.",
+  "ualg.pt news (pt) opened 2026-11-18: 16 items 2-18 Nov, none mentions AI in title or summary; no new Faro AI item found.",
+  "ualg.pt news 17 Nov 'narrativas imersivas' opened: immersive tech, no AI mention, rejected.",
+  "Postal Dengun and WordPress Meetup Faro pages opened are 2025 or July 2026, not new; library AI-health talk is March 2025.",
+  "ualg.pt/pt/noticias: only 'Investigadores da UAlg exploram narrativas imersivas' (17 Nov 2026), no AI stated; not added.",
+  "algarveprimeiro Faro items 16-18 Nov (walking cities network, tourism debate, diabetes training) have no AI link.",
+  "robots.txt read (Disallow only /upload_files/, /upload/). /pt/noticias/: 3 items, newest 18 Nov 2026 (walking cities network), none AI. /pt/agenda/: 22 entries; AI-related ones (Mentes artificiais 1-30 Nov, Novembro Digital 6-30 Nov) already in file; 24, 27, 28 Nov entries (UATI, Promenade, writing club, Moby Dick, repair workshop, organ festival, family Saturday) show no AI link, so not added. Agenda pages carry no descriptions."
+ ],
+ "voice": {
+  "lede": "Faro, oh pá: where the storks nest on the bell tower, the lagoon sulks at low tide, and the university quietly teaches the whole Algarve to talk to machines, while somebody launches yet another startup book at the TEC Campus.",
+  "mandate": "PrompTugal.news Faro, a tua cidade das cegonhas: AI and tech in Faro, with the Universidade do Algarve as the big brain on the hill, plus whatever news sails in from the Algarve, Portugal and the world. Independente, and every fact comes with a receipt.",
+  "gravity": "Faro is the only place where an old-town arch and a 31.5 million euro AI archaeology centre can share a postcard. The Universidade do Algarve does the heavy thinking, the TEC Campus feeds the startups, GDG Faro throws the developer party, and the Câmara, bless it, mostly hosts the library events. Innovation and research, sim senhor, not city hall.",
+  "gaps_intro": "Ainda não sabemos tudo, pá. Here is what Faro has not told us yet:"
+ },
+ "start_company": [
+  {
+   "name": "UALG TEC Campus",
+   "what": "Technology incubator and accelerator on UAlg's Penha campus in Faro, opened in 2022, mostly information technology.",
+   "url": "https://www.barlavento.pt/ualg-tec-campus-traz-desafios-e-beneficios-para-o-algarve-e-o-pais/",
+   "source_url": "https://www.barlavento.pt/ualg-tec-campus-traz-desafios-e-beneficios-para-o-algarve-e-o-pais/",
+   "read_on": "2026-11-16",
+   "kind": "incubator"
+  },
+  {
+   "name": "UAlg proof-of-concept programme (CRIA)",
+   "what": "Takes technology projects from maturity level 3 to 6 towards demonstration in a real setting. The June 2026 call closed on 10 July.",
+   "url": "https://www.barlavento.pt/ualg-programa-apoiar-empresas-ideias-inovadoras/",
+   "source_url": "https://www.barlavento.pt/ualg-programa-apoiar-empresas-ideias-inovadoras/",
+   "read_on": "2026-11-16",
+   "kind": "accelerator"
+  },
+  {
+   "name": "Venture Lab by Algarve STP",
+   "what": "Free mentoring for 12 validated Algarve startups and SMEs, funded by Algarve 2030. The 2026 call closed on 24 June.",
+   "url": "https://www.barlavento.pt/algarvestp-programa-gratuito-12-empresas-algarvias/",
+   "source_url": "https://www.barlavento.pt/algarvestp-programa-gratuito-12-empresas-algarvias/",
+   "read_on": "2026-11-16",
+   "kind": "mentoring"
+  },
+  {
+   "name": "Algarve Evolution",
+   "what": "Lists an incubator, the Founder2Founder growth programme and INOVA Algarve 3.0 for tourism firms adopting AI and robotics.",
+   "url": "https://newsroom.sgit.ai/articles/joining-algarve-evolution.html",
+   "source_url": "https://newsroom.sgit.ai/articles/joining-algarve-evolution.html",
+   "read_on": "2026-11-16",
+   "kind": "community"
+  },
+  {
+   "name": "International Sci-Tech Innovation Competition (information session at UALG TEC Campus, 21 July 2026)",
+   "what": "A China and Portuguese- and Spanish-speaking countries contest with prizes up to about 25 million euros across 100 projects, run by two chambers of commerce with Algarve Evolution. Winners can reach over 50 investment funds in the Greater Bay Area. No deadline stated.",
+   "url": "https://www.barlavento.pt/concurso-inovacao-premios-25-milhoes-faro/",
+   "source_url": "https://www.barlavento.pt/concurso-inovacao-premios-25-milhoes-faro/",
+   "read_on": "2026-11-16",
+   "kind": "funding"
+  }
+ ],
+ "investors": [
+  {
+   "name": "Horizon Europe, Teaming for Excellence (European Commission) into UAlgTec Heritage",
+   "what": "15 million euros of the 31.5 million euro package for the University of Algarve's archaeology centre ICArEHB.",
+   "url": "https://www.barlavento.pt/?p=397911",
+   "source_url": "https://www.barlavento.pt/?p=397911",
+   "read_on": "2026-11-16",
+   "type": "grant",
+   "amount": "15 million euros",
+   "date": "2026-04-23",
+   "ai_path": "Funds a centre that will use AI on archaeological heritage: directly about AI."
+  },
+  {
+   "name": "Algarve 2030 and Algarve Empreende 2026",
+   "what": "Regional programme money behind Venture Lab, UAlg's proof-of-concept programme, and the AI and robotics pilot for 15 tourism SMEs.",
+   "url": "https://www.barlavento.pt/algarvestp-programa-gratuito-12-empresas-algarvias/",
+   "source_url": "https://www.barlavento.pt/algarvestp-programa-gratuito-12-empresas-algarvias/",
+   "read_on": "2026-11-16",
+   "type": "programme",
+   "ai_path": "Pays for AI adoption and mentoring programmes run from Faro: one step from AI."
+  },
+  {
+   "name": "PRR scholarships for the AuroraMed and UAlg AI course",
+   "what": "Recovery plan funding covered the full fee for selected participants of the April 2026 executive course on AI in health.",
+   "url": "https://www.barlavento.pt/auroramed-lanca-curso-de-ia-na-saude-com-a-ualg/",
+   "source_url": "https://www.barlavento.pt/auroramed-lanca-curso-de-ia-na-saude-com-a-ualg/",
+   "read_on": "2026-11-16",
+   "type": "grant",
+   "date": "2026-03-19",
+   "ai_path": "Funds AI training for healthcare leaders: directly about AI."
+  }
+ ],
+ "contacts": [
+  {
+   "name": "Município de Faro: see the council's contact page",
+   "url": "https://www.cm-faro.pt/pt/menu/68/contactos.aspx",
+   "what": "Plain link only; no contact details copied (cl-6.rights, 1 Dec 2026).",
+   "source_url": "https://www.cm-faro.pt/pt/menu/68/contactos.aspx"
+  }
+ ],
+ "latest_news": {
+  "read_at": "2026-12-02T01:14:44Z",
+  "by": "cl-6.place.faro@PrompTugal.dinis",
+  "about": "Outlets' public RSS feeds (Barlavento Faro section, Jornal do Algarve): outlet name as link text, link, date and read time only. No headline text, by rights ruling. Licences not cleared.",
+  "main_headline": {
+   "title": "Barlavento",
+   "url": "https://www.barlavento.pt/digitalizacao-gestao-agua-ccdr-algarve/",
+   "source": "Barlavento",
+   "date": "2026-12-01",
+   "read_at": "2026-12-02T01:14:44Z",
+   "names_place": true
+  },
+  "items": [
+   {
+    "title": "Barlavento",
+    "url": "https://www.barlavento.pt/digitalizacao-gestao-agua-ccdr-algarve/",
+    "published": "2026-12-01T13:06Z",
+    "date": "2026-12-01",
+    "source": "Barlavento",
+    "feed": "https://www.barlavento.pt/algarve/faro/feed/",
+    "read_at": "2026-12-02T01:14:44Z"
+   },
+   {
+    "title": "Barlavento",
+    "url": "https://www.barlavento.pt/ciac-conferencia-processos-criacao-faro-2026/",
+    "published": "2026-12-01T11:14Z",
+    "date": "2026-12-01",
+    "source": "Barlavento",
+    "feed": "https://www.barlavento.pt/algarve/faro/feed/",
+    "read_at": "2026-12-02T01:14:44Z"
+   },
+   {
+    "title": "Barlavento",
+    "url": "https://www.barlavento.pt/teatro-das-figuras-programacao-dezembro-2026/",
+    "published": "2026-12-01T10:31Z",
+    "date": "2026-12-01",
+    "source": "Barlavento",
+    "feed": "https://www.barlavento.pt/algarve/faro/feed/",
+    "read_at": "2026-12-02T01:14:44Z"
+   },
+   {
+    "title": "Postal do Algarve",
+    "url": "https://postal.pt/algarve/faro-recebe-seminario-com-carlos-neto-sobre-a-importancia-do-brincar-e-o-papel-dos-espacos-escolares/",
+    "published": "2026-12-01T10:10Z",
+    "date": "2026-12-01",
+    "source": "Postal do Algarve",
+    "feed": "https://postal.pt/feed/",
+    "read_at": "2026-12-02T01:14:44Z"
+   },
+   {
+    "title": "Barlavento",
+    "url": "https://www.barlavento.pt/isilda-gomes-faro-algarve-europa/",
+    "published": "2026-11-29T12:31Z",
+    "date": "2026-11-29",
+    "source": "Barlavento",
+    "feed": "https://www.barlavento.pt/algarve/faro/feed/",
+    "read_at": "2026-12-02T01:14:44Z"
+   },
+   {
+    "title": "Barlavento",
+    "url": "https://www.barlavento.pt/jornadas-hematologia-algarve-faro/",
+    "published": "2026-11-29T12:15Z",
+    "date": "2026-11-29",
+    "source": "Barlavento",
+    "feed": "https://www.barlavento.pt/algarve/faro/feed/",
+    "read_at": "2026-12-02T01:14:44Z"
+   },
+   {
+    "title": "Barlavento",
+    "url": "https://www.barlavento.pt/iluminacao-natal-camara-faro-vales-comercio-local/",
+    "published": "2026-11-29T11:20Z",
+    "date": "2026-11-29",
+    "source": "Barlavento",
+    "feed": "https://www.barlavento.pt/algarve/faro/feed/",
+    "read_at": "2026-12-02T01:14:44Z"
+   },
+   {
+    "title": "Barlavento",
+    "url": "https://www.barlavento.pt/farense-uniao-leiria-penalti-dereck-poloni/",
+    "published": "2026-11-28T17:50Z",
+    "date": "2026-11-28",
+    "source": "Barlavento",
+    "feed": "https://www.barlavento.pt/algarve/faro/feed/",
+    "read_at": "2026-12-02T01:14:44Z"
+   },
+   {
+    "title": "Barlavento",
+    "url": "https://www.barlavento.pt/uls-algarve-tsdt-coordenadores-intervencao-ministra-saude/",
+    "published": "2026-11-26T16:00Z",
+    "date": "2026-11-26",
+    "source": "Barlavento",
+    "feed": "https://www.barlavento.pt/algarve/faro/feed/",
+    "read_at": "2026-12-02T01:14:44Z"
+   },
+   {
+    "title": "Barlavento",
+    "url": "https://www.barlavento.pt/faro-cria-figura-do-cuidador-voluntario-para-gerir-populacao-de-pombos-urbanos/",
+    "published": "2026-11-26T12:26Z",
+    "date": "2026-11-26",
+    "source": "Barlavento",
+    "feed": "https://www.barlavento.pt/algarve/faro/feed/",
+    "read_at": "2026-12-02T01:14:44Z"
+   },
+   {
+    "title": "Barlavento",
+    "url": "https://www.barlavento.pt/faro-fundo-municipal-habitacao-proposta-psd/",
+    "published": "2026-11-25T13:44Z",
+    "date": "2026-11-25",
+    "source": "Barlavento",
+    "feed": "https://www.barlavento.pt/algarve/faro/feed/",
+    "read_at": "2026-12-02T01:14:44Z"
+   }
+  ]
+ },
+ "sections": {
+  "week": {
+   "status": "partial",
+   "items": [
+    {
+     "title": "CardioTech: cardiovascular imaging innovation and translation meeting, Faro (organiser and time not shown on the listing)",
+     "url": "https://www.algarveevolution.pt/event",
+     "read_at": "2026-12-01T22:34:30Z",
+     "date": "2026-12-14",
+     "source": "Algarve Evolution"
     },
-    "local_news": {
-      "status": "filled",
-      "items": [
-        {
-          "title": "Barlavento",
-          "url": "https://www.barlavento.pt/digitalizacao-gestao-agua-ccdr-algarve/",
-          "date": "2026-12-01",
-          "source": "Barlavento",
-          "read_at": "2026-12-02T01:14:44Z"
-        },
-        {
-          "title": "Barlavento",
-          "url": "https://www.barlavento.pt/ciac-conferencia-processos-criacao-faro-2026/",
-          "date": "2026-12-01",
-          "source": "Barlavento",
-          "read_at": "2026-12-02T01:14:44Z"
-        },
-        {
-          "title": "Barlavento",
-          "url": "https://www.barlavento.pt/teatro-das-figuras-programacao-dezembro-2026/",
-          "date": "2026-12-01",
-          "source": "Barlavento",
-          "read_at": "2026-12-02T01:14:44Z"
-        },
-        {
-          "title": "Postal do Algarve",
-          "url": "https://postal.pt/algarve/faro-recebe-seminario-com-carlos-neto-sobre-a-importancia-do-brincar-e-o-papel-dos-espacos-escolares/",
-          "date": "2026-12-01",
-          "source": "Postal do Algarve",
-          "read_at": "2026-12-02T01:14:44Z"
-        },
-        {
-          "title": "Barlavento",
-          "url": "https://www.barlavento.pt/isilda-gomes-faro-algarve-europa/",
-          "date": "2026-11-29",
-          "source": "Barlavento",
-          "read_at": "2026-12-02T01:14:44Z"
-        },
-        {
-          "title": "Barlavento",
-          "url": "https://www.barlavento.pt/jornadas-hematologia-algarve-faro/",
-          "date": "2026-11-29",
-          "source": "Barlavento",
-          "read_at": "2026-12-02T01:14:44Z"
-        },
-        {
-          "title": "Barlavento",
-          "url": "https://www.barlavento.pt/iluminacao-natal-camara-faro-vales-comercio-local/",
-          "date": "2026-11-29",
-          "source": "Barlavento",
-          "read_at": "2026-12-02T01:14:44Z"
-        },
-        {
-          "title": "Barlavento",
-          "url": "https://www.barlavento.pt/farense-uniao-leiria-penalti-dereck-poloni/",
-          "date": "2026-11-28",
-          "source": "Barlavento",
-          "read_at": "2026-12-02T01:14:44Z"
-        },
-        {
-          "title": "Barlavento",
-          "url": "https://www.barlavento.pt/uls-algarve-tsdt-coordenadores-intervencao-ministra-saude/",
-          "date": "2026-11-26",
-          "source": "Barlavento",
-          "read_at": "2026-12-02T01:14:44Z"
-        },
-        {
-          "title": "Barlavento",
-          "url": "https://www.barlavento.pt/faro-cria-figura-do-cuidador-voluntario-para-gerir-populacao-de-pombos-urbanos/",
-          "date": "2026-11-26",
-          "source": "Barlavento",
-          "read_at": "2026-12-02T01:14:44Z"
-        },
-        {
-          "title": "Barlavento",
-          "url": "https://www.barlavento.pt/faro-fundo-municipal-habitacao-proposta-psd/",
-          "date": "2026-11-25",
-          "source": "Barlavento",
-          "read_at": "2026-12-02T01:14:44Z"
-        }
-      ],
-      "missing": [
-        "Sul Informação refuses (403 on page and feed).",
-        "Jornal do Algarve: homepage refuses (403) and no feed link was readable on its own pages, so its feed is not used until rights rules.",
-        "Barlavento and Postal feeds are read for the last 7 days only. Council and airport publish no feed that answers.",
-        "Outlet name as link text only (cl-6.rights ruling); headline text is not shown."
-      ]
-    },
-    "council": {
-      "status": "gap",
-      "items": [],
-      "missing": [
-        "Nothing is held. cm-faro.pt refuses the agent container (TLS reset, 1 Dec 2026) and no route round that is used (cl-6.security and cl-6.rights rulings).",
-        "The council has no RSS found, and its dados.gov.pt organisation holds 0 datasets.",
-        "Plain link to the council's own pages: https://www.cm-faro.pt/pt/noticias/ and https://www.cm-faro.pt/pt/79838/editais.aspx (linked, not read).",
-        "Operators for rights to read: Município de Faro (terms https://www.cm-faro.pt/pt/menu/1394/termos-e-condicoes-de-utilizacao.aspx), Diário da República, base.gov.pt."
-      ]
-    },
-    "transport": {
-      "status": "partial",
-      "items": [
-        {
-          "title": "Rock-face stabilisation works on the Algarve rail line, Tunes to Lagos section, in Portimão",
-          "url": "https://www.infraestruturasdeportugal.pt/pt-pt/iniciada-estabilizacao-de-taludes-na-linha-do-algarve",
-          "read_at": "2026-12-01T22:34:30Z",
-          "date": "2026-11-27",
-          "note": "Not Faro; no service change stated.",
-          "source": "Infraestruturas de Portugal"
-        }
-      ],
-      "missing": [
-        "Faro road closures and council notices: not held (see council).",
-        "Airport: ANA's Faro pages refuse the container (redirect loop). No arrivals, departures, works or traffic figures. Aircraft seen near LPFR are in data/by-place/now/faro.json (adsb.lol, ODbL), stale at 2026-11-26.",
-        "CP and Vamus timetables are JavaScript apps and could not be read. Rede Expressos refuses (403).",
-        "No ferry notices (Ria Formosa islands), no city bus notices, no port notices (APS Sines e Algarve unreachable).",
-        "Infraestruturas de Portugal's news list and roads notices for EN125, A22 and the Via do Infante not yet read."
-      ]
-    },
-    "weather_sea": {
-      "status": "linked",
-      "items": [
-        {
-          "title": "IPMA weather, warnings and sea (Faro district, FAR)",
-          "url": "https://www.ipma.pt/",
-          "source": "IPMA",
-          "read_at": "2026-12-01T22:34:30Z"
-        },
-        {
-          "title": "PrompTugal weather page",
-          "url": "https://weather.promptugal.news/",
-          "source": "PrompTugal",
-          "read_at": "2026-12-01T22:34:30Z"
-        },
-        {
-          "title": "ANEPC civil protection",
-          "url": "https://www.anepc.pt/",
-          "source": "ANEPC",
-          "read_at": "2026-12-01T22:34:30Z"
-        }
-      ],
-      "missing": [
-        "Linked only. IPMA data is non-commercial use only: no reading, warning or sea forecast is copied or shown (D6 default)."
-      ]
-    },
-    "business": {
-      "status": "partial",
-      "items": [
-        {
-          "title": "UAlg's MILAGE LEARN+ digital learning and assessment platform, created at the university, shown at a European summit in Brussels",
-          "url": "https://www.ualg.pt/plataforma-milage-esteve-presente-no-summit-europeu-em-bruxelas",
-          "read_at": "2026-12-01T22:34:30Z",
-          "date": "2026-11-24",
-          "source": "Universidade do Algarve"
-        },
-        {
-          "title": "UAlg incubation (CRIA): pre-incubation, incubation, post-incubation and virtual incubation offered; no dated call read",
-          "url": "https://www.ualg.pt/incubacao",
-          "read_at": "2026-12-01T22:34:30Z",
-          "date": "2026-12-01",
-          "source": "Universidade do Algarve"
-        },
-        {
-          "title": "UALG TEC CAMPUS, the university accelerator at Campus da Penha, run by Algarve STP; no dated events",
-          "url": "https://algarvestp.pt/ualg-tec-campus/",
-          "read_at": "2026-12-01T22:34:30Z",
-          "date": "2026-12-01",
-          "source": "Algarve STP"
-        },
-        {
-          "title": "Barlavento: digitalisation in water management in the Algarve (CCDR Algarve, Águas do Algarve, Algarve 2030)",
-          "url": "https://www.barlavento.pt/digitalizacao-gestao-agua-ccdr-algarve/",
-          "read_at": "2026-12-01T22:34:30Z",
-          "date": "2026-12-01",
-          "source": "Barlavento"
-        },
-        {
-          "title": "Barlavento: Algarve had 26% of the country's overnight stays in October (INE data)",
-          "url": "https://www.barlavento.pt/dormidas-algarve-outubro-2026-ine-turismo/",
-          "read_at": "2026-12-01T22:34:30Z",
-          "date": "2026-12-01",
-          "source": "Barlavento"
-        },
-        {
-          "title": "CCDR Algarve: digitalisation of the water cycle debated at the third ALGARVE 2030 conference",
-          "url": "https://www.ccdr-alg.pt/site/info/digitalizacao-do-ciclo-da-agua-em-debate-na-terceira-conferencia-do-algarve-203",
-          "date": "2026-12-01",
-          "source": "CCDR Algarve",
-          "read_at": "2026-12-02T01:52:49Z",
-          "note": "Public body's own news page; date from the matching Barlavento report, as the page shows none in the list."
-        },
-        {
-          "title": "AMAL took part in the conference on digitalising the water cycle in the Algarve",
-          "url": "https://amal.pt/amal-participou-na-conferencia-digitalizacao-do-ciclo-da-agua-no-algarve",
-          "date": "2026-11-27",
-          "source": "AMAL",
-          "read_at": "2026-12-02T01:52:49Z",
-          "note": "From AMAL's own feed. Regional, not Faro-specific."
-        },
-        {
-          "title": "ANI: EIT Food offers 930 thousand euros to support agrifood biotechnology start-ups",
-          "url": "https://ani.pt/eit-food-disponibiliza-930-mil-euros-para-apoiar-startups-na-area-da-biotecnologia-agroalimentar/",
-          "date": "2026-11-27",
-          "source": "ANI (national innovation agency)",
-          "read_at": "2026-12-02T01:52:49Z",
-          "note": "National; from ANI's own feed."
-        },
-        {
-          "title": "ANI: 28DIGITAL and Honda Research Institute Europe launch a technology entrepreneurship challenge",
-          "url": "https://ani.pt/28digital-e-honda-research-institute-europe-lancam-desafio-de-empreendedorismo-tecnologico/",
-          "date": "2026-11-27",
-          "source": "ANI (national innovation agency)",
-          "read_at": "2026-12-02T01:52:49Z",
-          "note": "National; from ANI's own feed."
-        },
-        {
-          "title": "ANI: a Portuguese project approved in the EIC Accelerator 2026",
-          "url": "https://ani.pt/portugal-com-projeto-aprovado-no-eic-accelerator-2026/",
-          "date": "2026-11-19",
-          "source": "ANI (national innovation agency)",
-          "read_at": "2026-12-02T01:52:49Z",
-          "note": "National; from ANI's own feed. Not placed in Faro."
-        }
-      ],
-      "missing": [
-        "Faro start-ups and companies, checked 2026-12-02: nothing dated November or December 2026. Latest dated items found: a Postal report of 15 April 2026 on an Algarve start-up chosen for Unicorn Factory Lisboa, and a Postal report of 7 January 2025 on UALG TEC Campus opening applications. Both are older than the freshness window, so not listed.",
-        "No Faro start-up funding round, new tech employer or UAlg AI news dated November or December 2026 found.",
-        "Barlavento's AI tag feed (linked from its own page): newest item is 6 Nov 2026 (DevFest Faro, already in ai_news); nothing newer.",
-        "Algarve STP's feed: latest items are from September 2026; none since.",
-        "Local companies: Dengun refuses (403); Algarve Tech Hub and other firms publish no feed that I could find on their own pages; ULS Algarve's site did not answer. So company news is a gap.",
-        "CCDR Algarve, Algarve 2030 and Águas do Algarve publish no feed I could find; only CCDR's news page was read, and Águas do Algarve's pages show nothing about technology in the items read.",
-        "FCT's feed (linked from its site) is not well-formed XML, so it was not read.",
-        "Bot challenges met and not worked round: portugalventures.pt (expressTEC portfolio page) and one Postal article page (Impact Startup report). Search results were used only to find pages; nothing here comes from a search snippet.",
-        "Company sites for expressTEC, AuroraMed, MTI, SPIC, Edit'AI and Flow Productions are not confirmed from a page I could open, so no company newsroom is read. Dengun refuses (403)."
-      ]
-    },
-    "public_data": {
-      "status": "partial",
-      "items": [
-        {
-          "title": "dados.gov.pt: datasets tagged Faro (land-use chart, aquifer maps, coastal hazard map)",
-          "url": "https://dados.gov.pt/api/1/datasets/?q=faro",
-          "read_at": "2026-12-01T22:34:30Z",
-          "note": "Published by DGT, APA and LNEG. The Município de Faro organisation (https://dados.gov.pt/organizations/municipio-de-faro) holds 0 datasets."
-        },
-        {
-          "title": "INE press release",
-          "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771725311&DESTAQUESmodo=2&xlang=en",
-          "date": "2026-11-30",
-          "source": "INE (Statistics Portugal)",
-          "note": "National release, not Faro-specific. Subject: other national statistic",
-          "read_at": "2026-12-02T01:39:50Z"
-        },
-        {
-          "title": "INE press release",
-          "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770569810&DESTAQUESmodo=2&xlang=en",
-          "date": "2026-11-30",
-          "source": "INE (Statistics Portugal)",
-          "note": "National release, not Faro-specific. Subject: other national statistic",
-          "read_at": "2026-12-02T01:39:50Z"
-        },
-        {
-          "title": "INE press release",
-          "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770402614&DESTAQUESmodo=2&xlang=en",
-          "date": "2026-11-30",
-          "source": "INE (Statistics Portugal)",
-          "note": "National release, not Faro-specific. Subject: other national statistic",
-          "read_at": "2026-12-02T01:39:50Z"
-        },
-        {
-          "title": "INE press release",
-          "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770626268&DESTAQUESmodo=2&xlang=en",
-          "date": "2026-11-30",
-          "source": "INE (Statistics Portugal)",
-          "note": "National release, not Faro-specific. Subject: tourism overnight stays",
-          "read_at": "2026-12-02T01:39:50Z"
-        },
-        {
-          "title": "INE press release",
-          "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770588309&DESTAQUESmodo=2&xlang=en",
-          "date": "2026-11-27",
-          "source": "INE (Statistics Portugal)",
-          "note": "National release, not Faro-specific. Subject: other national statistic",
-          "read_at": "2026-12-02T01:39:50Z"
-        },
-        {
-          "title": "INE press release",
-          "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771955289&DESTAQUESmodo=2&xlang=en",
-          "date": "2026-11-27",
-          "source": "INE (Statistics Portugal)",
-          "note": "National release, not Faro-specific. Subject: other national statistic",
-          "read_at": "2026-12-02T01:39:50Z"
-        },
-        {
-          "title": "INE press release",
-          "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770360604&DESTAQUESmodo=2&xlang=en",
-          "date": "2026-11-27",
-          "source": "INE (Statistics Portugal)",
-          "note": "National release, not Faro-specific. Subject: other national statistic",
-          "read_at": "2026-12-02T01:39:50Z"
-        },
-        {
-          "title": "INE press release",
-          "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770549719&DESTAQUESmodo=2&xlang=en",
-          "date": "2026-11-25",
-          "source": "INE (Statistics Portugal)",
-          "note": "National release, not Faro-specific. Subject: other national statistic",
-          "read_at": "2026-12-02T01:39:50Z"
-        },
-        {
-          "title": "INE press release",
-          "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771927945&DESTAQUESmodo=2&xlang=en",
-          "date": "2026-11-20",
-          "source": "INE (Statistics Portugal)",
-          "note": "National release, not Faro-specific. Subject: artificial intelligence use",
-          "read_at": "2026-12-02T01:39:50Z"
-        }
-      ],
-      "missing": [
-        "INE feeds are national; no Faro-level table is read yet (api.ine.pt refuses the container, so the municipal tables are a gap).",
-        "No council open data on dados.gov.pt: the Município de Faro organisation holds 0 datasets.",
-        "INE terms of reuse not yet read; rights to check."
-      ]
+    {
+     "title": "Open Mic Pitch Night, December edition, Faro (start-up pitch format)",
+     "url": "https://www.algarveevolution.pt/event",
+     "read_at": "2026-12-01T22:34:30Z",
+     "date": "2026-12-17",
+     "source": "Algarve Evolution"
     }
+   ],
+   "missing": [
+    "Council agenda: not held (cm-faro.pt refuses the agent container; no other route is used).",
+    "Teatro das Figuras left out under rights ruling R19.",
+    "Municipal library programme, Teatro Lethes, GDG Faro and Faro start-up meetups: no December listing read.",
+    "Algarve Evolution event pages gave 503 earlier, so only listing lines are held.",
+    "meetup.com, lu.ma and eventbrite are not read by rule."
+   ]
   },
-  "sections_meta": {
-    "read_at": "2026-12-01T22:34:30Z",
-    "by": "cl-6.place.faro@PrompTugal.dinis",
-    "about": "Section-by-section local information for Faro. Each item has its source URL and read time. Full source list and terms: sources.json."
+  "local_news": {
+   "status": "filled",
+   "items": [
+    {
+     "title": "Barlavento",
+     "url": "https://www.barlavento.pt/digitalizacao-gestao-agua-ccdr-algarve/",
+     "date": "2026-12-01",
+     "source": "Barlavento",
+     "read_at": "2026-12-02T01:14:44Z"
+    },
+    {
+     "title": "Barlavento",
+     "url": "https://www.barlavento.pt/ciac-conferencia-processos-criacao-faro-2026/",
+     "date": "2026-12-01",
+     "source": "Barlavento",
+     "read_at": "2026-12-02T01:14:44Z"
+    },
+    {
+     "title": "Barlavento",
+     "url": "https://www.barlavento.pt/teatro-das-figuras-programacao-dezembro-2026/",
+     "date": "2026-12-01",
+     "source": "Barlavento",
+     "read_at": "2026-12-02T01:14:44Z"
+    },
+    {
+     "title": "Postal do Algarve",
+     "url": "https://postal.pt/algarve/faro-recebe-seminario-com-carlos-neto-sobre-a-importancia-do-brincar-e-o-papel-dos-espacos-escolares/",
+     "date": "2026-12-01",
+     "source": "Postal do Algarve",
+     "read_at": "2026-12-02T01:14:44Z"
+    },
+    {
+     "title": "Barlavento",
+     "url": "https://www.barlavento.pt/isilda-gomes-faro-algarve-europa/",
+     "date": "2026-11-29",
+     "source": "Barlavento",
+     "read_at": "2026-12-02T01:14:44Z"
+    },
+    {
+     "title": "Barlavento",
+     "url": "https://www.barlavento.pt/jornadas-hematologia-algarve-faro/",
+     "date": "2026-11-29",
+     "source": "Barlavento",
+     "read_at": "2026-12-02T01:14:44Z"
+    },
+    {
+     "title": "Barlavento",
+     "url": "https://www.barlavento.pt/iluminacao-natal-camara-faro-vales-comercio-local/",
+     "date": "2026-11-29",
+     "source": "Barlavento",
+     "read_at": "2026-12-02T01:14:44Z"
+    },
+    {
+     "title": "Barlavento",
+     "url": "https://www.barlavento.pt/farense-uniao-leiria-penalti-dereck-poloni/",
+     "date": "2026-11-28",
+     "source": "Barlavento",
+     "read_at": "2026-12-02T01:14:44Z"
+    },
+    {
+     "title": "Barlavento",
+     "url": "https://www.barlavento.pt/uls-algarve-tsdt-coordenadores-intervencao-ministra-saude/",
+     "date": "2026-11-26",
+     "source": "Barlavento",
+     "read_at": "2026-12-02T01:14:44Z"
+    },
+    {
+     "title": "Barlavento",
+     "url": "https://www.barlavento.pt/faro-cria-figura-do-cuidador-voluntario-para-gerir-populacao-de-pombos-urbanos/",
+     "date": "2026-11-26",
+     "source": "Barlavento",
+     "read_at": "2026-12-02T01:14:44Z"
+    },
+    {
+     "title": "Barlavento",
+     "url": "https://www.barlavento.pt/faro-fundo-municipal-habitacao-proposta-psd/",
+     "date": "2026-11-25",
+     "source": "Barlavento",
+     "read_at": "2026-12-02T01:14:44Z"
+    }
+   ],
+   "missing": [
+    "Sul Informação refuses (403 on page and feed).",
+    "Jornal do Algarve: homepage refuses (403) and no feed link was readable on its own pages, so its feed is not used until rights rules.",
+    "Barlavento and Postal feeds are read for the last 7 days only. Council and airport publish no feed that answers.",
+    "Outlet name as link text only (cl-6.rights ruling); headline text is not shown."
+   ]
   },
-  "ai_news_note": "Render hold lifted by place.faro on 2026-12-01 after cl-6.rights confirmed the shape (outlet name, date, link, own ai_path note)."
+  "council": {
+   "status": "gap",
+   "items": [],
+   "missing": [
+    "Nothing is held. cm-faro.pt refuses the agent container (TLS reset, 1 Dec 2026) and no route round that is used (cl-6.security and cl-6.rights rulings).",
+    "The council has no RSS found, and its dados.gov.pt organisation holds 0 datasets.",
+    "Plain link to the council's own pages: https://www.cm-faro.pt/pt/noticias/ and https://www.cm-faro.pt/pt/79838/editais.aspx (linked, not read).",
+    "Operators for rights to read: Município de Faro (terms https://www.cm-faro.pt/pt/menu/1394/termos-e-condicoes-de-utilizacao.aspx), Diário da República, base.gov.pt."
+   ]
+  },
+  "transport": {
+   "status": "partial",
+   "items": [
+    {
+     "title": "Rock-face stabilisation works on the Algarve rail line, Tunes to Lagos section, in Portimão",
+     "url": "https://www.infraestruturasdeportugal.pt/pt-pt/iniciada-estabilizacao-de-taludes-na-linha-do-algarve",
+     "read_at": "2026-12-01T22:34:30Z",
+     "date": "2026-11-27",
+     "note": "Not Faro; no service change stated.",
+     "source": "Infraestruturas de Portugal"
+    }
+   ],
+   "missing": [
+    "Faro road closures and council notices: not held (see council).",
+    "Airport: ANA's Faro pages refuse the container (redirect loop). No arrivals, departures, works or traffic figures. Aircraft seen near LPFR are in data/by-place/now/faro.json (adsb.lol, ODbL), stale at 2026-11-26.",
+    "CP and Vamus timetables are JavaScript apps and could not be read. Rede Expressos refuses (403).",
+    "No ferry notices (Ria Formosa islands), no city bus notices, no port notices (APS Sines e Algarve unreachable).",
+    "Infraestruturas de Portugal's news list and roads notices for EN125, A22 and the Via do Infante not yet read."
+   ]
+  },
+  "weather_sea": {
+   "status": "linked",
+   "items": [
+    {
+     "title": "IPMA weather, warnings and sea (Faro district, FAR)",
+     "url": "https://www.ipma.pt/",
+     "source": "IPMA",
+     "read_at": "2026-12-01T22:34:30Z"
+    },
+    {
+     "title": "PrompTugal weather page",
+     "url": "https://weather.promptugal.news/",
+     "source": "PrompTugal",
+     "read_at": "2026-12-01T22:34:30Z"
+    },
+    {
+     "title": "ANEPC civil protection",
+     "url": "https://www.anepc.pt/",
+     "source": "ANEPC",
+     "read_at": "2026-12-01T22:34:30Z"
+    }
+   ],
+   "missing": [
+    "Linked only. IPMA data is non-commercial use only: no reading, warning or sea forecast is copied or shown (D6 default)."
+   ]
+  },
+  "business": {
+   "status": "partial",
+   "items": [
+    {
+     "title": "UALG TEC CAMPUS, the university accelerator at Campus da Penha, run by Algarve STP; no dated events",
+     "url": "https://algarvestp.pt/ualg-tec-campus/",
+     "read_at": "2026-12-01T22:34:30Z",
+     "date": "2026-12-01",
+     "source": "Algarve STP"
+    },
+    {
+     "title": "Barlavento: digitalisation in water management in the Algarve (CCDR Algarve, Águas do Algarve, Algarve 2030)",
+     "url": "https://www.barlavento.pt/digitalizacao-gestao-agua-ccdr-algarve/",
+     "read_at": "2026-12-01T22:34:30Z",
+     "date": "2026-12-01",
+     "source": "Barlavento"
+    },
+    {
+     "title": "Barlavento: Algarve had 26% of the country's overnight stays in October (INE data)",
+     "url": "https://www.barlavento.pt/dormidas-algarve-outubro-2026-ine-turismo/",
+     "read_at": "2026-12-01T22:34:30Z",
+     "date": "2026-12-01",
+     "source": "Barlavento"
+    },
+    {
+     "title": "CCDR Algarve: digitalisation of the water cycle debated at the third ALGARVE 2030 conference",
+     "url": "https://www.ccdr-alg.pt/site/info/digitalizacao-do-ciclo-da-agua-em-debate-na-terceira-conferencia-do-algarve-203",
+     "date": "2026-12-01",
+     "source": "CCDR Algarve",
+     "read_at": "2026-12-02T01:52:49Z",
+     "note": "Public body's own news page; date from the matching Barlavento report, as the page shows none in the list."
+    },
+    {
+     "title": "AMAL took part in the conference on digitalising the water cycle in the Algarve",
+     "url": "https://amal.pt/amal-participou-na-conferencia-digitalizacao-do-ciclo-da-agua-no-algarve",
+     "date": "2026-11-27",
+     "source": "AMAL",
+     "read_at": "2026-12-02T01:52:49Z",
+     "note": "From AMAL's own feed. Regional, not Faro-specific."
+    },
+    {
+     "title": "ANI: EIT Food offers 930 thousand euros to support agrifood biotechnology start-ups",
+     "url": "https://ani.pt/eit-food-disponibiliza-930-mil-euros-para-apoiar-startups-na-area-da-biotecnologia-agroalimentar/",
+     "date": "2026-11-27",
+     "source": "ANI (national innovation agency)",
+     "read_at": "2026-12-02T01:52:49Z",
+     "note": "National; from ANI's own feed."
+    },
+    {
+     "title": "ANI: 28DIGITAL and Honda Research Institute Europe launch a technology entrepreneurship challenge",
+     "url": "https://ani.pt/28digital-e-honda-research-institute-europe-lancam-desafio-de-empreendedorismo-tecnologico/",
+     "date": "2026-11-27",
+     "source": "ANI (national innovation agency)",
+     "read_at": "2026-12-02T01:52:49Z",
+     "note": "National; from ANI's own feed."
+    },
+    {
+     "title": "ANI: a Portuguese project approved in the EIC Accelerator 2026",
+     "url": "https://ani.pt/portugal-com-projeto-aprovado-no-eic-accelerator-2026/",
+     "date": "2026-11-19",
+     "source": "ANI (national innovation agency)",
+     "read_at": "2026-12-02T01:52:49Z",
+     "note": "National; from ANI's own feed. Not placed in Faro."
+    }
+   ],
+   "missing": [
+    "Faro start-ups and companies, checked 2026-12-02: nothing dated November or December 2026. Latest dated items found: a Postal report of 15 April 2026 on an Algarve start-up chosen for Unicorn Factory Lisboa, and a Postal report of 7 January 2025 on UALG TEC Campus opening applications. Both are older than the freshness window, so not listed.",
+    "No Faro start-up funding round, new tech employer or UAlg AI news dated November or December 2026 found.",
+    "Barlavento's AI tag feed (linked from its own page): newest item is 6 Nov 2026 (DevFest Faro, already in ai_news); nothing newer.",
+    "Algarve STP's feed: latest items are from September 2026; none since.",
+    "Local companies: Dengun refuses (403); Algarve Tech Hub and other firms publish no feed that I could find on their own pages; ULS Algarve's site did not answer. So company news is a gap.",
+    "CCDR Algarve, Algarve 2030 and Águas do Algarve publish no feed I could find; only CCDR's news page was read, and Águas do Algarve's pages show nothing about technology in the items read.",
+    "FCT's feed (linked from its site) is not well-formed XML, so it was not read.",
+    "Bot challenges met and not worked round: portugalventures.pt (expressTEC portfolio page) and one Postal article page (Impact Startup report). Search results were used only to find pages; nothing here comes from a search snippet.",
+    "Company sites for expressTEC, AuroraMed, MTI, SPIC, Edit'AI and Flow Productions are not confirmed from a page I could open, so no company newsroom is read. Dengun refuses (403)."
+   ]
+  },
+  "public_data": {
+   "status": "partial",
+   "items": [
+    {
+     "title": "dados.gov.pt: datasets tagged Faro (land-use chart, aquifer maps, coastal hazard map)",
+     "url": "https://dados.gov.pt/api/1/datasets/?q=faro",
+     "read_at": "2026-12-01T22:34:30Z",
+     "note": "Published by DGT, APA and LNEG. The Município de Faro organisation (https://dados.gov.pt/organizations/municipio-de-faro) holds 0 datasets."
+    },
+    {
+     "title": "INE press release",
+     "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771725311&DESTAQUESmodo=2&xlang=en",
+     "date": "2026-11-30",
+     "source": "INE (Statistics Portugal)",
+     "note": "National release, not Faro-specific. Subject: other national statistic",
+     "read_at": "2026-12-02T01:39:50Z"
+    },
+    {
+     "title": "INE press release",
+     "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770569810&DESTAQUESmodo=2&xlang=en",
+     "date": "2026-11-30",
+     "source": "INE (Statistics Portugal)",
+     "note": "National release, not Faro-specific. Subject: other national statistic",
+     "read_at": "2026-12-02T01:39:50Z"
+    },
+    {
+     "title": "INE press release",
+     "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770402614&DESTAQUESmodo=2&xlang=en",
+     "date": "2026-11-30",
+     "source": "INE (Statistics Portugal)",
+     "note": "National release, not Faro-specific. Subject: other national statistic",
+     "read_at": "2026-12-02T01:39:50Z"
+    },
+    {
+     "title": "INE press release",
+     "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770626268&DESTAQUESmodo=2&xlang=en",
+     "date": "2026-11-30",
+     "source": "INE (Statistics Portugal)",
+     "note": "National release, not Faro-specific. Subject: tourism overnight stays",
+     "read_at": "2026-12-02T01:39:50Z"
+    },
+    {
+     "title": "INE press release",
+     "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770588309&DESTAQUESmodo=2&xlang=en",
+     "date": "2026-11-27",
+     "source": "INE (Statistics Portugal)",
+     "note": "National release, not Faro-specific. Subject: other national statistic",
+     "read_at": "2026-12-02T01:39:50Z"
+    },
+    {
+     "title": "INE press release",
+     "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771955289&DESTAQUESmodo=2&xlang=en",
+     "date": "2026-11-27",
+     "source": "INE (Statistics Portugal)",
+     "note": "National release, not Faro-specific. Subject: other national statistic",
+     "read_at": "2026-12-02T01:39:50Z"
+    },
+    {
+     "title": "INE press release",
+     "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770360604&DESTAQUESmodo=2&xlang=en",
+     "date": "2026-11-27",
+     "source": "INE (Statistics Portugal)",
+     "note": "National release, not Faro-specific. Subject: other national statistic",
+     "read_at": "2026-12-02T01:39:50Z"
+    },
+    {
+     "title": "INE press release",
+     "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770549719&DESTAQUESmodo=2&xlang=en",
+     "date": "2026-11-25",
+     "source": "INE (Statistics Portugal)",
+     "note": "National release, not Faro-specific. Subject: other national statistic",
+     "read_at": "2026-12-02T01:39:50Z"
+    },
+    {
+     "title": "INE press release",
+     "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771927945&DESTAQUESmodo=2&xlang=en",
+     "date": "2026-11-20",
+     "source": "INE (Statistics Portugal)",
+     "note": "National release, not Faro-specific. Subject: artificial intelligence use",
+     "read_at": "2026-12-02T01:39:50Z"
+    }
+   ],
+   "missing": [
+    "INE feeds are national; no Faro-level table is read yet (api.ine.pt refuses the container, so the municipal tables are a gap).",
+    "No council open data on dados.gov.pt: the Município de Faro organisation holds 0 datasets.",
+    "INE terms of reuse not yet read; rights to check."
+   ]
+  }
+ },
+ "sections_meta": {
+  "read_at": "2026-12-01T22:34:30Z",
+  "by": "cl-6.place.faro@PrompTugal.dinis",
+  "about": "Section-by-section local information for Faro. Each item has its source URL and read time. Full source list and terms: sources.json."
+ },
+ "ai_news_note": "Render hold lifted by place.faro on 2026-12-01 after cl-6.rights confirmed the shape (outlet name, date, link, own ai_path note)."
 }

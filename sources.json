@@ -181,8 +181,8 @@
     "events"
    ],
    "kind": "university",
-   "last_checked": "2026-12-01",
-   "status": "opens (HTTP 200)",
+   "last_checked": "2026-12-02",
+   "status": "refused (class D): robots.txt bars Anthropic agents (Editor first pass, relayed 2 Dec 2026). Do not use. Items read from ualg.pt removed from data/by-place/faro.json on 2 Dec 2026.",
    "terms": "University terms not yet read; headline, link and date with source named.",
    "feed": null,
    "robots": "robots.txt blocks named AI crawlers (GPTBot, CCBot, anthropic-ai and others); the generic User-agent * section allows content pages. Read lightly with an identified client.",
@@ -196,8 +196,8 @@
     "events"
    ],
    "kind": "university",
-   "last_checked": "2026-12-01",
-   "status": "opens (HTTP 200)",
+   "last_checked": "2026-12-02",
+   "status": "refused (class D): robots.txt bars Anthropic agents (Editor first pass, relayed 2 Dec 2026). Do not use. Items read from ualg.pt removed from data/by-place/faro.json on 2 Dec 2026.",
    "terms": "As above.",
    "feed": null,
    "robots": "as above"
