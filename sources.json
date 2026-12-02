@@ -567,17 +567,17 @@
    "name": "INE feeds page",
    "owner": "INE",
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ics_feeds&xlang=EN",
-   "feed": null,
+   "feed": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
    "sections": [
     "public-data"
    ],
    "kind": "feed list",
    "last_checked": "2026-12-02",
-   "read_at": "2026-12-02T01:14:44Z",
-   "status": "page opens; linked from the INE homepage. Feed addresses not yet extracted",
+   "read_at": "2026-12-02T01:39:50Z",
+   "status": "opens (HTTP 200, RSS). Feeds listed on INE's own page: press releases (rssfeed_dst.jsp), publications (rssfeed_pub.jsp), JSON feeds for press releases, publications and calendar (dst_mobile.jsp, pub_mobile.jsp, calend_mobile.jsp). Press release and calendar feeds read.",
    "robots": "INE has no robots.txt (404)",
    "terms": "Not read.",
-   "note": "Next run: read which feeds exist."
+   "note": "National releases only. Includes 20 Nov items on AI use by people and by enterprises."
   }
  ]
 }

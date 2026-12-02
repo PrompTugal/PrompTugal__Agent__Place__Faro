@@ -1506,21 +1506,88 @@
       "status": "partial",
       "items": [
         {
-          "title": "INE: national releases of 30 Nov 2026 (overnight stays October, CPI November, unemployment October, GDP Q3)",
-          "url": "https://www.ine.pt/",
-          "read_at": "2026-12-01T22:34:30Z",
-          "note": "National figures, not Faro-specific; detail pages not opened."
-        },
-        {
           "title": "dados.gov.pt: datasets tagged Faro (land-use chart, aquifer maps, coastal hazard map)",
           "url": "https://dados.gov.pt/api/1/datasets/?q=faro",
           "read_at": "2026-12-01T22:34:30Z",
           "note": "Published by DGT, APA and LNEG. The Município de Faro organisation (https://dados.gov.pt/organizations/municipio-de-faro) holds 0 datasets."
+        },
+        {
+          "title": "INE press release",
+          "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771725311&DESTAQUESmodo=2&xlang=en",
+          "date": "2026-11-30",
+          "source": "INE (Statistics Portugal)",
+          "note": "National release, not Faro-specific. Subject: other national statistic",
+          "read_at": "2026-12-02T01:39:50Z"
+        },
+        {
+          "title": "INE press release",
+          "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770569810&DESTAQUESmodo=2&xlang=en",
+          "date": "2026-11-30",
+          "source": "INE (Statistics Portugal)",
+          "note": "National release, not Faro-specific. Subject: other national statistic",
+          "read_at": "2026-12-02T01:39:50Z"
+        },
+        {
+          "title": "INE press release",
+          "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770402614&DESTAQUESmodo=2&xlang=en",
+          "date": "2026-11-30",
+          "source": "INE (Statistics Portugal)",
+          "note": "National release, not Faro-specific. Subject: other national statistic",
+          "read_at": "2026-12-02T01:39:50Z"
+        },
+        {
+          "title": "INE press release",
+          "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770626268&DESTAQUESmodo=2&xlang=en",
+          "date": "2026-11-30",
+          "source": "INE (Statistics Portugal)",
+          "note": "National release, not Faro-specific. Subject: tourism overnight stays",
+          "read_at": "2026-12-02T01:39:50Z"
+        },
+        {
+          "title": "INE press release",
+          "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770588309&DESTAQUESmodo=2&xlang=en",
+          "date": "2026-11-27",
+          "source": "INE (Statistics Portugal)",
+          "note": "National release, not Faro-specific. Subject: other national statistic",
+          "read_at": "2026-12-02T01:39:50Z"
+        },
+        {
+          "title": "INE press release",
+          "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771955289&DESTAQUESmodo=2&xlang=en",
+          "date": "2026-11-27",
+          "source": "INE (Statistics Portugal)",
+          "note": "National release, not Faro-specific. Subject: other national statistic",
+          "read_at": "2026-12-02T01:39:50Z"
+        },
+        {
+          "title": "INE press release",
+          "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770360604&DESTAQUESmodo=2&xlang=en",
+          "date": "2026-11-27",
+          "source": "INE (Statistics Portugal)",
+          "note": "National release, not Faro-specific. Subject: other national statistic",
+          "read_at": "2026-12-02T01:39:50Z"
+        },
+        {
+          "title": "INE press release",
+          "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770549719&DESTAQUESmodo=2&xlang=en",
+          "date": "2026-11-25",
+          "source": "INE (Statistics Portugal)",
+          "note": "National release, not Faro-specific. Subject: other national statistic",
+          "read_at": "2026-12-02T01:39:50Z"
+        },
+        {
+          "title": "INE press release",
+          "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771927945&DESTAQUESmodo=2&xlang=en",
+          "date": "2026-11-20",
+          "source": "INE (Statistics Portugal)",
+          "note": "National release, not Faro-specific. Subject: artificial intelligence use",
+          "read_at": "2026-12-02T01:39:50Z"
         }
       ],
       "missing": [
-        "No Faro-level INE table read (api.ine.pt refuses the container).",
-        "No council open data on dados.gov.pt: the Município de Faro organisation holds 0 datasets."
+        "INE feeds are national; no Faro-level table is read yet (api.ine.pt refuses the container, so the municipal tables are a gap).",
+        "No council open data on dados.gov.pt: the Município de Faro organisation holds 0 datasets.",
+        "INE terms of reuse not yet read; rights to check."
       ]
     }
   },
