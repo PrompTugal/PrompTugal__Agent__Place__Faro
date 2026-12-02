@@ -667,6 +667,23 @@
    "robots": "not read",
    "terms": "Not read.",
    "note": "Not worked round."
+  },
+  {
+   "id": "portugalventures",
+   "name": "Portugal Ventures",
+   "owner": "Portugal Ventures",
+   "url": "https://www.portugalventures.pt/",
+   "feed": null,
+   "sections": [
+    "business"
+   ],
+   "kind": "investor",
+   "last_checked": "2026-12-02",
+   "read_at": "2026-12-02T01:58:24Z",
+   "status": "bot challenge on the expressTEC portfolio page (2 Dec 2026); not worked round",
+   "robots": "not read",
+   "terms": "Not read.",
+   "note": "Needed for Faro funding rounds."
   }
  ]
 }

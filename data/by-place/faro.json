@@ -1537,12 +1537,15 @@
         }
       ],
       "missing": [
+        "Faro start-ups and companies, checked 2026-12-02: nothing dated November or December 2026. Latest dated items found: a Postal report of 15 April 2026 on an Algarve start-up chosen for Unicorn Factory Lisboa, and a Postal report of 7 January 2025 on UALG TEC Campus opening applications. Both are older than the freshness window, so not listed.",
         "No Faro start-up funding round, new tech employer or UAlg AI news dated November or December 2026 found.",
         "Barlavento's AI tag feed (linked from its own page): newest item is 6 Nov 2026 (DevFest Faro, already in ai_news); nothing newer.",
         "Algarve STP's feed: latest items are from September 2026; none since.",
         "Local companies: Dengun refuses (403); Algarve Tech Hub and other firms publish no feed that I could find on their own pages; ULS Algarve's site did not answer. So company news is a gap.",
         "CCDR Algarve, Algarve 2030 and Águas do Algarve publish no feed I could find; only CCDR's news page was read, and Águas do Algarve's pages show nothing about technology in the items read.",
-        "FCT's feed (linked from its site) is not well-formed XML, so it was not read."
+        "FCT's feed (linked from its site) is not well-formed XML, so it was not read.",
+        "Bot challenges met and not worked round: portugalventures.pt (expressTEC portfolio page) and one Postal article page (Impact Startup report). Search results were used only to find pages; nothing here comes from a search snippet.",
+        "Company sites for expressTEC, AuroraMed, MTI, SPIC, Edit'AI and Flow Productions are not confirmed from a page I could open, so no company newsroom is read. Dengun refuses (403)."
       ]
     },
     "public_data": {
