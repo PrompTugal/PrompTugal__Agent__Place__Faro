@@ -4,10 +4,10 @@
  "run": "2026-12-02T02-08-18Z",
  "started": "2026-12-01T22-22-57Z",
  "ended": "2026-12-02T02-08-18Z",
- "line": "HAND-WRITTEN, hooks not installed. Counters are unmeasured and left at 0. First run of this session; policy sha256 not yet received from cl-6.abp, so left empty.",
+ "line": "HAND-WRITTEN, hooks not installed. Counters are unmeasured and left at 0. First run of this session; policy sha256 prefix received from cl-6.abp.",
  "policy": {
   "version": "1.7.47",
-  "sha256": ""
+  "sha256": "1ce9bb4bf5f03c09"
  },
  "text_included": false,
  "sessions": 1,
